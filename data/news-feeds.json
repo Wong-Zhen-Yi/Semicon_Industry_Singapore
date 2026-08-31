@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sg-semiconductor",
+    "name": "Singapore semiconductor",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "semiconductor"
+    ]
+  },
+  {
+    "id": "sg-lithography",
+    "name": "Singapore lithography",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor%20lithography&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "lithography"
+    ]
+  },
+  {
+    "id": "sg-photonics-mems",
+    "name": "Singapore photonics & MEMS",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor%20photonics%20MEMS&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "photonics",
+      "mems"
+    ]
+  },
+  {
+    "id": "sg-packaging",
+    "name": "Singapore advanced packaging",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor%20advanced%20packaging%20chiplet&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "packaging"
+    ]
+  },
+  {
+    "id": "sg-metrology",
+    "name": "Singapore semiconductor metrology",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor%20metrology%20inspection&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "metrology"
+    ]
+  },
+  {
+    "id": "sg-expansion",
+    "name": "Singapore fab expansion",
+    "url": "https://news.google.com/rss/search?q=Singapore%20semiconductor%20fab%20expansion%20investment%20cleanroom&hl=en-SG&gl=SG&ceid=SG:en",
+    "themes": [
+      "expansion"
+    ]
+  }
+]

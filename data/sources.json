@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "ssia-directory",
+    "title": "SSIA Membership Directory",
+    "publisher": "Singapore Semiconductor Industry Association",
+    "url": "https://ssia.org.sg/membership-directory/",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "edb-industry",
+    "title": "Singapore's Semiconductor Industry",
+    "publisher": "Singapore Economic Development Board",
+    "url": "https://www.edb.gov.sg/en/our-industries/semiconductor.html",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-mla150",
+    "title": "MLA 150 Advanced Maskless Aligner fact sheet",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/wp-content/uploads/2021/10/fact-sheet-MLA150.pdf",
+    "publishedAt": "2021-10-01",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "astar-ime-fab",
+    "title": "IME Fab Services",
+    "publisher": "A*STAR Institute of Microelectronics",
+    "url": "https://www.a-star.edu.sg/ime/rndfoundry/fabservices",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "nus-mnff",
+    "title": "Micro and Nano Fabrication Facilities",
+    "publisher": "National University of Singapore",
+    "url": "https://research.nus.edu.sg/research-facilities/micro-and-nano-fabrication-facilities-mnff/",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "ntu-n2fc",
+    "title": "Nanyang NanoFabrication Centre",
+    "publisher": "Nanyang Technological University",
+    "url": "https://www.ntu.edu.sg/n2fc",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "startupsg-funding-2025",
+    "title": "Singapore Venture Funding Landscape FY2025",
+    "publisher": "Startup SG",
+    "url": "https://www.startupsg.gov.sg/public/inline-images/Singapore%20Venture%20Funding%20Landscape%20FY2025_Final_0.pdf",
+    "publishedAt": "2026-05-01",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-funding",
+    "title": "Silicon Box closes Series B funding",
+    "publisher": "Silicon Box",
+    "url": "https://silicon-box.com/",
+    "publishedAt": "2024-01-08",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "zes-funding",
+    "title": "Zero-Error Systems company and funding information",
+    "publisher": "Zero-Error Systems",
+    "url": "https://zero-errorsystems.com/",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "transcelestial-funding",
+    "title": "Transcelestial company announcements",
+    "publisher": "Transcelestial",
+    "url": "https://transcelestial.com/",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-a-star-institute-of-microelectronics",
+    "title": "A*STAR Institute of Microelectronics official website",
+    "publisher": "A*STAR Institute of Microelectronics",
+    "url": "https://www.a-star.edu.sg/ime",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-national-university-of-singapore",
+    "title": "National University of Singapore official website",
+    "publisher": "National University of Singapore",
+    "url": "https://www.nus.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-nanyang-technological-university",
+    "title": "Nanyang Technological University official website",
+    "publisher": "Nanyang Technological University",
+    "url": "https://www.ntu.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-globalfoundries",
+    "title": "GlobalFoundries official website",
+    "publisher": "GlobalFoundries",
+    "url": "https://www.globalfoundries.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-micron-semiconductor",
+    "title": "Micron Semiconductor official website",
+    "publisher": "Micron Semiconductor",
+    "url": "https://www.micron.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-infineon-technologies",
+    "title": "Infineon Technologies official website",
+    "publisher": "Infineon Technologies",
+    "url": "https://www.infineon.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-stmicroelectronics",
+    "title": "STMicroelectronics official website",
+    "publisher": "STMicroelectronics",
+    "url": "https://www.st.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-systems-on-silicon-manufacturing-company",
+    "title": "Systems on Silicon Manufacturing Company official website",
+    "publisher": "Systems on Silicon Manufacturing Company",
+    "url": "https://www.ssmc.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-advanced-micro-foundry",
+    "title": "Advanced Micro Foundry official website",
+    "publisher": "Advanced Micro Foundry",
+    "url": "https://www.advancedmicrofoundry.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-denselight-semiconductors",
+    "title": "DenseLight Semiconductors official website",
+    "publisher": "DenseLight Semiconductors",
+    "url": "https://www.denselight.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-silicon-box",
+    "title": "Silicon Box official website",
+    "publisher": "Silicon Box",
+    "url": "https://silicon-box.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-vanguard-international-semiconductor",
+    "title": "Vanguard International Semiconductor official website",
+    "publisher": "Vanguard International Semiconductor",
+    "url": "https://www.vis.com.tw",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-applied-materials",
+    "title": "Applied Materials official website",
+    "publisher": "Applied Materials",
+    "url": "https://www.appliedmaterials.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-asmpt",
+    "title": "ASMPT official website",
+    "publisher": "ASMPT",
+    "url": "https://www.asmpt.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-kla",
+    "title": "KLA official website",
+    "publisher": "KLA",
+    "url": "https://www.kla.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-lam-research",
+    "title": "Lam Research official website",
+    "publisher": "Lam Research",
+    "url": "https://www.lamresearch.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-tokyo-electron",
+    "title": "Tokyo Electron official website",
+    "publisher": "Tokyo Electron",
+    "url": "https://www.tel.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-teradyne",
+    "title": "Teradyne official website",
+    "publisher": "Teradyne",
+    "url": "https://www.teradyne.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-united-test-and-assembly-center",
+    "title": "United Test and Assembly Center official website",
+    "publisher": "United Test and Assembly Center",
+    "url": "https://www.utacgroup.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-stats-chippac",
+    "title": "STATS ChipPAC official website",
+    "publisher": "STATS ChipPAC",
+    "url": "https://www.statschippac.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-kulicke-and-soffa",
+    "title": "Kulicke & Soffa official website",
+    "publisher": "Kulicke & Soffa",
+    "url": "https://www.kns.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-siltronic",
+    "title": "Siltronic official website",
+    "publisher": "Siltronic",
+    "url": "https://www.siltronic.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-soitec-microelectronics",
+    "title": "Soitec Microelectronics official website",
+    "publisher": "Soitec Microelectronics",
+    "url": "https://www.soitec.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-nxp-semiconductors",
+    "title": "NXP Semiconductors official website",
+    "publisher": "NXP Semiconductors",
+    "url": "https://www.nxp.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-marvell",
+    "title": "Marvell official website",
+    "publisher": "Marvell",
+    "url": "https://www.marvell.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-synopsys",
+    "title": "Synopsys official website",
+    "publisher": "Synopsys",
+    "url": "https://www.synopsys.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-cadence-design-systems",
+    "title": "Cadence Design Systems official website",
+    "publisher": "Cadence Design Systems",
+    "url": "https://www.cadence.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-poet-technologies",
+    "title": "POET Technologies official website",
+    "publisher": "POET Technologies",
+    "url": "https://poet-technologies.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-lumileds",
+    "title": "Lumileds official website",
+    "publisher": "Lumileds",
+    "url": "https://www.lumileds.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ams-osram",
+    "title": "ams-OSRAM official website",
+    "publisher": "ams-OSRAM",
+    "url": "https://ams-osram.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-silicon-laboratories-international",
+    "title": "Silicon Laboratories International official website",
+    "publisher": "Silicon Laboratories International",
+    "url": "https://www.silabs.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-analog-devices-international",
+    "title": "Analog Devices International official website",
+    "publisher": "Analog Devices International",
+    "url": "https://www.analog.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-qualcomm",
+    "title": "Qualcomm official website",
+    "publisher": "Qualcomm",
+    "url": "https://www.qualcomm.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-mediatek",
+    "title": "MediaTek official website",
+    "publisher": "MediaTek",
+    "url": "https://www.mediatek.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-realtek",
+    "title": "Realtek official website",
+    "publisher": "Realtek",
+    "url": "https://www.realtek.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-nordic-semiconductor",
+    "title": "Nordic Semiconductor official website",
+    "publisher": "Nordic Semiconductor",
+    "url": "https://www.nordicsemi.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-skyworks-global",
+    "title": "Skyworks Global official website",
+    "publisher": "Skyworks Global",
+    "url": "https://www.skyworksinc.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-qorvo-international",
+    "title": "Qorvo International official website",
+    "publisher": "Qorvo International",
+    "url": "https://www.qorvo.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-maxlinear",
+    "title": "MaxLinear official website",
+    "publisher": "MaxLinear",
+    "url": "https://www.maxlinear.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-elmos-semiconductor-singapore",
+    "title": "Elmos Semiconductor Singapore official website",
+    "publisher": "Elmos Semiconductor Singapore",
+    "url": "https://www.elmos.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-espressif-systems",
+    "title": "Espressif Systems official website",
+    "publisher": "Espressif Systems",
+    "url": "https://www.espressif.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-bridgetek",
+    "title": "Bridgetek official website",
+    "publisher": "Bridgetek",
+    "url": "https://brtchip.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-starfive-international",
+    "title": "StarFive International official website",
+    "publisher": "StarFive International",
+    "url": "https://www.starfivetech.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-secure-ic",
+    "title": "Secure-IC official website",
+    "publisher": "Secure-IC",
+    "url": "https://www.secure-ic.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-marquee-semiconductor",
+    "title": "Marquee Semiconductor official website",
+    "publisher": "Marquee Semiconductor",
+    "url": "https://marqueesemi.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-bitsilica",
+    "title": "Bitsilica official website",
+    "publisher": "Bitsilica",
+    "url": "https://www.bitsilica.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-zero-error-systems",
+    "title": "Zero-Error Systems official website",
+    "publisher": "Zero-Error Systems",
+    "url": "https://zero-errorsystems.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-transcelestial",
+    "title": "Transcelestial official website",
+    "publisher": "Transcelestial",
+    "url": "https://transcelestial.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-gauss-labs",
+    "title": "Gauss Labs official website",
+    "publisher": "Gauss Labs",
+    "url": "https://www.gausslabs.ai",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-tekscend-photomask",
+    "title": "Tekscend Photomask official website",
+    "publisher": "Tekscend Photomask",
+    "url": "https://www.photomask.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-hoya-electronics",
+    "title": "Hoya Electronics official website",
+    "publisher": "Hoya Electronics",
+    "url": "https://www.hoya.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-okmetic",
+    "title": "Okmetic official website",
+    "publisher": "Okmetic",
+    "url": "https://www.okmetic.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-shin-etsu-handotai",
+    "title": "Shin-Etsu Handotai official website",
+    "publisher": "Shin-Etsu Handotai",
+    "url": "https://www.shinetsu.co.jp",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-denka-chemicals-holdings",
+    "title": "Denka Chemicals Holdings official website",
+    "publisher": "Denka Chemicals Holdings",
+    "url": "https://www.denka.co.jp",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-henkel",
+    "title": "Henkel official website",
+    "publisher": "Henkel",
+    "url": "https://www.henkel.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-entegris",
+    "title": "Entegris official website",
+    "publisher": "Entegris",
+    "url": "https://www.entegris.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-pall-filtration",
+    "title": "Pall Filtration official website",
+    "publisher": "Pall Filtration",
+    "url": "https://www.pall.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-greene-tweed",
+    "title": "Greene Tweed official website",
+    "publisher": "Greene Tweed",
+    "url": "https://www.gtweed.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-arkema",
+    "title": "Arkema official website",
+    "publisher": "Arkema",
+    "url": "https://www.arkema.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-corning",
+    "title": "Corning official website",
+    "publisher": "Corning",
+    "url": "https://www.corning.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-mks-instruments",
+    "title": "MKS Instruments official website",
+    "publisher": "MKS Instruments",
+    "url": "https://www.mks.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-onto-innovation",
+    "title": "Onto Innovation official website",
+    "publisher": "Onto Innovation",
+    "url": "https://ontoinnovation.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-veeco",
+    "title": "Veeco official website",
+    "publisher": "Veeco",
+    "url": "https://www.veeco.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ulvac",
+    "title": "ULVAC official website",
+    "publisher": "ULVAC",
+    "url": "https://www.ulvac.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-disco-hi-tec",
+    "title": "DISCO Hi-Tec official website",
+    "publisher": "DISCO Hi-Tec",
+    "url": "https://www.disco.co.jp",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-accretech",
+    "title": "Accretech official website",
+    "publisher": "Accretech",
+    "url": "https://www.accretech.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-camtek",
+    "title": "Camtek official website",
+    "publisher": "Camtek",
+    "url": "https://www.camtek.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-yamaha-robotics",
+    "title": "Yamaha Robotics official website",
+    "publisher": "Yamaha Robotics",
+    "url": "https://global.yamaha-motor.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-canon",
+    "title": "Canon official website",
+    "publisher": "Canon",
+    "url": "https://global.canon",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-asml",
+    "title": "ASML official website",
+    "publisher": "ASML",
+    "url": "https://www.asml.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-asm-front-end-manufacturing",
+    "title": "ASM Front-End Manufacturing official website",
+    "publisher": "ASM Front-End Manufacturing",
+    "url": "https://www.asm.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ichor-systems",
+    "title": "Ichor Systems official website",
+    "publisher": "Ichor Systems",
+    "url": "https://www.ichorsystems.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-nexgen-wafer-systems",
+    "title": "Nexgen Wafer Systems official website",
+    "publisher": "Nexgen Wafer Systems",
+    "url": "https://www.nexgen-wafer-systems.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-semiconductor-technologies-and-instruments",
+    "title": "Semiconductor Technologies & Instruments official website",
+    "publisher": "Semiconductor Technologies & Instruments",
+    "url": "https://www.sti.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-wintech-nano-technology-services",
+    "title": "Wintech Nano-Technology Services official website",
+    "publisher": "Wintech Nano-Technology Services",
+    "url": "https://www.wintech-nano.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-techsource-systems",
+    "title": "Techsource Systems official website",
+    "publisher": "Techsource Systems",
+    "url": "https://www.techsource-asia.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-horiba-instruments",
+    "title": "Horiba Instruments official website",
+    "publisher": "Horiba Instruments",
+    "url": "https://www.horiba.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-national-instruments",
+    "title": "National Instruments official website",
+    "publisher": "National Instruments",
+    "url": "https://www.ni.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-bruker",
+    "title": "Bruker official website",
+    "publisher": "Bruker",
+    "url": "https://www.bruker.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-thermo-fisher-scientific",
+    "title": "Thermo Fisher Scientific official website",
+    "publisher": "Thermo Fisher Scientific",
+    "url": "https://www.thermofisher.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ase",
+    "title": "ASE official website",
+    "publisher": "ASE",
+    "url": "https://www.aseglobal.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ardentec",
+    "title": "Ardentec official website",
+    "publisher": "Ardentec",
+    "url": "https://www.ardentec.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-kyec",
+    "title": "KYEC official website",
+    "publisher": "KYEC",
+    "url": "https://www.kyec.com.tw",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-trio-tech-international",
+    "title": "Trio-Tech International official website",
+    "publisher": "Trio-Tech International",
+    "url": "https://www.triotech.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-avi-tech-electronics",
+    "title": "Avi-Tech Electronics official website",
+    "publisher": "Avi-Tech Electronics",
+    "url": "https://www.avi-tech.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-micro-mechanics",
+    "title": "Micro-Mechanics official website",
+    "publisher": "Micro-Mechanics",
+    "url": "https://www.micro-mechanics.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-grand-venture-technology",
+    "title": "Grand Venture Technology official website",
+    "publisher": "Grand Venture Technology",
+    "url": "https://www.gvt.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ums-integration",
+    "title": "UMS Integration official website",
+    "publisher": "UMS Integration",
+    "url": "https://www.umsintegration.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-frencken-group",
+    "title": "Frencken Group official website",
+    "publisher": "Frencken Group",
+    "url": "https://www.frenckengroup.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-kinergy-corporation",
+    "title": "Kinergy Corporation official website",
+    "publisher": "Kinergy Corporation",
+    "url": "https://www.kinergy.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-pba-systems",
+    "title": "PBA Systems official website",
+    "publisher": "PBA Systems",
+    "url": "https://www.pbasystems.com.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-sesto-robotics",
+    "title": "SESTO Robotics official website",
+    "publisher": "SESTO Robotics",
+    "url": "https://sestorobotics.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-augmentus",
+    "title": "Augmentus official website",
+    "publisher": "Augmentus",
+    "url": "https://www.augmentus.tech",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-xsquare-technologies",
+    "title": "XSQUARE Technologies official website",
+    "publisher": "XSQUARE Technologies",
+    "url": "https://xsquare.ai",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-soda-vision",
+    "title": "Soda Vision official website",
+    "publisher": "Soda Vision",
+    "url": "https://sodavision.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-insphere-technology",
+    "title": "Insphere Technology official website",
+    "publisher": "Insphere Technology",
+    "url": "https://insphereltd.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-wavelength-opto-electronic",
+    "title": "Wavelength Opto-Electronic official website",
+    "publisher": "Wavelength Opto-Electronic",
+    "url": "https://www.wavelength-oe.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-advanced-remanufacturing-and-technology-centre",
+    "title": "Advanced Remanufacturing and Technology Centre official website",
+    "publisher": "Advanced Remanufacturing and Technology Centre",
+    "url": "https://www.a-star.edu.sg/artc",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-institute-of-manufacturing-technology",
+    "title": "Singapore Institute of Manufacturing Technology official website",
+    "publisher": "Singapore Institute of Manufacturing Technology",
+    "url": "https://www.a-star.edu.sg/simtech",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-temasek-polytechnic",
+    "title": "Temasek Polytechnic official website",
+    "publisher": "Temasek Polytechnic",
+    "url": "https://www.tp.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-polytechnic",
+    "title": "Singapore Polytechnic official website",
+    "publisher": "Singapore Polytechnic",
+    "url": "https://www.sp.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-ngee-ann-polytechnic",
+    "title": "Ngee Ann Polytechnic official website",
+    "publisher": "Ngee Ann Polytechnic",
+    "url": "https://www.np.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-institute-of-technology",
+    "title": "Singapore Institute of Technology official website",
+    "publisher": "Singapore Institute of Technology",
+    "url": "https://www.singaporetech.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-university-of-technology-and-design",
+    "title": "Singapore University of Technology and Design official website",
+    "publisher": "Singapore University of Technology and Design",
+    "url": "https://www.sutd.edu.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-semiconductor-industry-association",
+    "title": "Singapore Semiconductor Industry Association official website",
+    "publisher": "Singapore Semiconductor Industry Association",
+    "url": "https://ssia.org.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-semi-southeast-asia",
+    "title": "SEMI Southeast Asia official website",
+    "publisher": "SEMI Southeast Asia",
+    "url": "https://www.semi.org/en/regions/semi-southeast-asia",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-singapore-economic-development-board",
+    "title": "Singapore Economic Development Board official website",
+    "publisher": "Singapore Economic Development Board",
+    "url": "https://www.edb.gov.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-enterprise-singapore",
+    "title": "Enterprise Singapore official website",
+    "publisher": "Enterprise Singapore",
+    "url": "https://www.enterprisesg.gov.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-jtc-corporation",
+    "title": "JTC Corporation official website",
+    "publisher": "JTC Corporation",
+    "url": "https://www.jtc.gov.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-edbi",
+    "title": "EDBI official website",
+    "publisher": "EDBI",
+    "url": "https://www.edbi.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-novo-tellus-capital-partners",
+    "title": "Novo Tellus Capital Partners official website",
+    "publisher": "Novo Tellus Capital Partners",
+    "url": "https://www.novotellus.com",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  },
+  {
+    "id": "official-vertex-ventures-sea-and-india",
+    "title": "Vertex Ventures SEA & India official website",
+    "publisher": "Vertex Ventures SEA & India",
+    "url": "https://www.vertexventures.sg",
+    "publishedAt": "",
+    "accessedAt": "2026-08-31",
+    "primary": true
+  }
+]

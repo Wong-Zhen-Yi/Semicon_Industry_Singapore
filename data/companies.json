@@ -1,0 +1,5045 @@
+[
+  {
+    "id": "a-star-institute-of-microelectronics",
+    "name": "A*STAR Institute of Microelectronics",
+    "aliases": [
+      "A*STAR IME",
+      "IME"
+    ],
+    "kind": "research",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "Industry-grade microelectronics R&D and pilot fabrication institute.",
+    "website": "https://www.a-star.edu.sg/ime",
+    "valueChainStages": [
+      "research-talent",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "advanced packaging",
+      "MEMS",
+      "photonics",
+      "wide-bandgap"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-a-star-institute-of-microelectronics"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "A*STAR Institute of Microelectronics reports Singapore activity involving microfabrication R&D, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-a-star-institute-of-microelectronics",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "A*STAR Institute of Microelectronics's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-a-star-institute-of-microelectronics"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-a-star-institute-of-microelectronics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "national-university-of-singapore",
+    "name": "National University of Singapore",
+    "aliases": [
+      "NUS"
+    ],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "University research ecosystem with shared micro- and nanofabrication facilities.",
+    "website": "https://www.nus.edu.sg",
+    "valueChainStages": [
+      "research-talent",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "nanofabrication",
+      "photonics",
+      "microelectronics"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-national-university-of-singapore"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "National University of Singapore reports Singapore activity involving microfabrication R&D, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-national-university-of-singapore",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "National University of Singapore's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-national-university-of-singapore"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-national-university-of-singapore"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "nanyang-technological-university",
+    "name": "Nanyang Technological University",
+    "aliases": [
+      "NTU"
+    ],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "University research ecosystem operating wafer-level nanofabrication facilities.",
+    "website": "https://www.ntu.edu.sg",
+    "valueChainStages": [
+      "research-talent",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "nanofabrication",
+      "materials",
+      "electronics"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-nanyang-technological-university"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Nanyang Technological University reports Singapore activity involving microfabrication R&D, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-nanyang-technological-university",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Nanyang Technological University's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-nanyang-technological-university"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nanyang-technological-university"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "globalfoundries",
+    "name": "GlobalFoundries",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Global semiconductor foundry with major wafer fabrication operations in Singapore.",
+    "website": "https://www.globalfoundries.com",
+    "valueChainStages": [
+      "wafer-fab"
+    ],
+    "segments": [
+      "foundry",
+      "specialty semiconductors",
+      "automotive"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development"
+    ],
+    "facilityIds": [
+      "facility-globalfoundries"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "GlobalFoundries reports Singapore activity involving wafer processing; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-globalfoundries",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "GlobalFoundries's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-globalfoundries"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-globalfoundries"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "micron-semiconductor",
+    "name": "Micron Semiconductor",
+    "aliases": [
+      "Micron"
+    ],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Memory manufacturer with NAND fabrication and assembly/test operations in Singapore.",
+    "website": "https://www.micron.com",
+    "valueChainStages": [
+      "wafer-fab",
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "memory",
+      "NAND",
+      "assembly and test"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-micron-semiconductor"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Micron Semiconductor reports Singapore activity involving wafer processing, advanced packaging, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-micron-semiconductor",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "Micron Semiconductor's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-micron-semiconductor"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-micron-semiconductor"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "infineon-technologies",
+    "name": "Infineon Technologies",
+    "aliases": [
+      "Infineon"
+    ],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Semiconductor manufacturer and regional R&D operator serving power, automotive and connected applications.",
+    "website": "https://www.infineon.com",
+    "valueChainStages": [
+      "design-ip",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "power semiconductors",
+      "automotive",
+      "IoT"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-infineon-technologies"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Infineon Technologies reports Singapore activity involving IC design, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-infineon-technologies",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Infineon Technologies's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-infineon-technologies"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-infineon-technologies"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "stmicroelectronics",
+    "name": "STMicroelectronics",
+    "aliases": [
+      "STMicro"
+    ],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Integrated semiconductor manufacturer with manufacturing and R&D activities in Singapore.",
+    "website": "https://www.st.com",
+    "valueChainStages": [
+      "design-ip",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "analog",
+      "MEMS",
+      "microcontrollers"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-stmicroelectronics"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "mems-prototyping",
+        "evidence": "STMicroelectronics reports Singapore activity involving IC design, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-stmicroelectronics",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "STMicroelectronics's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-stmicroelectronics"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-stmicroelectronics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "systems-on-silicon-manufacturing-company",
+    "name": "Systems on Silicon Manufacturing Company",
+    "aliases": [
+      "SSMC"
+    ],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore wafer foundry producing specialty semiconductor technologies.",
+    "website": "https://www.ssmc.com",
+    "valueChainStages": [
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "specialty foundry",
+      "automotive",
+      "RF"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-systems-on-silicon-manufacturing-company"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Systems on Silicon Manufacturing Company reports Singapore activity involving wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-systems-on-silicon-manufacturing-company",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Systems on Silicon Manufacturing Company's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-systems-on-silicon-manufacturing-company"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-systems-on-silicon-manufacturing-company"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "advanced-micro-foundry",
+    "name": "Advanced Micro Foundry",
+    "aliases": [
+      "AMF"
+    ],
+    "kind": "sg-company",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore specialty foundry focused on silicon photonics wafer manufacturing.",
+    "website": "https://www.advancedmicrofoundry.com",
+    "valueChainStages": [
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "silicon photonics",
+      "specialty foundry"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-advanced-micro-foundry"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "Advanced Micro Foundry reports Singapore activity involving wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-advanced-micro-foundry",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "Advanced Micro Foundry's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-advanced-micro-foundry"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-advanced-micro-foundry"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "denselight-semiconductors",
+    "name": "DenseLight Semiconductors",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs and manufactures photonic semiconductor devices and laser products.",
+    "website": "https://www.denselight.com",
+    "valueChainStages": [
+      "design-ip",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "photonics",
+      "lasers",
+      "optoelectronics"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-denselight-semiconductors"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "DenseLight Semiconductors reports Singapore activity involving IC design, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-denselight-semiconductors",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "DenseLight Semiconductors's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-denselight-semiconductors"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-denselight-semiconductors"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "silicon-box",
+    "name": "Silicon Box",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore-headquartered advanced packaging and chiplet integration company.",
+    "website": "https://silicon-box.com",
+    "valueChainStages": [
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "chiplets",
+      "advanced packaging",
+      "interconnect"
+    ],
+    "capabilities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-silicon-box"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "advanced-packaging-r-and-d",
+        "evidence": "Silicon Box reports Singapore activity involving advanced packaging, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-silicon-box",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "Silicon Box's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-silicon-box"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [
+      "silicon-box-series-b-2024",
+      "silicon-box-series-a-2022"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-silicon-box"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "vanguard-international-semiconductor",
+    "name": "Vanguard International Semiconductor",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Specialty semiconductor foundry with Singapore manufacturing operations.",
+    "website": "https://www.vis.com.tw",
+    "valueChainStages": [
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "specialty foundry",
+      "analog",
+      "power"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-vanguard-international-semiconductor"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Vanguard International Semiconductor reports Singapore activity involving wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-vanguard-international-semiconductor",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Vanguard International Semiconductor's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-vanguard-international-semiconductor"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-vanguard-international-semiconductor"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "applied-materials",
+    "name": "Applied Materials",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Manufactures semiconductor production equipment and conducts engineering activities in Singapore.",
+    "website": "https://www.appliedmaterials.com",
+    "valueChainStages": [
+      "equipment",
+      "research-talent"
+    ],
+    "segments": [
+      "wafer equipment",
+      "materials engineering",
+      "advanced packaging"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [
+      "facility-applied-materials"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "advanced-packaging-r-and-d",
+        "evidence": "Applied Materials reports Singapore activity involving semiconductor equipment, microfabrication R&D; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-applied-materials",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-applied-materials"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "asmpt",
+    "name": "ASMPT",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore-headquartered supplier of semiconductor assembly and packaging equipment.",
+    "website": "https://www.asmpt.com",
+    "valueChainStages": [
+      "equipment",
+      "packaging"
+    ],
+    "segments": [
+      "assembly equipment",
+      "SMT",
+      "advanced packaging"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [
+      "facility-asmpt"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "advanced-packaging-r-and-d",
+        "evidence": "ASMPT reports Singapore activity involving semiconductor equipment, advanced packaging; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-asmpt",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "ASMPT's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-asmpt"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-asmpt"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "kla",
+    "name": "KLA",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor process-control, inspection and metrology systems.",
+    "website": "https://www.kla.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "inspection",
+      "process control",
+      "metrology"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-kla"
+    ],
+    "prospectTags": [
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "KLA's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-kla"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kla"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "lam-research",
+    "name": "Lam Research",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies wafer fabrication equipment for deposition, etch and related processes.",
+    "website": "https://www.lamresearch.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "etch",
+      "deposition",
+      "wafer cleaning"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [
+      "facility-lam-research"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-lam-research"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "tokyo-electron",
+    "name": "Tokyo Electron",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor production equipment across wafer fabrication processes.",
+    "website": "https://www.tel.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "coater developer",
+      "etch",
+      "deposition"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [
+      "facility-tokyo-electron"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-tokyo-electron"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "teradyne",
+    "name": "Teradyne",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides automated semiconductor test equipment and industrial automation systems.",
+    "website": "https://www.teradyne.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "automated test",
+      "semiconductor test"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-teradyne"
+    ],
+    "prospectTags": [
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Teradyne's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-teradyne"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-teradyne"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "united-test-and-assembly-center",
+    "name": "United Test and Assembly Center",
+    "aliases": [
+      "UTAC"
+    ],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore-headquartered outsourced semiconductor assembly and test provider.",
+    "website": "https://www.utacgroup.com",
+    "valueChainStages": [
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "OSAT",
+      "assembly",
+      "semiconductor test"
+    ],
+    "capabilities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-united-test-and-assembly-center"
+    ],
+    "prospectTags": [
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "United Test and Assembly Center's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-united-test-and-assembly-center"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-united-test-and-assembly-center"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "stats-chippac",
+    "name": "STATS ChipPAC",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides outsourced semiconductor packaging, assembly and test services.",
+    "website": "https://www.statschippac.com",
+    "valueChainStages": [
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "OSAT",
+      "advanced packaging",
+      "test"
+    ],
+    "capabilities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-stats-chippac"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "advanced-packaging-r-and-d",
+        "evidence": "STATS ChipPAC reports Singapore activity involving advanced packaging, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-stats-chippac",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "STATS ChipPAC's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-stats-chippac"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-stats-chippac"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "kulicke-and-soffa",
+    "name": "Kulicke & Soffa",
+    "aliases": [
+      "K&S"
+    ],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor and electronics assembly equipment from Singapore.",
+    "website": "https://www.kns.com",
+    "valueChainStages": [
+      "equipment",
+      "packaging"
+    ],
+    "segments": [
+      "wire bonding",
+      "advanced packaging",
+      "assembly equipment"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [
+      "facility-kulicke-and-soffa"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "advanced-packaging-r-and-d",
+        "evidence": "Kulicke & Soffa reports Singapore activity involving semiconductor equipment, advanced packaging; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-kulicke-and-soffa",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "surface-profilometry",
+        "evidence": "Kulicke & Soffa's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-kulicke-and-soffa"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kulicke-and-soffa"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "siltronic",
+    "name": "Siltronic",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Produces hyperpure silicon wafers for the semiconductor industry in Singapore.",
+    "website": "https://www.siltronic.com",
+    "valueChainStages": [
+      "materials",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "silicon wafers",
+      "substrates"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-siltronic"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "Siltronic reports Singapore activity involving electronic materials, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-siltronic",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Siltronic's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-siltronic"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-siltronic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "soitec-microelectronics",
+    "name": "Soitec Microelectronics",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies engineered semiconductor substrates for RF, power and digital applications.",
+    "website": "https://www.soitec.com",
+    "valueChainStages": [
+      "materials",
+      "test-metrology"
+    ],
+    "segments": [
+      "engineered substrates",
+      "SOI wafers"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-soitec-microelectronics"
+    ],
+    "prospectTags": [
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "Soitec Microelectronics's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-soitec-microelectronics"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-soitec-microelectronics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "nxp-semiconductors",
+    "name": "NXP Semiconductors",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops mixed-signal and embedded semiconductor solutions with Singapore operations.",
+    "website": "https://www.nxp.com",
+    "valueChainStages": [
+      "design-ip",
+      "test-metrology"
+    ],
+    "segments": [
+      "automotive",
+      "secure connectivity",
+      "edge"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-nxp-semiconductors"
+    ],
+    "prospectTags": [
+      {
+        "family": "optical-surface-metrology",
+        "tag": "defect-and-surface-review",
+        "evidence": "NXP Semiconductors's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-nxp-semiconductors"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nxp-semiconductors"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "marvell",
+    "name": "Marvell",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs data infrastructure semiconductors with engineering operations in Singapore.",
+    "website": "https://www.marvell.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "data infrastructure",
+      "networking",
+      "storage"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [
+      "facility-marvell"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-marvell"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "synopsys",
+    "name": "Synopsys",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides electronic design automation software and semiconductor IP.",
+    "website": "https://www.synopsys.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "EDA",
+      "semiconductor IP",
+      "verification"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [
+      "facility-synopsys"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-synopsys"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "cadence-design-systems",
+    "name": "Cadence Design Systems",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides electronic design automation and semiconductor system-design tools.",
+    "website": "https://www.cadence.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "EDA",
+      "computational software",
+      "IP"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [
+      "facility-cadence-design-systems"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-cadence-design-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "poet-technologies",
+    "name": "POET Technologies",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops photonic integration platforms and optical engines.",
+    "website": "https://poet-technologies.com",
+    "valueChainStages": [
+      "design-ip",
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "photonics",
+      "optical interposer",
+      "data communications"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-poet-technologies"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "POET Technologies reports Singapore activity involving IC design, advanced packaging, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-poet-technologies",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "POET Technologies's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-poet-technologies"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-poet-technologies"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "lumileds",
+    "name": "Lumileds",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops and manufactures LED and photonic semiconductor products.",
+    "website": "https://www.lumileds.com",
+    "valueChainStages": [
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "LEDs",
+      "photonics",
+      "optoelectronics"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-lumileds"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "photonics-prototyping",
+        "evidence": "Lumileds reports Singapore activity involving wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-lumileds",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "Lumileds's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-lumileds"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-lumileds"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "ams-osram",
+    "name": "ams-OSRAM",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops optical semiconductor, sensor and lighting technologies.",
+    "website": "https://ams-osram.com",
+    "valueChainStages": [
+      "design-ip",
+      "wafer-fab",
+      "test-metrology"
+    ],
+    "segments": [
+      "optical semiconductors",
+      "sensors",
+      "LEDs"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [
+      "facility-ams-osram"
+    ],
+    "prospectTags": [
+      {
+        "family": "mla150",
+        "tag": "maskless-direct-write-r-and-d",
+        "evidence": "ams-OSRAM reports Singapore activity involving IC design, wafer processing, inspection; this is a review signal for rapid maskless prototyping, not an installed-tool claim.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-ams-osram",
+          "heidelberg-mla150"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      },
+      {
+        "family": "optical-surface-metrology",
+        "tag": "optical-inspection",
+        "evidence": "ams-OSRAM's cited manufacturing, packaging, or R&D activities indicate a potential optical/surface measurement workflow; confirm the process requirement before qualification.",
+        "sourceIds": [
+          "ssia-directory",
+          "official-ams-osram"
+        ],
+        "lastVerifiedAt": "2026-08-31"
+      }
+    ],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ams-osram"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": true
+  },
+  {
+    "id": "silicon-laboratories-international",
+    "name": "Silicon Laboratories International",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs mixed-signal and wireless connectivity semiconductors.",
+    "website": "https://www.silabs.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "wireless ICs",
+      "IoT",
+      "mixed signal"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-silicon-laboratories-international"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "analog-devices-international",
+    "name": "Analog Devices International",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops analog, mixed-signal and power semiconductor technologies.",
+    "website": "https://www.analog.com",
+    "valueChainStages": [
+      "design-ip",
+      "test-metrology"
+    ],
+    "segments": [
+      "analog",
+      "mixed signal",
+      "power"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-analog-devices-international"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs wireless communications and computing semiconductor platforms.",
+    "website": "https://www.qualcomm.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "wireless",
+      "mobile",
+      "edge AI"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-qualcomm"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "mediatek",
+    "name": "MediaTek",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Fabless semiconductor designer for mobile, connectivity and consumer electronics.",
+    "website": "https://www.mediatek.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "mobile",
+      "connectivity",
+      "consumer ICs"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-mediatek"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "realtek",
+    "name": "Realtek",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Fabless designer of communications and multimedia integrated circuits.",
+    "website": "https://www.realtek.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "networking",
+      "audio",
+      "connectivity"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-realtek"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "nordic-semiconductor",
+    "name": "Nordic Semiconductor",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Fabless semiconductor company focused on low-power wireless connectivity.",
+    "website": "https://www.nordicsemi.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "wireless IoT",
+      "Bluetooth",
+      "cellular IoT"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nordic-semiconductor"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "skyworks-global",
+    "name": "Skyworks Global",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops analog and radio-frequency semiconductor solutions.",
+    "website": "https://www.skyworksinc.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "RF",
+      "wireless",
+      "analog"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-skyworks-global"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "qorvo-international",
+    "name": "Qorvo International",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops radio-frequency and power semiconductor products.",
+    "website": "https://www.qorvo.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "RF",
+      "power",
+      "connectivity"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-qorvo-international"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "maxlinear",
+    "name": "MaxLinear",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs communications and mixed-signal integrated circuits.",
+    "website": "https://www.maxlinear.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "broadband",
+      "connectivity",
+      "infrastructure"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-maxlinear"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "elmos-semiconductor-singapore",
+    "name": "Elmos Semiconductor Singapore",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs mixed-signal semiconductors for automotive and industrial applications.",
+    "website": "https://www.elmos.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "automotive",
+      "motor control",
+      "sensors"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-elmos-semiconductor-singapore"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "espressif-systems",
+    "name": "Espressif Systems",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs wireless systems-on-chip and modules for connected devices.",
+    "website": "https://www.espressif.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "Wi-Fi",
+      "Bluetooth",
+      "IoT SoCs"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-espressif-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "bridgetek",
+    "name": "Bridgetek",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs semiconductor and embedded-system products for human-machine interfaces.",
+    "website": "https://brtchip.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "display controllers",
+      "embedded systems"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-bridgetek"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "starfive-international",
+    "name": "StarFive International",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops RISC-V processor platforms and systems-on-chip.",
+    "website": "https://www.starfivetech.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "RISC-V",
+      "processor IP",
+      "SoCs"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-starfive-international"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "secure-ic",
+    "name": "Secure-IC",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides cybersecurity IP and services for embedded semiconductor systems.",
+    "website": "https://www.secure-ic.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "hardware security",
+      "IP",
+      "embedded security"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-secure-ic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "marquee-semiconductor",
+    "name": "Marquee Semiconductor",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor design and engineering services.",
+    "website": "https://marqueesemi.com",
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "ASIC",
+      "SoC",
+      "design services"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-marquee-semiconductor"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "silicon-connection",
+    "name": "Silicon Connection",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor design and technology services.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "design-ip",
+      "services"
+    ],
+    "segments": [
+      "design services",
+      "embedded systems"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "silicon-solution-partners",
+    "name": "Silicon Solution Partners",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides engineering and semiconductor solution-development services.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "design-ip",
+      "services"
+    ],
+    "segments": [
+      "IC design",
+      "engineering services"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "siliconexus",
+    "name": "Siliconexus",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup developing semiconductor design technology.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2022,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "semiconductor IP",
+      "chip design"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "sigenic",
+    "name": "Sigenic",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup focused on integrated-circuit technology.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2023,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "IC design",
+      "embedded silicon"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "boltchip",
+    "name": "BOLTCHIP",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup developing semiconductor computing technology.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2024,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "chip design",
+      "compute"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "chipx",
+    "name": "CHIPX",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup developing chip and electronics technology.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2020,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "chip design",
+      "electronics"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "curve-semiconductors",
+    "name": "Curve Semiconductors",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup focused on semiconductor design.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2021,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "semiconductor design",
+      "IP"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "stellarchip-technologies",
+    "name": "Stellarchip Technologies",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore ecosystem startup developing semiconductor technology.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2022,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "semiconductor design",
+      "systems"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "bitsilica",
+    "name": "Bitsilica",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops silicon intellectual property and semiconductor design solutions.",
+    "website": "https://www.bitsilica.com",
+    "foundedYear": 2023,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "silicon IP",
+      "design services"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-bitsilica"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ultra-wireless",
+    "name": "Ultra-wireless",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops wireless and RF technology for connected systems.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2024,
+    "valueChainStages": [
+      "design-ip"
+    ],
+    "segments": [
+      "wireless",
+      "RF",
+      "connectivity"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "zero-error-systems",
+    "name": "Zero-Error Systems",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore deep-tech company improving reliability of electronics in harsh environments.",
+    "website": "https://zero-errorsystems.com",
+    "valueChainStages": [
+      "design-ip",
+      "test-metrology"
+    ],
+    "segments": [
+      "radiation hardening",
+      "reliability",
+      "space electronics"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [
+      "zero-error-series-a"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-zero-error-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "transcelestial",
+    "name": "Transcelestial",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore photonics company building wireless laser communications systems.",
+    "website": "https://transcelestial.com",
+    "valueChainStages": [
+      "design-ip",
+      "test-metrology"
+    ],
+    "segments": [
+      "laser communications",
+      "photonics",
+      "optical networking"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [
+      "transcelestial-series-a2"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-transcelestial"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "aruvee-intelligence",
+    "name": "Aruvee Intelligence",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops industrial intelligence technology for advanced manufacturing.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2022,
+    "valueChainStages": [
+      "design-ip",
+      "services"
+    ],
+    "segments": [
+      "AI",
+      "industrial analytics"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "gauss-labs",
+    "name": "Gauss Labs",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops industrial AI software for semiconductor manufacturing operations.",
+    "website": "https://www.gausslabs.ai",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "industrial AI",
+      "semiconductor manufacturing"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-gauss-labs"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "advanced-substrate-technologies",
+    "name": "Advanced Substrate Technologies",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops substrate technology for advanced semiconductor packaging.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "materials",
+      "packaging"
+    ],
+    "segments": [
+      "advanced substrates",
+      "packaging"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "visionpower-semiconductor-manufacturing-company",
+    "name": "VisionPower Semiconductor Manufacturing Company",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Singapore-based specialty semiconductor manufacturing venture.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "wafer-fab"
+    ],
+    "segments": [
+      "specialty foundry",
+      "power semiconductors"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "vistaline-semiconductors",
+    "name": "Vistaline Semiconductors",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor products and technical solutions.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "design-ip",
+      "services"
+    ],
+    "segments": [
+      "semiconductor solutions",
+      "distribution"
+    ],
+    "capabilities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "silicon-island-development",
+    "name": "Silicon Island Development",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supports semiconductor industry and infrastructure development.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "industry development",
+      "infrastructure"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "tekscend-photomask",
+    "name": "Tekscend Photomask",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Manufactures photomasks used in semiconductor lithography.",
+    "website": "https://www.photomask.com",
+    "valueChainStages": [
+      "materials",
+      "test-metrology"
+    ],
+    "segments": [
+      "photomasks",
+      "lithography"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-tekscend-photomask"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "hoya-electronics",
+    "name": "Hoya Electronics",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies photomasks and precision materials for semiconductor production.",
+    "website": "https://www.hoya.com",
+    "valueChainStages": [
+      "materials",
+      "test-metrology"
+    ],
+    "segments": [
+      "photomasks",
+      "glass substrates"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-hoya-electronics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "okmetic",
+    "name": "Okmetic",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies tailored silicon wafers for MEMS, sensors and semiconductor devices.",
+    "website": "https://www.okmetic.com",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "silicon wafers",
+      "specialty substrates"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-okmetic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "shin-etsu-handotai",
+    "name": "Shin-Etsu Handotai",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Produces silicon wafers and semiconductor materials.",
+    "website": "https://www.shinetsu.co.jp",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "silicon wafers",
+      "semiconductor materials"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-shin-etsu-handotai"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "denka-chemicals-holdings",
+    "name": "Denka Chemicals Holdings",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Produces specialty materials and chemicals used by electronics manufacturers.",
+    "website": "https://www.denka.co.jp",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "electronic materials",
+      "chemicals"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-denka-chemicals-holdings"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "henkel",
+    "name": "Henkel",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies electronic adhesives, encapsulants and thermal-management materials.",
+    "website": "https://www.henkel.com",
+    "valueChainStages": [
+      "materials",
+      "packaging"
+    ],
+    "segments": [
+      "adhesives",
+      "encapsulants",
+      "thermal materials"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-henkel"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "entegris",
+    "name": "Entegris",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies materials and contamination-control solutions for semiconductor manufacturing.",
+    "website": "https://www.entegris.com",
+    "valueChainStages": [
+      "materials",
+      "equipment"
+    ],
+    "segments": [
+      "contamination control",
+      "materials handling"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-entegris"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "pall-filtration",
+    "name": "Pall Filtration",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides filtration and purification systems for semiconductor processes.",
+    "website": "https://www.pall.com",
+    "valueChainStages": [
+      "materials",
+      "equipment"
+    ],
+    "segments": [
+      "filtration",
+      "process fluids"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-pall-filtration"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "greene-tweed",
+    "name": "Greene Tweed",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies high-performance sealing and engineered components for semiconductor equipment.",
+    "website": "https://www.gtweed.com",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "seals",
+      "engineered components"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-greene-tweed"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "arkema",
+    "name": "Arkema",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies specialty materials and polymers used in electronics applications.",
+    "website": "https://www.arkema.com",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "specialty chemicals",
+      "polymers"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-arkema"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "corning",
+    "name": "Corning",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops specialty glass and materials used in electronics and photonics.",
+    "website": "https://www.corning.com",
+    "valueChainStages": [
+      "materials"
+    ],
+    "segments": [
+      "glass",
+      "optical materials",
+      "display"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-corning"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "mks-instruments",
+    "name": "MKS Instruments",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies process-control, vacuum and photonics equipment to semiconductor manufacturers.",
+    "website": "https://www.mks.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "process control",
+      "vacuum",
+      "photonics"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-mks-instruments"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "onto-innovation",
+    "name": "Onto Innovation",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor inspection, metrology and process-control systems.",
+    "website": "https://ontoinnovation.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "inspection",
+      "metrology",
+      "process control"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-onto-innovation"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "veeco",
+    "name": "Veeco",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies thin-film process equipment for semiconductor and photonics manufacturing.",
+    "website": "https://www.veeco.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "deposition",
+      "etch",
+      "process equipment"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-veeco"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ulvac",
+    "name": "ULVAC",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies vacuum and thin-film processing equipment.",
+    "website": "https://www.ulvac.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "vacuum",
+      "deposition",
+      "etch"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ulvac"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "disco-hi-tec",
+    "name": "DISCO Hi-Tec",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies precision wafer dicing, grinding and polishing equipment.",
+    "website": "https://www.disco.co.jp",
+    "valueChainStages": [
+      "equipment",
+      "packaging"
+    ],
+    "segments": [
+      "dicing",
+      "grinding",
+      "polishing"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-disco-hi-tec"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "accretech",
+    "name": "Accretech",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor wafer probing and precision metrology equipment.",
+    "website": "https://www.accretech.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "wafer probing",
+      "metrology",
+      "precision"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-accretech"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "camtek",
+    "name": "Camtek",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies inspection and metrology systems for semiconductor manufacturing and packaging.",
+    "website": "https://www.camtek.com",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "inspection",
+      "metrology",
+      "advanced packaging"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-camtek"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "yamaha-robotics",
+    "name": "Yamaha Robotics",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies electronics assembly equipment and factory automation systems.",
+    "website": "https://global.yamaha-motor.com",
+    "valueChainStages": [
+      "equipment",
+      "packaging"
+    ],
+    "segments": [
+      "SMT",
+      "assembly",
+      "robotics"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-yamaha-robotics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "canon",
+    "name": "Canon",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies semiconductor lithography and precision imaging equipment.",
+    "website": "https://global.canon",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "lithography",
+      "imaging",
+      "inspection"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-canon"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "asml",
+    "name": "ASML",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies photolithography systems for advanced semiconductor manufacturing.",
+    "website": "https://www.asml.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "lithography",
+      "wafer scanners"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-asml"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "asm-front-end-manufacturing",
+    "name": "ASM Front-End Manufacturing",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies front-end wafer processing and deposition equipment.",
+    "website": "https://www.asm.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "deposition",
+      "epitaxy",
+      "wafer processing"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-asm-front-end-manufacturing"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ichor-systems",
+    "name": "Ichor Systems",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Manufactures fluid-delivery subsystems for semiconductor capital equipment.",
+    "website": "https://www.ichorsystems.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "fluid delivery",
+      "gas systems",
+      "subsystems"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ichor-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "nexgen-wafer-systems",
+    "name": "Nexgen Wafer Systems",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops wet-processing and wafer-cleaning equipment.",
+    "website": "https://www.nexgen-wafer-systems.com",
+    "valueChainStages": [
+      "equipment"
+    ],
+    "segments": [
+      "wafer cleaning",
+      "wet processing"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nexgen-wafer-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "semiconductor-technologies-and-instruments",
+    "name": "Semiconductor Technologies & Instruments",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor test, inspection and automation equipment.",
+    "website": "https://www.sti.com.sg",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "test",
+      "inspection",
+      "automation"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-semiconductor-technologies-and-instruments"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "nexustest",
+    "name": "Nexustest",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor test engineering systems and services.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "semiconductor test",
+      "engineering"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "invantest",
+    "name": "Invantest",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor test equipment and engineering support.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "valueChainStages": [
+      "equipment",
+      "test-metrology"
+    ],
+    "segments": [
+      "test systems",
+      "engineering"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "wintech-nano-technology-services",
+    "name": "Wintech Nano-Technology Services",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides nano-scale analysis, failure analysis and materials characterization services.",
+    "website": "https://www.wintech-nano.com",
+    "valueChainStages": [
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "failure analysis",
+      "materials characterization"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-wintech-nano-technology-services"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "techsource-systems",
+    "name": "Techsource Systems",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies engineering, modelling and measurement solutions.",
+    "website": "https://www.techsource-asia.com",
+    "valueChainStages": [
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "engineering software",
+      "measurement"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-techsource-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "horiba-instruments",
+    "name": "Horiba Instruments",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies scientific measurement and materials-analysis instruments.",
+    "website": "https://www.horiba.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "spectroscopy",
+      "measurement",
+      "analysis"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-horiba-instruments"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "national-instruments",
+    "name": "National Instruments",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides automated test and measurement platforms.",
+    "website": "https://www.ni.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "automated test",
+      "measurement"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-national-instruments"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "bruker",
+    "name": "Bruker",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies surface metrology and materials-characterization instruments.",
+    "website": "https://www.bruker.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "AFM",
+      "profilometry",
+      "materials analysis"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-bruker"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "thermo-fisher-scientific",
+    "name": "Thermo Fisher Scientific",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Supplies microscopy and analytical instruments for semiconductor research.",
+    "website": "https://www.thermofisher.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "electron microscopy",
+      "materials analysis"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-thermo-fisher-scientific"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ase",
+    "name": "ASE",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides outsourced semiconductor assembly, packaging and test services.",
+    "website": "https://www.aseglobal.com",
+    "valueChainStages": [
+      "packaging",
+      "test-metrology"
+    ],
+    "segments": [
+      "OSAT",
+      "advanced packaging",
+      "test"
+    ],
+    "capabilities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ase"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ardentec",
+    "name": "Ardentec",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor wafer probing and final test services.",
+    "website": "https://www.ardentec.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "wafer test",
+      "final test"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ardentec"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "kyec",
+    "name": "KYEC",
+    "aliases": [],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides outsourced semiconductor testing and burn-in services.",
+    "website": "https://www.kyec.com.tw",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "semiconductor test",
+      "burn-in"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kyec"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "trio-tech-international",
+    "name": "Trio-Tech International",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides semiconductor test, burn-in and reliability services.",
+    "website": "https://www.triotech.com",
+    "valueChainStages": [
+      "test-metrology"
+    ],
+    "segments": [
+      "test",
+      "burn-in",
+      "reliability"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-trio-tech-international"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "avi-tech-electronics",
+    "name": "Avi-Tech Electronics",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides burn-in, engineering and manufacturing services for electronics.",
+    "website": "https://www.avi-tech.com.sg",
+    "valueChainStages": [
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "burn-in",
+      "manufacturing",
+      "engineering"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-avi-tech-electronics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "micro-mechanics",
+    "name": "Micro-Mechanics",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Manufactures precision tools and consumable parts for semiconductor assembly.",
+    "website": "https://www.micro-mechanics.com",
+    "valueChainStages": [
+      "equipment",
+      "packaging"
+    ],
+    "segments": [
+      "precision tools",
+      "semiconductor consumables"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-micro-mechanics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "grand-venture-technology",
+    "name": "Grand Venture Technology",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Manufactures precision components and modules for semiconductor equipment makers.",
+    "website": "https://www.gvt.com.sg",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "precision manufacturing",
+      "equipment modules"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-grand-venture-technology"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ums-integration",
+    "name": "UMS Integration",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides precision engineering and manufacturing for semiconductor equipment.",
+    "website": "https://www.umsintegration.com.sg",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "precision engineering",
+      "equipment modules"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ums-integration"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "frencken-group",
+    "name": "Frencken Group",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops and manufactures precision mechatronic systems for high-tech equipment.",
+    "website": "https://www.frenckengroup.com",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "mechatronics",
+      "precision systems"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-frencken-group"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "kinergy-corporation",
+    "name": "Kinergy Corporation",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs and manufactures automation and precision equipment.",
+    "website": "https://www.kinergy.com.sg",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "automation",
+      "precision equipment"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kinergy-corporation"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "pba-systems",
+    "name": "PBA Systems",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops robotics, motion-control and factory automation systems.",
+    "website": "https://www.pbasystems.com.sg",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "robotics",
+      "motion control",
+      "automation"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-pba-systems"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "sesto-robotics",
+    "name": "SESTO Robotics",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops autonomous mobile robots for manufacturing and logistics.",
+    "website": "https://sestorobotics.com",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "mobile robots",
+      "factory automation"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-sesto-robotics"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "augmentus",
+    "name": "Augmentus",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops intelligent robot programming and industrial automation software.",
+    "website": "https://www.augmentus.tech",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "robotics",
+      "no-code automation"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [
+      "augmentus-series-a-plus"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-augmentus"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "xsquare-technologies",
+    "name": "XSQUARE Technologies",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops autonomous mobile robots for industrial intralogistics.",
+    "website": "https://xsquare.ai",
+    "valueChainStages": [
+      "equipment",
+      "services"
+    ],
+    "segments": [
+      "warehouse robotics",
+      "autonomous vehicles"
+    ],
+    "capabilities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-xsquare-technologies"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "soda-vision",
+    "name": "Soda Vision",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops machine-vision and AI inspection solutions.",
+    "website": "https://sodavision.com",
+    "foundedYear": 2020,
+    "valueChainStages": [
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "machine vision",
+      "inspection",
+      "AI"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-soda-vision"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "insphere-technology",
+    "name": "Insphere Technology",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "scaleup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Develops spatial metrology systems for industrial automation.",
+    "website": "https://insphereltd.com",
+    "valueChainStages": [
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "3D metrology",
+      "robot calibration"
+    ],
+    "capabilities": [
+      "inspection",
+      "measurement",
+      "semiconductor test",
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-insphere-technology"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "wavelength-opto-electronic",
+    "name": "Wavelength Opto-Electronic",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Designs and manufactures precision optical components and laser solutions.",
+    "website": "https://www.wavelength-oe.com",
+    "valueChainStages": [
+      "materials",
+      "test-metrology"
+    ],
+    "segments": [
+      "optics",
+      "laser components",
+      "photonics"
+    ],
+    "capabilities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "inspection",
+      "measurement",
+      "semiconductor test"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-wavelength-opto-electronic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "inchfab",
+    "name": "InchFab",
+    "aliases": [],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Provides microfabrication and prototyping capabilities for emerging devices.",
+    "website": "https://ssia.org.sg/membership-directory/",
+    "foundedYear": 2023,
+    "valueChainStages": [
+      "wafer-fab",
+      "research-talent"
+    ],
+    "segments": [
+      "microfabrication",
+      "prototyping"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "advanced-remanufacturing-and-technology-centre",
+    "name": "Advanced Remanufacturing and Technology Centre",
+    "aliases": [],
+    "kind": "research",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "Public-private research centre for advanced manufacturing technologies.",
+    "website": "https://www.a-star.edu.sg/artc",
+    "valueChainStages": [
+      "research-talent",
+      "equipment"
+    ],
+    "segments": [
+      "advanced manufacturing",
+      "automation",
+      "remanufacturing"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-advanced-remanufacturing-and-technology-centre"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-institute-of-manufacturing-technology",
+    "name": "Singapore Institute of Manufacturing Technology",
+    "aliases": [],
+    "kind": "research",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "A*STAR institute conducting manufacturing research and industry collaboration.",
+    "website": "https://www.a-star.edu.sg/simtech",
+    "valueChainStages": [
+      "research-talent",
+      "equipment"
+    ],
+    "segments": [
+      "manufacturing R&D",
+      "automation",
+      "precision engineering"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-institute-of-manufacturing-technology"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "temasek-polytechnic",
+    "name": "Temasek Polytechnic",
+    "aliases": [],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "Polytechnic providing engineering education and applied industry research.",
+    "website": "https://www.tp.edu.sg",
+    "valueChainStages": [
+      "research-talent"
+    ],
+    "segments": [
+      "engineering",
+      "microelectronics",
+      "training"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-temasek-polytechnic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-polytechnic",
+    "name": "Singapore Polytechnic",
+    "aliases": [],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "Polytechnic providing electronics and advanced manufacturing education.",
+    "website": "https://www.sp.edu.sg",
+    "valueChainStages": [
+      "research-talent"
+    ],
+    "segments": [
+      "engineering",
+      "electronics",
+      "training"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-polytechnic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "ngee-ann-polytechnic",
+    "name": "Ngee Ann Polytechnic",
+    "aliases": [],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "Polytechnic supporting electronics education and applied research.",
+    "website": "https://www.np.edu.sg",
+    "valueChainStages": [
+      "research-talent"
+    ],
+    "segments": [
+      "engineering",
+      "electronics",
+      "training"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ngee-ann-polytechnic"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-institute-of-technology",
+    "name": "Singapore Institute of Technology",
+    "aliases": [],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "University focused on applied learning and industry-linked engineering research.",
+    "website": "https://www.singaporetech.edu.sg",
+    "valueChainStages": [
+      "research-talent"
+    ],
+    "segments": [
+      "engineering",
+      "applied research"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-institute-of-technology"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-university-of-technology-and-design",
+    "name": "Singapore University of Technology and Design",
+    "aliases": [],
+    "kind": "university",
+    "lifecycle": "institution",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore research and shared-facility operator",
+    "summary": "University conducting interdisciplinary engineering and technology research.",
+    "website": "https://www.sutd.edu.sg",
+    "valueChainStages": [
+      "research-talent"
+    ],
+    "segments": [
+      "engineering",
+      "design",
+      "photonics"
+    ],
+    "capabilities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-university-of-technology-and-design"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-semiconductor-industry-association",
+    "name": "Singapore Semiconductor Industry Association",
+    "aliases": [],
+    "kind": "association",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Industry association representing Singapore's semiconductor ecosystem.",
+    "website": "https://ssia.org.sg",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "industry association",
+      "ecosystem development"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-semiconductor-industry-association"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "semi-southeast-asia",
+    "name": "SEMI Southeast Asia",
+    "aliases": [],
+    "kind": "association",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Regional industry association supporting electronics manufacturing supply chains.",
+    "website": "https://www.semi.org/en/regions/semi-southeast-asia",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "industry association",
+      "standards",
+      "events"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-semi-southeast-asia"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "singapore-economic-development-board",
+    "name": "Singapore Economic Development Board",
+    "aliases": [],
+    "kind": "government",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Government agency responsible for investment promotion and industry development.",
+    "website": "https://www.edb.gov.sg",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "investment promotion",
+      "industry development"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-singapore-economic-development-board"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "enterprise-singapore",
+    "name": "Enterprise Singapore",
+    "aliases": [],
+    "kind": "government",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Government agency supporting enterprise growth and internationalisation.",
+    "website": "https://www.enterprisesg.gov.sg",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "enterprise development",
+      "internationalisation"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-enterprise-singapore"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "jtc-corporation",
+    "name": "JTC Corporation",
+    "aliases": [],
+    "kind": "government",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Government agency developing industrial infrastructure including wafer-fab parks.",
+    "website": "https://www.jtc.gov.sg",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "industrial infrastructure",
+      "wafer fab parks"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-jtc-corporation"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "edbi",
+    "name": "EDBI",
+    "aliases": [],
+    "kind": "government",
+    "lifecycle": "institution",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore ecosystem institution",
+    "summary": "Singapore-based strategic investment organization supporting growth industries.",
+    "website": "https://www.edbi.com",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "strategic investment",
+      "deep tech"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-edbi"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "novo-tellus-capital-partners",
+    "name": "Novo Tellus Capital Partners",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Investment firm focused on industrial and technology businesses in Asia.",
+    "website": "https://www.novotellus.com",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "private equity",
+      "industrial technology"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-novo-tellus-capital-partners"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  },
+  {
+    "id": "vertex-ventures-sea-and-india",
+    "name": "Vertex Ventures SEA & India",
+    "aliases": [],
+    "kind": "sg-company",
+    "lifecycle": "established",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore operating presence",
+    "summary": "Venture investor backing technology companies in Southeast Asia and India.",
+    "website": "https://www.vertexventures.sg",
+    "valueChainStages": [
+      "services"
+    ],
+    "segments": [
+      "venture capital",
+      "deep tech"
+    ],
+    "capabilities": [
+      "industry services",
+      "engineering support"
+    ],
+    "facilityIds": [],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-vertex-ventures-sea-and-india"
+    ],
+    "lastVerifiedAt": "2026-08-31",
+    "deepProfile": false
+  }
+]

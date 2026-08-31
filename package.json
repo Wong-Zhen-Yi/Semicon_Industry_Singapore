@@ -1,0 +1,15 @@
+{
+  "name": "singapore-semiconductor-terminal",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["apps/desktop"],
+  "scripts": {
+    "dev": "npm run dev --workspace singapore-semiconductor-terminal-desktop",
+    "build": "npm run build --workspace singapore-semiconductor-terminal-desktop",
+    "typecheck": "npm run typecheck --workspace singapore-semiconductor-terminal-desktop",
+    "test": "npm run test --workspace singapore-semiconductor-terminal-desktop",
+    "validate:data": "node scripts/validate-data.mjs",
+    "generate:seed": "node scripts/generate-seed.mjs",
+    "check": "npm run validate:data && npm run typecheck && npm run test && npm run build"
+  }
+}

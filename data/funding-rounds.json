@@ -1,0 +1,77 @@
+[
+  {
+    "id": "silicon-box-series-b-2024",
+    "companyId": "silicon-box",
+    "announcedDate": "2024-01-08",
+    "roundType": "Series B",
+    "amount": 200000000,
+    "currency": "USD",
+    "reportedUsd": 200000000,
+    "investors": [
+      "BRV Capital",
+      "Event Horizon & Co."
+    ],
+    "sourceIds": [
+      "silicon-box-funding"
+    ]
+  },
+  {
+    "id": "silicon-box-series-a-2022",
+    "companyId": "silicon-box",
+    "announcedDate": "2022-07-01",
+    "roundType": "Series A",
+    "amount": 100000000,
+    "currency": "USD",
+    "reportedUsd": 100000000,
+    "investors": [],
+    "sourceIds": [
+      "silicon-box-funding"
+    ]
+  },
+  {
+    "id": "zero-error-series-a",
+    "companyId": "zero-error-systems",
+    "announcedDate": "2021-10-01",
+    "roundType": "Series A",
+    "amount": 7500000,
+    "currency": "USD",
+    "reportedUsd": 7500000,
+    "investors": [
+      "Airbus Ventures"
+    ],
+    "sourceIds": [
+      "zes-funding"
+    ]
+  },
+  {
+    "id": "transcelestial-series-a2",
+    "companyId": "transcelestial",
+    "announcedDate": "2023-02-01",
+    "roundType": "Series A2",
+    "amount": 10000000,
+    "currency": "USD",
+    "reportedUsd": 10000000,
+    "investors": [
+      "Airbus Ventures"
+    ],
+    "sourceIds": [
+      "transcelestial-funding"
+    ]
+  },
+  {
+    "id": "augmentus-series-a-plus",
+    "companyId": "augmentus",
+    "announcedDate": "2025-01-01",
+    "roundType": "Series A+",
+    "amount": 11000000,
+    "currency": "USD",
+    "reportedUsd": 11000000,
+    "investors": [
+      "Woori Venture Partners",
+      "EDBI"
+    ],
+    "sourceIds": [
+      "startupsg-funding-2025"
+    ]
+  }
+]

@@ -1,0 +1,783 @@
+[
+  {
+    "id": "facility-a-star-institute-of-microelectronics",
+    "companyId": "a-star-institute-of-microelectronics",
+    "name": "A*STAR Institute of Microelectronics Singapore site",
+    "address": "Singapore",
+    "latitude": 1.299,
+    "longitude": 103.787,
+    "siteType": "Research facility",
+    "activities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "research",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-a-star-institute-of-microelectronics"
+    ]
+  },
+  {
+    "id": "facility-national-university-of-singapore",
+    "companyId": "national-university-of-singapore",
+    "name": "National University of Singapore Singapore site",
+    "address": "Singapore",
+    "latitude": 1.296,
+    "longitude": 103.776,
+    "siteType": "Research facility",
+    "activities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "research",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-national-university-of-singapore"
+    ]
+  },
+  {
+    "id": "facility-nanyang-technological-university",
+    "companyId": "nanyang-technological-university",
+    "name": "Nanyang Technological University Singapore site",
+    "address": "Singapore",
+    "latitude": 1.348,
+    "longitude": 103.683,
+    "siteType": "Research facility",
+    "activities": [
+      "microfabrication R&D",
+      "shared facilities",
+      "talent development",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "research",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nanyang-technological-university"
+    ]
+  },
+  {
+    "id": "facility-globalfoundries",
+    "companyId": "globalfoundries",
+    "name": "GlobalFoundries Singapore site",
+    "address": "Singapore",
+    "latitude": 1.333,
+    "longitude": 103.692,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-globalfoundries"
+    ]
+  },
+  {
+    "id": "facility-micron-semiconductor",
+    "companyId": "micron-semiconductor",
+    "name": "Micron Semiconductor Singapore site",
+    "address": "Singapore",
+    "latitude": 1.315,
+    "longitude": 103.63,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "advanced packaging"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-micron-semiconductor"
+    ]
+  },
+  {
+    "id": "facility-infineon-technologies",
+    "companyId": "infineon-technologies",
+    "name": "Infineon Technologies Singapore site",
+    "address": "Singapore",
+    "latitude": 1.319,
+    "longitude": 103.707,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-infineon-technologies"
+    ]
+  },
+  {
+    "id": "facility-stmicroelectronics",
+    "companyId": "stmicroelectronics",
+    "name": "STMicroelectronics Singapore site",
+    "address": "Singapore",
+    "latitude": 1.329,
+    "longitude": 103.68,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "mems-prototyping",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-stmicroelectronics"
+    ]
+  },
+  {
+    "id": "facility-systems-on-silicon-manufacturing-company",
+    "companyId": "systems-on-silicon-manufacturing-company",
+    "name": "Systems on Silicon Manufacturing Company Singapore site",
+    "address": "Singapore",
+    "latitude": 1.41,
+    "longitude": 103.757,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-systems-on-silicon-manufacturing-company"
+    ]
+  },
+  {
+    "id": "facility-advanced-micro-foundry",
+    "companyId": "advanced-micro-foundry",
+    "name": "Advanced Micro Foundry Singapore site",
+    "address": "Singapore",
+    "latitude": 1.288,
+    "longitude": 103.791,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-advanced-micro-foundry"
+    ]
+  },
+  {
+    "id": "facility-denselight-semiconductors",
+    "companyId": "denselight-semiconductors",
+    "name": "DenseLight Semiconductors Singapore site",
+    "address": "Singapore",
+    "latitude": 1.383,
+    "longitude": 103.744,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-denselight-semiconductors"
+    ]
+  },
+  {
+    "id": "facility-silicon-box",
+    "companyId": "silicon-box",
+    "name": "Silicon Box Singapore site",
+    "address": "Singapore",
+    "latitude": 1.315,
+    "longitude": 103.633,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "advanced-packaging-r-and-d",
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-silicon-box"
+    ]
+  },
+  {
+    "id": "facility-vanguard-international-semiconductor",
+    "companyId": "vanguard-international-semiconductor",
+    "name": "Vanguard International Semiconductor Singapore site",
+    "address": "Singapore",
+    "latitude": 1.35,
+    "longitude": 103.704,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-vanguard-international-semiconductor"
+    ]
+  },
+  {
+    "id": "facility-applied-materials",
+    "companyId": "applied-materials",
+    "name": "Applied Materials Singapore site",
+    "address": "Singapore",
+    "latitude": 1.445,
+    "longitude": 103.82,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "microfabrication R&D"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [
+      "advanced-packaging-r-and-d"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-applied-materials"
+    ]
+  },
+  {
+    "id": "facility-asmpt",
+    "companyId": "asmpt",
+    "name": "ASMPT Singapore site",
+    "address": "Singapore",
+    "latitude": 1.43,
+    "longitude": 103.835,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "advanced-packaging-r-and-d",
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-asmpt"
+    ]
+  },
+  {
+    "id": "facility-kla",
+    "companyId": "kla",
+    "name": "KLA Singapore site",
+    "address": "Singapore",
+    "latitude": 1.37,
+    "longitude": 103.801,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kla"
+    ]
+  },
+  {
+    "id": "facility-lam-research",
+    "companyId": "lam-research",
+    "name": "Lam Research Singapore site",
+    "address": "Singapore",
+    "latitude": 1.299,
+    "longitude": 103.787,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-lam-research"
+    ]
+  },
+  {
+    "id": "facility-tokyo-electron",
+    "companyId": "tokyo-electron",
+    "name": "Tokyo Electron Singapore site",
+    "address": "Singapore",
+    "latitude": 1.296,
+    "longitude": 103.776,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-tokyo-electron"
+    ]
+  },
+  {
+    "id": "facility-teradyne",
+    "companyId": "teradyne",
+    "name": "Teradyne Singapore site",
+    "address": "Singapore",
+    "latitude": 1.348,
+    "longitude": 103.683,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "inspection"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-teradyne"
+    ]
+  },
+  {
+    "id": "facility-united-test-and-assembly-center",
+    "companyId": "united-test-and-assembly-center",
+    "name": "United Test and Assembly Center Singapore site",
+    "address": "Singapore",
+    "latitude": 1.333,
+    "longitude": 103.692,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-united-test-and-assembly-center"
+    ]
+  },
+  {
+    "id": "facility-stats-chippac",
+    "companyId": "stats-chippac",
+    "name": "STATS ChipPAC Singapore site",
+    "address": "Singapore",
+    "latitude": 1.315,
+    "longitude": 103.63,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "advanced packaging",
+      "assembly",
+      "heterogeneous integration",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "advanced-packaging-r-and-d",
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-stats-chippac"
+    ]
+  },
+  {
+    "id": "facility-kulicke-and-soffa",
+    "companyId": "kulicke-and-soffa",
+    "name": "Kulicke & Soffa Singapore site",
+    "address": "Singapore",
+    "latitude": 1.319,
+    "longitude": 103.707,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "semiconductor equipment",
+      "precision automation",
+      "process systems",
+      "advanced packaging"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "advanced-packaging-r-and-d",
+      "surface-profilometry"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-kulicke-and-soffa"
+    ]
+  },
+  {
+    "id": "facility-siltronic",
+    "companyId": "siltronic",
+    "name": "Siltronic Singapore site",
+    "address": "Singapore",
+    "latitude": 1.329,
+    "longitude": 103.68,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-siltronic"
+    ]
+  },
+  {
+    "id": "facility-soitec-microelectronics",
+    "companyId": "soitec-microelectronics",
+    "name": "Soitec Microelectronics Singapore site",
+    "address": "Singapore",
+    "latitude": 1.41,
+    "longitude": 103.757,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "electronic materials",
+      "wafer substrates",
+      "process materials",
+      "inspection"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-soitec-microelectronics"
+    ]
+  },
+  {
+    "id": "facility-nxp-semiconductors",
+    "companyId": "nxp-semiconductors",
+    "name": "NXP Semiconductors Singapore site",
+    "address": "Singapore",
+    "latitude": 1.288,
+    "longitude": 103.791,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "inspection"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [
+      "defect-and-surface-review"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-nxp-semiconductors"
+    ]
+  },
+  {
+    "id": "facility-marvell",
+    "companyId": "marvell",
+    "name": "Marvell Singapore site",
+    "address": "Singapore",
+    "latitude": 1.383,
+    "longitude": 103.744,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-marvell"
+    ]
+  },
+  {
+    "id": "facility-synopsys",
+    "companyId": "synopsys",
+    "name": "Synopsys Singapore site",
+    "address": "Singapore",
+    "latitude": 1.315,
+    "longitude": 103.633,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-synopsys"
+    ]
+  },
+  {
+    "id": "facility-cadence-design-systems",
+    "companyId": "cadence-design-systems",
+    "name": "Cadence Design Systems Singapore site",
+    "address": "Singapore",
+    "latitude": 1.35,
+    "longitude": 103.704,
+    "siteType": "Engineering / regional site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering"
+    ],
+    "cleanroomEvidence": "No public cleanroom claim recorded.",
+    "waferSizes": [],
+    "role": "commercial",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ssia-directory",
+      "official-cadence-design-systems"
+    ]
+  },
+  {
+    "id": "facility-poet-technologies",
+    "companyId": "poet-technologies",
+    "name": "POET Technologies Singapore site",
+    "address": "Singapore",
+    "latitude": 1.445,
+    "longitude": 103.82,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "advanced packaging"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-poet-technologies"
+    ]
+  },
+  {
+    "id": "facility-lumileds",
+    "companyId": "lumileds",
+    "name": "Lumileds Singapore site",
+    "address": "Singapore",
+    "latitude": 1.43,
+    "longitude": 103.835,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development",
+      "inspection"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "photonics-prototyping",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-lumileds"
+    ]
+  },
+  {
+    "id": "facility-ams-osram",
+    "companyId": "ams-osram",
+    "name": "ams-OSRAM Singapore site",
+    "address": "Singapore",
+    "latitude": 1.37,
+    "longitude": 103.801,
+    "siteType": "Manufacturing / engineering site",
+    "activities": [
+      "IC design",
+      "semiconductor IP",
+      "device engineering",
+      "wafer processing"
+    ],
+    "cleanroomEvidence": "Public sources describe wafer, cleanroom, manufacturing, packaging, or microfabrication activity; verify current tool configuration directly.",
+    "waferSizes": [
+      "research / production wafers"
+    ],
+    "role": "mixed",
+    "equipmentSignals": [
+      "maskless-direct-write-r-and-d",
+      "optical-inspection"
+    ],
+    "sourceIds": [
+      "ssia-directory",
+      "official-ams-osram"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-bg: #071019;
+  --color-surface: #0b1622;
+  --color-surface-raised: #101f2e;
+  --color-surface-hover: #172b3d;
+  --color-border: #1b3245;
+  --color-border-strong: #2b4c64;
+  --color-text: #d9e6ef;
+  --color-text-muted: #86a0b3;
+  --color-text-dim: #587285;
+  --color-accent: #22b8cf;
+  --color-accent-bright: #4dd7e9;
+  --color-accent-dim: #124e61;
+  --color-warn: #f0b44d;
+  --color-up: #43d49b;
+  --color-down: #f06b67;
+  --font-mono: 'Cascadia Mono', 'Consolas', ui-monospace, monospace;
+  --text-2xs: 0.75rem;
+  --text-2xs--line-height: 1rem;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; overflow: hidden; user-select: none; -webkit-font-smoothing: antialiased; }
+button, input, select, textarea { font: inherit; }
+input, textarea { user-select: text; }
+* { scrollbar-width: thin; scrollbar-color: var(--color-border-strong) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: var(--color-border-strong); border-radius: 4px; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.drag { -webkit-app-region: drag; }
+.no-drag { -webkit-app-region: no-drag; }
+.leaflet-container { background: #08131e; font-family: inherit; }
+.ecosystem-basemap { filter: grayscale(1) invert(1) brightness(.38) contrast(.9); }
+.leaflet-bar a, .leaflet-bar a:hover { border-bottom-color: #2b4c64 !important; color: #d9e6ef !important; }
+.leaflet-bar a { background: #101f2e !important; }
+.leaflet-bar a:hover { background: #172b3d !important; }
+.leaflet-control-attribution { background: rgba(7,16,25,.82) !important; color: #86a0b3 !important; }
+.leaflet-control-attribution a { color: #4dd7e9 !important; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #101f2e; color: #d9e6ef; border-radius: 0; }
+.leaflet-container.map-light { background: #e8eaed; }

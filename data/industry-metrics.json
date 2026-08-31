@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gdp-share",
+    "label": "Share of Singapore GDP",
+    "value": "6%",
+    "context": "Semiconductor industry contribution reported by EDB.",
+    "asOf": "2026-04-01",
+    "sourceIds": [
+      "edb-industry"
+    ]
+  },
+  {
+    "id": "employment",
+    "label": "Industry employment",
+    "value": "35,000+",
+    "context": "People employed in Singapore semiconductor activities reported by EDB.",
+    "asOf": "2026-04-01",
+    "sourceIds": [
+      "edb-industry"
+    ]
+  },
+  {
+    "id": "top-firms",
+    "label": "Top firms present",
+    "value": "9 of 15",
+    "context": "Top semiconductor firms with a Singapore presence reported by EDB.",
+    "asOf": "2026-04-01",
+    "sourceIds": [
+      "edb-industry"
+    ]
+  }
+]
