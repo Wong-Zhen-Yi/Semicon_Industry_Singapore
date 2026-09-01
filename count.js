@@ -1,0 +1,1 @@
+const fs=require('fs'); const c=JSON.parse(fs.readFileSync('./data/companies.json')); const f=JSON.parse(fs.readFileSync('./data/facilities.json')); const ids=new Set(f.map(x=>x.companyId)); console.log('Companies:',c.length,'With fac:',c.filter(x=>ids.has(x.id)).length);

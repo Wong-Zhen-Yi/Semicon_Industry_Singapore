@@ -6,17 +6,10 @@ import { failed, ok } from '../shared/envelope.js'
 import { exportAnnotationsSnapshot, mutateAnnotation, readAnnotations } from './annotations.js'
 import { getDataset, getIndustry } from './dataset.js'
 import { getNews, resetNewsCache } from './news.js'
+import { exportShortlistText } from './shortlist-export.js'
 
 function safeExternal(value: string): boolean {
   try { return ['https:', 'http:'].includes(new URL(value).protocol) } catch { return false }
-}
-
-function exportText(format: 'csv' | 'markdown', rows: Awaited<ReturnType<typeof exportAnnotationsSnapshot>>): string {
-  const companies = new Map(getDataset().companies.map((company) => [company.id, company]))
-  const selected = rows.filter((row) => row.shortlisted)
-  if (format === 'markdown') return ['# Singapore Semiconductor Prospect Shortlist', '', '| Company | Priority | Status | Notes | Updated |', '| --- | --- | --- | --- | --- |', ...selected.map((row) => `| ${companies.get(row.companyId)?.name ?? row.companyId} | ${row.priority} | ${row.status} | ${row.notes.replace(/\|/g, '\\|')} | ${row.updatedAt.slice(0, 10)} |`)].join('\n')
-  const quote = (value: string) => `"${value.replace(/"/g, '""')}"`
-  return ['Company,Priority,Status,Notes,Updated', ...selected.map((row) => [companies.get(row.companyId)?.name ?? row.companyId, row.priority, row.status, row.notes, row.updatedAt].map((value) => quote(String(value))).join(','))].join('\n')
 }
 
 export function registerIpcHandlers(): () => void {
@@ -36,7 +29,7 @@ export function registerIpcHandlers(): () => void {
     const extension = format === 'csv' ? 'csv' : 'md'
     const result = window ? await dialog.showSaveDialog(window, { defaultPath: `singapore-semiconductor-shortlist.${extension}` }) : await dialog.showSaveDialog({ defaultPath: `singapore-semiconductor-shortlist.${extension}` })
     if (result.canceled || !result.filePath) return null
-    await writeFile(result.filePath, exportText(format, await exportAnnotationsSnapshot()), 'utf8')
+    await writeFile(result.filePath, exportShortlistText(format, getDataset().companies, await exportAnnotationsSnapshot()), 'utf8')
     return result.filePath
   })
   ipcMain.handle(CHANNELS.windowControl, (event, action: WindowAction) => {

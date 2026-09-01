@@ -50,7 +50,7 @@ export function App() {
         : activeTab === 'companies' ? <CompaniesPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'funding' ? <FundingPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'signals' ? <SignalsPage news={news} companies={payload.dataset.companies} refreshing={newsQuery.isFetching} onRefresh={() => void newsQuery.refetch()} onCompany={openCompany}/>
-        : activeTab === 'shortlist' ? <ShortlistPage companies={payload.dataset.companies} annotations={annotations} onCompany={openCompany} onExport={(format) => void api.exportShortlist(format)}/>
+        : activeTab === 'shortlist' ? <ShortlistPage companies={payload.dataset.companies} annotations={annotations} onCompany={setSelectedCompanyId} onExport={(format) => void api.exportShortlist(format)}/>
         : <SettingsPage payload={payload} news={news} onResetNews={() => void api.resetNewsCache().then(() => newsQuery.refetch())}/>
       }
       {selectedCompany ? <CompanyDetail company={selectedCompany} dataset={payload.dataset} annotation={annotations.find((entry) => entry.companyId === selectedCompany.id)} onSave={(value) => annotationMutation.mutate(value)} onClose={() => setSelectedCompanyId(null)}/> : null}

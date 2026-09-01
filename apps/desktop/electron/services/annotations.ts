@@ -7,7 +7,7 @@ const annotationSchema = z.object({
   companyId: z.string().min(1),
   shortlisted: z.boolean(),
   priority: z.enum(['high', 'medium', 'low']),
-  status: z.enum(['watching', 'target', 'contacted', 'parked', 'not-fit']),
+  status: z.enum(['watching', 'target', 'contacted', 'working-with', 'parked', 'not-fit']),
   notes: z.string().max(4000),
   updatedAt: z.string(),
 })

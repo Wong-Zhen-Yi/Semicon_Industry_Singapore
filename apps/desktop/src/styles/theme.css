@@ -32,7 +32,6 @@ input, textarea { user-select: text; }
 .drag { -webkit-app-region: drag; }
 .no-drag { -webkit-app-region: no-drag; }
 .leaflet-container { background: #08131e; font-family: inherit; }
-.ecosystem-basemap { filter: grayscale(1) invert(1) brightness(.38) contrast(.9); }
 .leaflet-bar a, .leaflet-bar a:hover { border-bottom-color: #2b4c64 !important; color: #d9e6ef !important; }
 .leaflet-bar a { background: #101f2e !important; }
 .leaflet-bar a:hover { background: #172b3d !important; }

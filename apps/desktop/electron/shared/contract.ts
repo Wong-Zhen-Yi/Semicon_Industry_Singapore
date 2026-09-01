@@ -163,7 +163,7 @@ export interface NewsPayload {
 }
 
 export type ProspectPriority = 'high' | 'medium' | 'low'
-export type ProspectStatus = 'watching' | 'target' | 'contacted' | 'parked' | 'not-fit'
+export type ProspectStatus = 'watching' | 'target' | 'contacted' | 'working-with' | 'parked' | 'not-fit'
 
 export interface ProspectAnnotation {
   companyId: string

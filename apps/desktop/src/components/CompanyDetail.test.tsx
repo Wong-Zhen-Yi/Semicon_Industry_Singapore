@@ -17,4 +17,16 @@ describe('CompanyDetail', () => {
     fireEvent.click(screen.getByText('Save prospect record'))
     expect(onSave).toHaveBeenCalledWith(expect.objectContaining({ companyId: company.id, shortlisted: true, notes: 'Discuss direct-write prototyping workflow.' }))
   })
+
+  it('saves a company as an active relationship', () => {
+    const dataset = getDataset()
+    const company = dataset.companies[0]
+    const onSave = vi.fn()
+    render(<CompanyDetail company={company} dataset={dataset} onSave={onSave} onClose={() => undefined}/>)
+
+    fireEvent.change(screen.getByLabelText('Relationship status'), { target: { value: 'working-with' } })
+    fireEvent.click(screen.getByText('Save prospect record'))
+
+    expect(onSave).toHaveBeenCalledWith(expect.objectContaining({ companyId: company.id, shortlisted: false, status: 'working-with' }))
+  })
 })
