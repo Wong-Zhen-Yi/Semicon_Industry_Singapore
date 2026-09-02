@@ -3,14 +3,8 @@ import { fireEvent, render, screen, within } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 import type { ProspectAnnotation } from '@shared/contract'
 import { getIndustry } from '../../electron/services/dataset'
+import { regionOf } from '@/lib/geo'
 import { EcosystemPage, ShortlistPage } from './Pages'
-
-vi.mock('react-leaflet', () => ({
-  MapContainer: ({ children }: { children: ReactNode }) => <div data-testid="facility-map">{children}</div>,
-  TileLayer: ({ className, opacity, url }: { className?: string; opacity?: number; url: string }) => <div data-testid="basemap" data-class-name={className} data-opacity={opacity} data-url={url}/>,
-  CircleMarker: ({ children }: { children: ReactNode }) => <div data-testid="facility-marker">{children}</div>,
-  Popup: ({ children }: { children: ReactNode }) => <div>{children}</div>,
-}))
 
 vi.mock('recharts', () => ({
   ResponsiveContainer: ({ children }: { children: ReactNode }) => <div>{children}</div>,
@@ -26,30 +20,28 @@ vi.mock('recharts', () => ({
 }))
 
 describe('EcosystemPage', () => {
-  it('renders the original street basemap and filters facility markers by stage', () => {
+  it('lists facilities by region and filters them by stage', () => {
     const payload = getIndustry()
     render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
 
-    expect(screen.getByTestId('basemap').getAttribute('data-url')).toBe('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png')
-    expect(screen.getByTestId('basemap').getAttribute('data-class-name')).toBeNull()
-    expect(screen.getByTestId('basemap').getAttribute('data-opacity')).toBe('1')
-    expect(screen.getAllByTestId('facility-marker')).toHaveLength(payload.dataset.facilities.length)
+    const facilityPanel = screen.getByText(`Singapore facilities · ${payload.dataset.facilities.length} sites`).closest('section')!
+    expect(within(facilityPanel).getAllByRole('button')).toHaveLength(payload.dataset.facilities.length)
 
     fireEvent.click(screen.getByRole('button', { name: /^Design & IP/ }))
     const designCompanyIds = new Set(payload.dataset.companies.filter((company) => company.valueChainStages.includes('design-ip')).map((company) => company.id))
     const designFacilities = payload.dataset.facilities.filter((facility) => designCompanyIds.has(facility.companyId))
-    expect(screen.getAllByTestId('facility-marker')).toHaveLength(designFacilities.length)
+    expect(within(screen.getByText(`Singapore facilities · ${designFacilities.length} sites`).closest('section')!).getAllByRole('button')).toHaveLength(designFacilities.length)
   })
 
-  it('opens the selected company from a facility popup', () => {
+  it('opens the selected company from a facility row', () => {
     const payload = getIndustry()
-    const facility = payload.dataset.facilities[0]
-    const company = payload.dataset.companies.find((entry) => entry.id === facility.companyId)!
     const onCompany = vi.fn()
     render(<EcosystemPage payload={payload} onCompany={onCompany}/>)
 
-    fireEvent.click(within(screen.getAllByTestId('facility-marker')[0]).getByRole('button'))
-    expect(onCompany).toHaveBeenCalledWith(company.id)
+    const facilityPanel = screen.getByText(`Singapore facilities · ${payload.dataset.facilities.length} sites`).closest('section')!
+    const firstNorthFacility = payload.dataset.facilities.find((facility) => regionOf(facility.latitude, facility.longitude) === 'North')!
+    fireEvent.click(within(facilityPanel).getAllByRole('button')[0])
+    expect(onCompany).toHaveBeenCalledWith(firstNorthFacility.companyId)
   })
 
   it('shows every company when the All button is selected', () => {

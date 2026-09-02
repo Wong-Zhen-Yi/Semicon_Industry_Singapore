@@ -1,13 +1,11 @@
 import { useMemo, useState } from 'react'
 import { createColumnHelper, flexRender, getCoreRowModel, getSortedRowModel, useReactTable, type SortingState } from '@tanstack/react-table'
 import { Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { CircleMarker, MapContainer, Popup, TileLayer } from 'react-leaflet'
 import { ExternalLink, Search } from 'lucide-react'
 import type { Company, FeedStatus, IndustryPayload, NewsPayload, ProspectAnnotation, ValueChainStage } from '@shared/contract'
 import { api } from '@/api/client'
 import { dateLabel, kindLabels, money, reviewDue, stageLabels } from '@/lib/format'
-import { MAP_VIEWBOX, REGIONS, SG_RINGS, projectX, projectY, regionOf, ringPoints } from '@/lib/geo'
-import { usePersistentState } from '@/lib/persist'
+import { REGIONS, regionOf } from '@/lib/geo'
 import { Button, Chip, Empty, MetricCard, Panel } from '@/components/ui'
 
 const COLORS = ['#22b8cf', '#4dd7e9', '#f0b44d', '#43d49b', '#7e8ce0', '#e07ea6', '#89b56c', '#ba8de1']
@@ -35,36 +33,24 @@ export function DashboardPage({ payload, news, onCompany }: { payload: IndustryP
   </div>
 }
 
-const MAP_VIEWS = ['light', 'street', 'dark', 'outline', 'schematic'] as const
-type MapView = (typeof MAP_VIEWS)[number]
-const mapViewLabels: Record<MapView, string> = { light: 'Light', street: 'Street', dark: 'Dark', outline: 'Outline', schematic: 'Schematic' }
-const basemaps = { light: { url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', className: undefined, opacity: 1, attribution: '&copy; OpenStreetMap contributors &copy; CARTO' }, street: { url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', className: undefined, opacity: 1, attribution: '&copy; OpenStreetMap contributors' }, dark: { url: 'https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png', className: undefined, opacity: 1, attribution: '&copy; OpenStreetMap contributors &copy; CARTO' } }
 const siteTypeColors: Record<string, string> = { 'Manufacturing / engineering site': '#22b8cf', 'Engineering / regional site': '#43d49b', 'Research facility': '#f0b44d' }
-const siteTypeColorsLight: Record<string, string> = { 'Manufacturing / engineering site': '#0e7490', 'Engineering / regional site': '#15803d', 'Research facility': '#b45309' }
-const siteColor = (siteType: string, light = false) => (light ? siteTypeColorsLight[siteType] ?? '#5b21b6' : siteTypeColors[siteType] ?? '#7e8ce0')
+const siteColor = (siteType: string) => siteTypeColors[siteType] ?? '#7e8ce0'
 
 export function EcosystemPage({ payload, onCompany }: { payload: IndustryPayload; onCompany: (id: string) => void }) {
   const [stage, setStage] = useState<ValueChainStage | 'all'>('all')
   const [showAllCompanies, setShowAllCompanies] = useState(false)
-  const [view, setView] = usePersistentState<MapView>('ecosystem.mapView', 'street', MAP_VIEWS)
   const companies = stage === 'all' ? payload.dataset.companies : payload.dataset.companies.filter((company) => company.valueChainStages.includes(stage))
   const visibleCompanies = showAllCompanies ? companies : companies.slice(0, 80)
   const companyIds = new Set(companies.map((company) => company.id))
   const facilities = payload.dataset.facilities.filter((facility) => companyIds.has(facility.companyId))
-  const mappedCompanyIds = new Set(facilities.map((facility) => facility.companyId))
-  const offMapCount = companies.filter((company) => !mappedCompanyIds.has(company.id)).length
+  const locatedCompanyIds = new Set(facilities.map((facility) => facility.companyId))
+  const unlocatedCount = companies.filter((company) => !locatedCompanyIds.has(company.id)).length
   const companyById = new Map(payload.dataset.companies.map((company) => [company.id, company]))
   const siteTypes = [...new Set(payload.dataset.facilities.map((facility) => facility.siteType))]
-  const light = view === 'light'
-  const basemap = basemaps[view === 'dark' || view === 'light' ? view : 'street']
   return <div className="flex min-h-0 flex-1 flex-col gap-2 p-2"><div className="flex shrink-0 flex-wrap gap-1"><Button active={stage === 'all' && !showAllCompanies} onClick={() => { setStage('all'); setShowAllCompanies(false) }}>All stages</Button><Button active={showAllCompanies} onClick={() => { setStage('all'); setShowAllCompanies(true) }}>All</Button>{payload.summary.byStage.map((entry) => <Button key={entry.stage} active={stage === entry.stage} onClick={() => { setStage(entry.stage); setShowAllCompanies(false) }}>{stageLabels[entry.stage]} <span className="num text-text-dim">{entry.count}</span></Button>)}</div><div className="grid min-h-0 flex-1 grid-cols-[1.1fr_1fr] gap-2">
-    <Panel title={showAllCompanies ? `Singapore company map · ${facilities.length} of ${companies.length} on map` : `Singapore facility map · ${facilities.length} sites`} actions={<div className="flex gap-1">{MAP_VIEWS.map((entry) => <Button key={entry} active={view === entry} onClick={() => setView(entry)} title={`${mapViewLabels[entry]} view`}>{mapViewLabels[entry]}</Button>)}</div>}>
-      <div className="min-h-0 flex-1">{view === 'schematic'
-        ? <div className="grid h-full grid-cols-4 gap-px bg-border">{REGIONS.map((region) => { const sites = facilities.filter((facility) => regionOf(facility.latitude, facility.longitude) === region); return <div key={region} className="flex min-h-0 flex-col overflow-auto bg-surface"><div className="sticky top-0 flex shrink-0 items-center gap-1 border-b border-border bg-surface-raised px-2 py-1 text-[11px] tracking-[.12em] text-text-muted uppercase">{region}<span className="num ml-auto text-text-dim">{sites.length}</span></div>{sites.length ? <div className="divide-y divide-border">{sites.map((facility) => <button key={facility.id} type="button" onClick={() => onCompany(facility.companyId)} className="flex w-full items-start gap-2 p-2 text-left hover:bg-surface-hover"><span className="mt-1 size-2 shrink-0 rounded-full" style={{ background: siteColor(facility.siteType) }}/><span className="min-w-0 flex-1"><span className="block truncate text-xs">{companyById.get(facility.companyId)?.name}</span><span className="block truncate text-[11px] text-text-dim">{facility.name}</span></span></button>)}</div> : <Empty>No sites.</Empty>}</div> })}</div>
-        : view === 'outline'
-        ? <svg viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`} preserveAspectRatio="xMidYMid meet" className="h-full w-full bg-bg" role="img" aria-label="Singapore facility outline map">{SG_RINGS.map((ring, index) => <polygon key={index} points={ringPoints(ring)} fill="#101f2e" stroke="#2b4c64" strokeWidth={1.5}/>)}{facilities.map((facility) => <g key={facility.id} className="cursor-pointer" onClick={() => onCompany(facility.companyId)}><title>{`${companyById.get(facility.companyId)?.name ?? facility.companyId} · ${facility.siteType}`}</title><circle cx={projectX(facility.longitude)} cy={projectY(facility.latitude)} r={8} fill={siteColor(facility.siteType)} fillOpacity={.85} stroke="#071019" strokeWidth={1.5}/></g>)}</svg>
-        : <MapContainer center={[1.3521, 103.8198]} zoom={11} className={`h-full w-full ${light ? 'map-light' : ''}`} preferCanvas><TileLayer key={view} attribution={basemap.attribution} url={basemap.url} className={basemap.className} opacity={basemap.opacity}/><>{facilities.map((facility) => <CircleMarker key={facility.id} center={[facility.latitude, facility.longitude]} radius={7} pathOptions={{ color: light ? '#ffffff' : siteColor(facility.siteType), fillColor: siteColor(facility.siteType, light), fillOpacity: light ? .95 : .82, weight: light ? 2 : 1 }}><Popup><button className="text-left" onClick={() => onCompany(facility.companyId)}><strong>{companyById.get(facility.companyId)?.name}</strong><br/><span>{facility.siteType}</span><br/><span>{facility.address}</span></button></Popup></CircleMarker>)}</></MapContainer>}</div>
-      <div className="flex shrink-0 flex-wrap items-center gap-3 border-t border-border px-2 py-1 text-[11px] text-text-dim">{siteTypes.map((siteType) => <span key={siteType} className="inline-flex items-center gap-1"><span className="size-2 rounded-full" style={{ background: siteColor(siteType, light) }}/>{siteType}</span>)}{showAllCompanies && offMapCount > 0 && <span className="ml-auto text-text-dim">{offMapCount} companies have no location data</span>}</div>
+    <Panel title={showAllCompanies ? `Singapore facilities · ${facilities.length} sites for ${companies.length} organisations` : `Singapore facilities · ${facilities.length} sites`}>
+      <div className="min-h-0 flex-1"><div className="grid h-full grid-cols-4 gap-px bg-border">{REGIONS.map((region) => { const sites = facilities.filter((facility) => regionOf(facility.latitude, facility.longitude) === region); return <div key={region} className="flex min-h-0 flex-col overflow-auto bg-surface"><div className="sticky top-0 flex shrink-0 items-center gap-1 border-b border-border bg-surface-raised px-2 py-1 text-[11px] tracking-[.12em] text-text-muted uppercase">{region}<span className="num ml-auto text-text-dim">{sites.length}</span></div>{sites.length ? <div className="divide-y divide-border">{sites.map((facility) => <button key={facility.id} type="button" onClick={() => onCompany(facility.companyId)} className="flex w-full items-start gap-2 p-2 text-left hover:bg-surface-hover"><span className="mt-1 size-2 shrink-0 rounded-full" style={{ background: siteColor(facility.siteType) }}/><span className="min-w-0 flex-1"><span className="block truncate text-xs">{companyById.get(facility.companyId)?.name}</span><span className="block truncate text-[11px] text-text-dim">{facility.name}</span></span></button>)}</div> : <Empty>No sites.</Empty>}</div> })}</div></div>
+      <div className="flex shrink-0 flex-wrap items-center gap-3 border-t border-border px-2 py-1 text-[11px] text-text-dim">{siteTypes.map((siteType) => <span key={siteType} className="inline-flex items-center gap-1"><span className="size-2 rounded-full" style={{ background: siteColor(siteType) }}/>{siteType}</span>)}{showAllCompanies && unlocatedCount > 0 && <span className="ml-auto text-text-dim">{unlocatedCount} companies have no location data</span>}</div>
     </Panel>
     <div className="grid min-h-0 grid-rows-[1fr_1fr] gap-2"><Panel title="Organisation mix"><div className="min-h-0 flex-1"><ResponsiveContainer width="100%" height="100%"><PieChart><Pie data={payload.summary.byKind} dataKey="count" nameKey="kind" innerRadius="42%" outerRadius="72%" paddingAngle={1}>{payload.summary.byKind.map((entry, index) => <Cell key={entry.kind} fill={COLORS[index % COLORS.length]}/>)}</Pie><Tooltip formatter={(value, _name, item) => [value, kindLabels[String(item.payload.kind)] ?? item.payload.kind]} contentStyle={{ background: '#101f2e', border: '1px solid #2b4c64' }}/></PieChart></ResponsiveContainer></div></Panel><Panel title={`Selected ecosystem · ${companies.length} organisations`}><div className="grid grid-cols-2 gap-px overflow-auto bg-border">{visibleCompanies.map((company) => <button type="button" onClick={() => onCompany(company.id)} key={company.id} className="bg-surface p-2 text-left hover:bg-surface-hover"><div className="truncate text-xs">{company.name}</div><div className="truncate text-[11px] text-text-dim">{company.segments.slice(0, 2).join(' · ')}</div></button>)}</div></Panel></div>
   </div></div>

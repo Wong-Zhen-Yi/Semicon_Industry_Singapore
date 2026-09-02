@@ -35,7 +35,8 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-a-star-institute-of-microelectronics"
+      "facility-a-star-ime-science-park",
+      "facility-a-star-nstic-rd-fab"
     ],
     "prospectTags": [
       {
@@ -102,7 +103,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-national-university-of-singapore"
+      "facility-nus-mnff"
     ],
     "prospectTags": [
       {
@@ -169,7 +170,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-nanyang-technological-university"
+      "facility-ntu-n2fc"
     ],
     "prospectTags": [
       {
@@ -226,7 +227,9 @@
       "process development"
     ],
     "facilityIds": [
-      "facility-globalfoundries"
+      "facility-globalfoundries-woodlands-200mm",
+      "facility-globalfoundries-woodlands-300mm",
+      "facility-globalfoundries-fab7h"
     ],
     "prospectTags": [
       {
@@ -293,7 +296,11 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-micron-semiconductor"
+      "facility-micron-fab10w",
+      "facility-micron-fab10x",
+      "facility-micron-bendemeer-assembly-test",
+      "facility-micron-singapore-hbm",
+      "facility-micron-new-nand-fab"
     ],
     "prospectTags": [
       {
@@ -336,11 +343,10 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Semiconductor manufacturer and regional R&D operator serving power, automotive and connected applications.",
+    "summary": "Semiconductor manufacturer with a Singapore backend test operation and regional R&D activities; no local wafer fab is evidenced.",
     "website": "https://www.infineon.com",
     "valueChainStages": [
       "design-ip",
-      "wafer-fab",
       "test-metrology"
     ],
     "segments": [
@@ -352,15 +358,12 @@
       "IC design",
       "semiconductor IP",
       "device engineering",
-      "wafer processing",
-      "cleanroom manufacturing",
-      "process development",
       "inspection",
       "measurement",
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-infineon-technologies"
+      "facility-infineon-kallang-test"
     ],
     "prospectTags": [
       {
@@ -388,7 +391,9 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-infineon-technologies"
+      "official-infineon-technologies",
+      "infineon-singapore-careers",
+      "infineon-singapore-iso9001"
     ],
     "lastVerifiedAt": "2026-08-31",
     "deepProfile": true
@@ -427,7 +432,8 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-stmicroelectronics"
+      "facility-stmicroelectronics-ang-mo-kio",
+      "facility-stmicroelectronics-toa-payoh"
     ],
     "prospectTags": [
       {
@@ -490,7 +496,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-systems-on-silicon-manufacturing-company"
+      "facility-ssmc-pasir-ris"
     ],
     "prospectTags": [
       {
@@ -533,8 +539,8 @@
     "lifecycle": "scaleup",
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Singapore specialty foundry focused on silicon photonics wafer manufacturing.",
-    "website": "https://www.advancedmicrofoundry.com",
+    "summary": "GlobalFoundries-owned Singapore specialty foundry focused on silicon photonics wafer manufacturing.",
+    "website": "https://www.advmf.com",
     "valueChainStages": [
       "wafer-fab",
       "test-metrology"
@@ -552,7 +558,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-advanced-micro-foundry"
+      "facility-advanced-micro-foundry-science-park"
     ],
     "prospectTags": [
       {
@@ -580,9 +586,11 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-advanced-micro-foundry"
+      "official-advanced-micro-foundry",
+      "amf-2025-brochure",
+      "gf-amf-acquisition"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-09-02",
     "deepProfile": true
   },
   {
@@ -617,7 +625,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-denselight-semiconductors"
+      "facility-denselight-changi"
     ],
     "prospectTags": [
       {
@@ -678,7 +686,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-silicon-box"
+      "facility-silicon-box-tampines"
     ],
     "prospectTags": [
       {
@@ -742,7 +750,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-vanguard-international-semiconductor"
+      "facility-vis-fab3e"
     ],
     "prospectTags": [
       {
@@ -802,9 +810,7 @@
       "shared facilities",
       "talent development"
     ],
-    "facilityIds": [
-      "facility-applied-materials"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "mla150",
@@ -853,9 +859,7 @@
       "assembly",
       "heterogeneous integration"
     ],
-    "facilityIds": [
-      "facility-asmpt"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "mla150",
@@ -914,9 +918,7 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [
-      "facility-kla"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "optical-surface-metrology",
@@ -960,9 +962,7 @@
       "precision automation",
       "process systems"
     ],
-    "facilityIds": [
-      "facility-lam-research"
-    ],
+    "facilityIds": [],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -995,9 +995,7 @@
       "precision automation",
       "process systems"
     ],
-    "facilityIds": [
-      "facility-tokyo-electron"
-    ],
+    "facilityIds": [],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -1033,9 +1031,7 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [
-      "facility-teradyne"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "optical-surface-metrology",
@@ -1086,7 +1082,9 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-united-test-and-assembly-center"
+      "facility-utac-serangoon",
+      "facility-utac-usg2",
+      "facility-utac-amk-manufacturing-services"
     ],
     "prospectTags": [
       {
@@ -1111,13 +1109,15 @@
   {
     "id": "stats-chippac",
     "name": "STATS ChipPAC",
-    "aliases": [],
+    "aliases": [
+      "JCET STATS ChipPAC"
+    ],
     "kind": "mnc",
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Provides outsourced semiconductor packaging, assembly and test services.",
-    "website": "https://www.statschippac.com",
+    "summary": "JCET Group's Singapore outsourced semiconductor packaging, assembly and test operation.",
+    "website": "https://www.jcetglobal.com",
     "valueChainStages": [
       "packaging",
       "test-metrology"
@@ -1136,7 +1136,8 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-stats-chippac"
+      "facility-stats-chippac-yishun",
+      "facility-stats-chippac-factory2"
     ],
     "prospectTags": [
       {
@@ -1164,7 +1165,9 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-stats-chippac"
+      "official-stats-chippac",
+      "stats-chippac-singapore-cert",
+      "jcet-stats-chippac-singapore"
     ],
     "lastVerifiedAt": "2026-08-31",
     "deepProfile": true
@@ -1198,9 +1201,7 @@
       "assembly",
       "heterogeneous integration"
     ],
-    "facilityIds": [
-      "facility-kulicke-and-soffa"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "mla150",
@@ -1263,7 +1264,9 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-siltronic"
+      "facility-siltronic-200mm",
+      "facility-siltronic-300mm",
+      "facility-siltronic-new-300mm"
     ],
     "prospectTags": [
       {
@@ -1323,7 +1326,8 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-soitec-microelectronics"
+      "facility-soitec-pr1",
+      "facility-soitec-pr1a"
     ],
     "prospectTags": [
       {
@@ -1372,9 +1376,7 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [
-      "facility-nxp-semiconductors"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "optical-surface-metrology",
@@ -1418,9 +1420,7 @@
       "semiconductor IP",
       "device engineering"
     ],
-    "facilityIds": [
-      "facility-marvell"
-    ],
+    "facilityIds": [],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -1453,9 +1453,7 @@
       "semiconductor IP",
       "device engineering"
     ],
-    "facilityIds": [
-      "facility-synopsys"
-    ],
+    "facilityIds": [],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -1488,9 +1486,7 @@
       "semiconductor IP",
       "device engineering"
     ],
-    "facilityIds": [
-      "facility-cadence-design-systems"
-    ],
+    "facilityIds": [],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -1531,9 +1527,7 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [
-      "facility-poet-technologies"
-    ],
+    "facilityIds": [],
     "prospectTags": [
       {
         "family": "mla150",
@@ -1593,7 +1587,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-lumileds"
+      "facility-lumileds-yishun"
     ],
     "prospectTags": [
       {
@@ -1658,7 +1652,7 @@
       "semiconductor test"
     ],
     "facilityIds": [
-      "facility-ams-osram"
+      "facility-ams-osram-nanospace"
     ],
     "prospectTags": [
       {
@@ -2695,15 +2689,55 @@
     "deepProfile": false
   },
   {
+    "id": "united-microelectronics-corporation",
+    "name": "United Microelectronics Corporation",
+    "aliases": [
+      "UMC"
+    ],
+    "kind": "mnc",
+    "lifecycle": "established",
+    "headquartersCountry": "International",
+    "singaporeRole": "Singapore specialty-foundry operator",
+    "summary": "Operates Fab 12i and its 300 mm specialty-process expansion in Pasir Ris Wafer Fab Park.",
+    "website": "https://www.umc.com",
+    "valueChainStages": [
+      "wafer-fab"
+    ],
+    "segments": [
+      "specialty foundry",
+      "automotive",
+      "IoT"
+    ],
+    "capabilities": [
+      "wafer processing",
+      "cleanroom manufacturing",
+      "process development"
+    ],
+    "facilityIds": [
+      "facility-umc-fab12i",
+      "facility-umc-fab12i-expansion"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "umc-fab12i",
+      "umc-singapore-expansion"
+    ],
+    "lastVerifiedAt": "2026-09-02",
+    "deepProfile": true
+  },
+  {
     "id": "visionpower-semiconductor-manufacturing-company",
     "name": "VisionPower Semiconductor Manufacturing Company",
-    "aliases": [],
+    "aliases": [
+      "VSMC"
+    ],
     "kind": "sg-company",
     "lifecycle": "established",
     "headquartersCountry": "Singapore",
-    "singaporeRole": "Singapore operating presence",
-    "summary": "Singapore-based specialty semiconductor manufacturing venture.",
-    "website": "https://ssia.org.sg/membership-directory/",
+    "singaporeRole": "Singapore specialty-foundry joint venture",
+    "summary": "VIS-NXP joint venture constructing a 300 mm specialty semiconductor fab in Tampines.",
+    "website": "https://www.vsmc.com",
     "valueChainStages": [
       "wafer-fab"
     ],
@@ -2716,13 +2750,16 @@
       "cleanroom manufacturing",
       "process development"
     ],
-    "facilityIds": [],
+    "facilityIds": [
+      "facility-vsmc-tampines"
+    ],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
-      "ssia-directory"
+      "ssia-directory",
+      "vsmc-singapore-fab"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-09-02",
     "deepProfile": false
   },
   {
@@ -3948,7 +3985,9 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [],
+    "facilityIds": [
+      "facility-ase-singapore"
+    ],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
@@ -3980,7 +4019,9 @@
       "measurement",
       "semiconductor test"
     ],
-    "facilityIds": [],
+    "facilityIds": [
+      "facility-ardentec-singapore"
+    ],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [

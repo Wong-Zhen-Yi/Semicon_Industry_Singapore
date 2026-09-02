@@ -8,7 +8,7 @@ import type { Company, DatasetSummary, IndustryDataset, IndustryPayload, Organis
 
 const dataset: IndustryDataset = {
   version: 1,
-  generatedAt: '2026-08-31',
+  generatedAt: '2026-09-02',
   companies: companies as Company[],
   facilities: facilities as IndustryDataset['facilities'],
   fundingRounds: fundingRounds as IndustryDataset['fundingRounds'],

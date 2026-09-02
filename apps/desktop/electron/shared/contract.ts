@@ -24,6 +24,9 @@ export type OrganisationKind = 'mnc' | 'sg-company' | 'startup' | 'research' | '
 export type Lifecycle = 'startup' | 'scaleup' | 'established' | 'institution'
 export type ValueChainStage = 'design-ip' | 'materials' | 'equipment' | 'wafer-fab' | 'packaging' | 'test-metrology' | 'services' | 'research-talent'
 export type ProductFamily = 'mla150' | 'optical-surface-metrology'
+export type FacilityCategory = 'front-end-fab' | 'wafer-materials' | 'packaging-test' | 'research-pilot'
+export type FacilityStatus = 'operational' | 'ramping' | 'under-construction' | 'announced'
+export type CoordinatePrecision = 'exact-address' | 'campus' | 'industrial-park'
 
 export interface ProspectTag {
   family: ProductFamily
@@ -62,6 +65,11 @@ export interface Facility {
   address: string
   latitude: number
   longitude: number
+  categories: FacilityCategory[]
+  status: FacilityStatus
+  statusAsOf: string
+  targetOperationalAt?: string
+  coordinatePrecision: CoordinatePrecision
   siteType: string
   activities: string[]
   cleanroomEvidence: string
@@ -202,6 +210,7 @@ export const CHANNELS = {
 export const TABS = [
   { id: 'dashboard', label: 'Dashboard' },
   { id: 'ecosystem', label: 'Ecosystem' },
+  { id: 'fab-map', label: 'Fab Map' },
   { id: 'companies', label: 'Companies' },
   { id: 'funding', label: 'Funding' },
   { id: 'signals', label: 'Signals' },

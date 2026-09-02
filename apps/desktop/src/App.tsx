@@ -7,6 +7,7 @@ import { api, queryKeys } from '@/api/client'
 import { CompanyDetail } from '@/components/CompanyDetail'
 import { Empty } from '@/components/ui'
 import { CompaniesPage, DashboardPage, EcosystemPage, FundingPage, SettingsPage, ShortlistPage, SignalsPage } from '@/pages/Pages'
+import { FabMapPage } from '@/pages/FabMapPage'
 
 export function App() {
   const [activeTab, setActiveTab] = useState('dashboard')
@@ -47,6 +48,7 @@ export function App() {
     <main className="relative flex min-h-0 flex-1 flex-col">
       {activeTab === 'dashboard' ? <DashboardPage payload={payload} news={news} onCompany={openCompany}/>
         : activeTab === 'ecosystem' ? <EcosystemPage payload={payload} onCompany={openCompany}/>
+        : activeTab === 'fab-map' ? <FabMapPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'companies' ? <CompaniesPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'funding' ? <FundingPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'signals' ? <SignalsPage news={news} companies={payload.dataset.companies} refreshing={newsQuery.isFetching} onRefresh={() => void newsQuery.refetch()} onCompany={openCompany}/>

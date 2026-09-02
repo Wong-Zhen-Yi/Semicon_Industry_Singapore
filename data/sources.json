@@ -1096,5 +1096,365 @@
     "publishedAt": "",
     "accessedAt": "2026-08-31",
     "primary": true
+  },
+  {
+    "id": "astar-ime-contact",
+    "title": "Institute of Microelectronics contact locations",
+    "publisher": "A*STAR Institute of Microelectronics",
+    "url": "https://www.a-star.edu.sg/ime/contact-us",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "astar-nstic-rd-fab",
+    "title": "National Semiconductor Translation and Innovation Centre",
+    "publisher": "A*STAR",
+    "url": "https://www.a-star.edu.sg/industries/semiconductor",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "gf-singapore-manufacturing",
+    "title": "GlobalFoundries manufacturing locations",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/manufacturing/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "gf-singapore-site-profile",
+    "title": "GlobalFoundries Singapore manufacturing site profile",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/wp-content/uploads/2022/04/GF_2020_CSR_Report-1.pdf",
+    "publishedAt": "2020-01-01",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "gf-singapore-fab7h",
+    "title": "GlobalFoundries opens Singapore expansion facility",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/news-and-events/news/globalfoundries-officially-opens-us4-billion-expansion-facility-in-singapore-creating-1000-new-jobs/",
+    "publishedAt": "2023-09-12",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "micron-singapore-locations",
+    "title": "Micron global locations: Singapore",
+    "publisher": "Micron Technology",
+    "url": "https://www.micron.com/about/locations",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "micron-singapore-iso9001",
+    "title": "Micron Singapore ISO 9001 certificate",
+    "publisher": "Micron Technology",
+    "url": "https://www.sg.micron.com/content/dam/micron/global/public/documents/about/certificate/micron-iso-9001-certificate.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "micron-singapore-nand-footprint",
+    "title": "Micron Singapore manufacturing footprint",
+    "publisher": "Micron Technology",
+    "url": "https://www.micron.com/about/blog/company/partners/micron-joins-the-wef-global-lighthouse-network",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "micron-singapore-hbm-2025",
+    "title": "Micron breaks ground on Singapore HBM advanced packaging facility",
+    "publisher": "Micron Technology",
+    "url": "https://investors.micron.com/news/press-release/2025/Micron-Breaks-Ground-on-New-HBM-Advanced-Packaging-Facility-in-Singapore-01-08-2025/default.aspx",
+    "publishedAt": "2025-01-08",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "micron-singapore-nand-2026",
+    "title": "Micron breaks ground on advanced Singapore wafer fabrication facility",
+    "publisher": "Micron Technology",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-Breaks-Ground-on-Advanced-Wafer-Fabrication-Facility-in-Singapore-01-26-2026/default.aspx",
+    "publishedAt": "2026-01-27",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "infineon-singapore-careers",
+    "title": "Infineon Singapore location and backend operations",
+    "publisher": "Infineon Technologies",
+    "url": "https://www.infineon.com/careers/our-locations/singapore",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "infineon-singapore-iso9001",
+    "title": "Infineon ISO 9001 group certificate",
+    "publisher": "Infineon Technologies",
+    "url": "https://www.infineon.com/content/dam/infineon/row/public/documents/corporate-quality/infineon-181646-9001-group-certificate-2022-en.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "st-singapore-site",
+    "title": "STMicroelectronics Singapore manufacturing site",
+    "publisher": "STMicroelectronics",
+    "url": "https://www.st.com/content/st_com/en/about/manufacturing-at-st/our-facilities/singapore-st-site.html",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "st-singapore-iso45001",
+    "title": "STMicroelectronics Toa Payoh ISO 45001 certificate",
+    "publisher": "STMicroelectronics",
+    "url": "https://www.st.com/content/dam/aboutus/sustainability/iso-certificates/pdf/st-toapayoh-iso45k-en.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "st-singapore-toa-payoh",
+    "title": "STMicroelectronics advances Singapore silicon carbide manufacturing",
+    "publisher": "STMicroelectronics",
+    "url": "https://newsroom.st.com/media-center/press-item.html/t4700.html",
+    "publishedAt": "2025-05-29",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "ssmc-company-profile",
+    "title": "Systems on Silicon Manufacturing Company profile",
+    "publisher": "SSMC",
+    "url": "https://www.ssmc.com/AboutUs/CompanyProfile",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "amf-2025-brochure",
+    "title": "Advanced Micro Foundry company brochure 2025",
+    "publisher": "Advanced Micro Foundry",
+    "url": "https://www.advmf.com/wp-content/uploads/2025/07/AMF-Brochure-2025.pdf",
+    "publishedAt": "2025-07-01",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "gf-amf-acquisition",
+    "title": "GlobalFoundries acquires Advanced Micro Foundry",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/gf-press-release/globalfoundries-acquires-advanced-micro-foundry-accelerating-silicon-photonics-global-leadership-and-expanding-ai-infrastructure-portfolio/",
+    "publishedAt": "2025-11-18",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "denselight-manufacturing",
+    "title": "DenseLight end-to-end manufacturing capabilities",
+    "publisher": "DenseLight Semiconductors",
+    "url": "https://www.denselight.com/end-to-end-manufacturing-capabilities/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-singapore-factory",
+    "title": "Silicon Box semiconductor packaging services and Singapore factory",
+    "publisher": "Silicon Box",
+    "url": "https://www.silicon-box.com/services",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "vis-singapore-iso9001",
+    "title": "Vanguard International Semiconductor Singapore ISO 9001 certificate",
+    "publisher": "Vanguard International Semiconductor",
+    "url": "https://esg.tsmc.com/file/public/ISO%209001_VIS_e.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "umc-fab12i",
+    "title": "UMC Fab 12i manufacturing information",
+    "publisher": "United Microelectronics Corporation",
+    "url": "https://www.umc.com/zh-CN/Html/fab_information",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "umc-singapore-address",
+    "title": "UMC Singapore registered facility address",
+    "publisher": "United Microelectronics Corporation",
+    "url": "https://mybuyer.umc.com/User/Home/Application",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "umc-singapore-expansion",
+    "title": "UMC Singapore Fab 12i expansion opens",
+    "publisher": "United Microelectronics Corporation",
+    "url": "https://www.umc.com/en/News/press_release/Content/corporate/20250401",
+    "publishedAt": "2025-04-01",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "vsmc-singapore-fab",
+    "title": "VSMC Singapore 300mm wafer fab",
+    "publisher": "Venture Semiconductor Manufacturing Company",
+    "url": "https://www.vsmc.com/services",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "siltronic-singapore-sites",
+    "title": "Siltronic Singapore production sites",
+    "publisher": "Siltronic",
+    "url": "https://www.siltronic.com/en/our-company/sites.html",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "siltronic-new-singapore-fab",
+    "title": "Siltronic inaugurates new Singapore wafer fab",
+    "publisher": "Singapore Economic Development Board",
+    "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/siltronic-ag-celebrates-the-inauguration-of-the-new-fab-in-singapore.html",
+    "publishedAt": "2024-06-12",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "soitec-singapore-contact",
+    "title": "Soitec Singapore contact location",
+    "publisher": "Soitec",
+    "url": "https://www.soitec.com/home/group/contact",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "soitec-semiconductor-fabs",
+    "title": "Soitec semiconductor fabrication sites",
+    "publisher": "Soitec",
+    "url": "https://www.soitec.com/home/technology/manufacturing/semiconductor-fabs",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "soitec-singapore-expansion",
+    "title": "Soitec breaks ground on Singapore fab extension",
+    "publisher": "Soitec",
+    "url": "https://www.soitec.com/home/group/corporate/newsroom/press-releases/2022/12/09/soitec-breaks-ground-on-singapore-fab-extension-to-grow-its-global-semiconductor-wafer-production-capacity",
+    "publishedAt": "2022-12-09",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "utac-singapore-locations",
+    "title": "UTAC Singapore locations",
+    "publisher": "UTAC",
+    "url": "https://utacgroup.com/contact-us/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "utac-assembly-test",
+    "title": "UTAC semiconductor assembly and test services",
+    "publisher": "UTAC",
+    "url": "https://utacgroup.com/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "utac-usg2-opening",
+    "title": "UTAC opens second Singapore manufacturing facility",
+    "publisher": "UTAC",
+    "url": "https://utacgroup.com/wp-content/uploads/2025/01/2006-04-20-MediaRelease200406-1.pdf",
+    "publishedAt": "2006-04-20",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "stats-chippac-singapore-cert",
+    "title": "STATS ChipPAC Singapore ISO 22301 certificate",
+    "publisher": "JCET Group",
+    "url": "https://jcetglobal.com/uploads/SCS%20ISO%2022301.pdf",
+    "publishedAt": "2023-11-15",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "jcet-stats-chippac-singapore",
+    "title": "JCET Singapore business and manufacturing overview",
+    "publisher": "JCET Group",
+    "url": "https://www.jcetglobal.com/kr/site/detailscon/555",
+    "publishedAt": "2018-05-02",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "ase-global-manufacturing",
+    "title": "ASE global manufacturing facilities",
+    "publisher": "ASE",
+    "url": "https://ase.aseglobal.com/about-ase/manufacturing-facilities/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "ardentec-singapore-contact",
+    "title": "Ardentec Singapore location",
+    "publisher": "Ardentec",
+    "url": "https://www.ardentec.com/?m=10",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "ardentec-singapore-cert",
+    "title": "Ardentec Singapore IATF 16949 certificate",
+    "publisher": "Ardentec",
+    "url": "https://web.ardentec.com/UserFiles/ASGP%20IATF%2016949-2016%20Cert%20SG19-81841734_2025-0108%20to%202028-0107.pdf",
+    "publishedAt": "2025-01-08",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "lumileds-factories",
+    "title": "Lumileds global factory locations",
+    "publisher": "Lumileds",
+    "url": "https://lumileds.com/company/contact/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "ams-singapore-manufacturing",
+    "title": "ams expands Singapore optical-sensor manufacturing",
+    "publisher": "ams OSRAM",
+    "url": "https://ams-osram.com/de/news/press-releases/ams-further-expands-singapore-manufacturing-capacity-to-address-global-demand-for-optical-sensor-solutions",
+    "publishedAt": "2017-09-20",
+    "accessedAt": "2026-09-02",
+    "primary": true
   }
 ]
