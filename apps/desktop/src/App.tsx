@@ -27,14 +27,15 @@ export function App() {
   const annotations = annotationQuery.data?.data ?? []
   const selectedCompany = payload?.dataset.companies.find((company) => company.id === selectedCompanyId)
 
-  const openCompany = useCallback((id: string) => { setSelectedCompanyId(id); setActiveTab('companies') }, [])
+  const openCompany = useCallback((id: string) => setSelectedCompanyId(id), [])
+  const openTab = useCallback((id: string) => { setSelectedCompanyId(null); setActiveTab(id) }, [])
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if ((event.ctrlKey && event.key.toLowerCase() === 'k') || (!event.ctrlKey && !event.altKey && event.key === '`')) { event.preventDefault(); setCommandOpen((value) => !value); return }
       if (event.key === 'Escape') { setCommandOpen(false); setSelectedCompanyId(null); return }
       if (event.key === 'F5') { event.preventDefault(); void Promise.all([industryQuery.refetch(), newsQuery.refetch()]) }
-      if (event.key === 'Tab' && event.ctrlKey) { event.preventDefault(); setActiveTab((current) => { const index = TABS.findIndex((tab) => tab.id === current); return TABS[(index + (event.shiftKey ? -1 : 1) + TABS.length) % TABS.length].id }) }
+      if (event.key === 'Tab' && event.ctrlKey) { event.preventDefault(); setSelectedCompanyId(null); setActiveTab((current) => { const index = TABS.findIndex((tab) => tab.id === current); return TABS[(index + (event.shiftKey ? -1 : 1) + TABS.length) % TABS.length].id }) }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -44,7 +45,7 @@ export function App() {
   if (!payload) return <div className="flex h-full items-center justify-center bg-bg text-down">The reviewed dataset could not be loaded.</div>
 
   return <div className="flex h-full flex-col bg-bg">
-    <TopBar activeTab={activeTab} onTab={setActiveTab} onSearch={() => setCommandOpen(true)} onRefresh={() => void Promise.all([industryQuery.refetch(), newsQuery.refetch()])} refreshing={industryQuery.isFetching || newsQuery.isFetching}/>
+    <TopBar activeTab={activeTab} onTab={openTab} onSearch={() => setCommandOpen(true)} onRefresh={() => void Promise.all([industryQuery.refetch(), newsQuery.refetch()])} refreshing={industryQuery.isFetching || newsQuery.isFetching}/>
     <main className="relative flex min-h-0 flex-1 flex-col">
       {activeTab === 'dashboard' ? <DashboardPage payload={payload} news={news} onCompany={openCompany}/>
         : activeTab === 'ecosystem' ? <EcosystemPage payload={payload} onCompany={openCompany}/>
@@ -58,7 +59,7 @@ export function App() {
       {selectedCompany ? <CompanyDetail company={selectedCompany} dataset={payload.dataset} annotation={annotations.find((entry) => entry.companyId === selectedCompany.id)} onSave={(value) => annotationMutation.mutate(value)} onClose={() => setSelectedCompanyId(null)}/> : null}
     </main>
     <StatusBar source={industryQuery.data?.meta.source ?? ''} newsFreshness={newsQuery.data?.meta.freshness ?? 'failed'} fetchedAt={newsQuery.data?.meta.fetchedAt ?? industryQuery.data?.meta.fetchedAt ?? 0} feeds={news?.feeds.length ?? 0}/>
-    {commandOpen ? <CommandPalette companies={payload.dataset.companies} query={commandQuery} onQuery={setCommandQuery} onClose={() => setCommandOpen(false)} onCompany={(id) => { setCommandOpen(false); setCommandQuery(''); openCompany(id) }} onTab={(id) => { setCommandOpen(false); setCommandQuery(''); setActiveTab(id) }}/>: null}
+    {commandOpen ? <CommandPalette companies={payload.dataset.companies} query={commandQuery} onQuery={setCommandQuery} onClose={() => setCommandOpen(false)} onCompany={(id) => { setCommandOpen(false); setCommandQuery(''); openCompany(id) }}/>: null}
   </div>
 }
 
@@ -82,7 +83,7 @@ function StatusBar({ source, newsFreshness, fetchedAt, feeds }: { source: string
   return <footer className="flex h-8 shrink-0 items-center gap-3 border-t border-border bg-surface px-2 text-2xs"><Database size={12} className="text-accent"/><span className="text-up">Reviewed data: OK</span><span className="text-text-dim">|</span><span className={tone}>Live news: {newsFreshness}</span><span className="text-text-dim">{feeds} feeds</span><span className="ml-auto text-text-dim">{source}</span><span className="text-text-dim">|</span><span className="num text-text-muted">{fetchedAt ? new Date(fetchedAt).toLocaleString('en-SG') : 'not refreshed'}</span></footer>
 }
 
-function CommandPalette({ companies, query, onQuery, onClose, onCompany, onTab }: { companies: Company[]; query: string; onQuery: (value: string) => void; onClose: () => void; onCompany: (id: string) => void; onTab: (id: string) => void }) {
+function CommandPalette({ companies, query, onQuery, onClose, onCompany }: { companies: Company[]; query: string; onQuery: (value: string) => void; onClose: () => void; onCompany: (id: string) => void }) {
   const results = useMemo(() => companies.filter((company) => `${company.name} ${company.summary} ${company.segments.join(' ')}`.toLowerCase().includes(query.toLowerCase())).slice(0, 10), [companies, query])
-  return <div className="fixed inset-0 z-50 flex justify-center bg-black/70 pt-[10vh]" onMouseDown={(event) => { if (event.currentTarget === event.target) onClose() }}><div className="flex h-fit max-h-[70vh] w-[44rem] flex-col border border-accent bg-bg shadow-2xl"><div className="flex h-12 items-center border-b border-border px-3"><Search size={16} className="text-accent"/><input autoFocus value={query} onChange={(event) => onQuery(event.target.value)} placeholder="Search organisations, capabilities, or open a workspace…" className="h-full flex-1 bg-transparent px-3 text-sm outline-none"/><button onClick={onClose}><X size={16}/></button></div><div className="max-h-[55vh] overflow-auto">{!query ? <><div className="px-3 py-2 text-[10px] tracking-widest text-text-dim uppercase">Workspaces</div>{TABS.map((tab) => <button key={tab.id} onClick={() => onTab(tab.id)} className="flex w-full items-center px-3 py-2 text-left text-xs hover:bg-surface-hover"><span>{tab.label}</span><span className="ml-auto text-text-dim">Open workspace</span></button>)}</> : results.length ? <><div className="px-3 py-2 text-[10px] tracking-widest text-text-dim uppercase">Companies</div>{results.map((company) => <button key={company.id} onClick={() => onCompany(company.id)} className="w-full border-t border-border/40 px-3 py-2 text-left hover:bg-surface-hover"><div className="text-xs">{company.name}</div><div className="mt-1 truncate text-2xs text-text-dim">{company.summary}</div></button>)}</> : <Empty>No matching organisation.</Empty>}</div></div></div>
+  return <div className="fixed inset-0 z-50 flex justify-center bg-black/70 pt-[10vh]" onMouseDown={(event) => { if (event.currentTarget === event.target) onClose() }}><div className="flex h-fit max-h-[70vh] w-[44rem] flex-col border border-accent bg-bg shadow-2xl"><div className="flex h-12 items-center border-b border-border px-3"><Search size={16} className="text-accent"/><input autoFocus value={query} onChange={(event) => onQuery(event.target.value)} placeholder="Search organisations and capabilities…" className="h-full flex-1 bg-transparent px-3 text-sm outline-none"/><button onClick={onClose}><X size={16}/></button></div><div className="max-h-[55vh] overflow-auto">{!query ? <Empty>Start typing to search companies.</Empty> : results.length ? <><div className="px-3 py-2 text-[10px] tracking-widest text-text-dim uppercase">Companies</div>{results.map((company) => <button key={company.id} onClick={() => onCompany(company.id)} className="w-full border-t border-border/40 px-3 py-2 text-left hover:bg-surface-hover"><div className="text-xs">{company.name}</div><div className="mt-1 truncate text-2xs text-text-dim">{company.summary}</div></button>)}</> : <Empty>No matching organisation.</Empty>}</div></div></div>
 }
