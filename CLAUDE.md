@@ -17,7 +17,8 @@ npm run check
 - `npm run test` — Vitest (happy-dom), covering `apps/desktop/electron/**/*.test.ts` and `apps/desktop/src/**/*.test.tsx`.
 - Single test file / name: `npm test --workspace singapore-semiconductor-terminal-desktop -- src/pages/Pages.test.tsx -t 'name'`
 - `npm run smoke --workspace singapore-semiconductor-terminal-desktop` — Playwright-driven Electron smoke test; requires a prior `npm run build`.
-- `node scripts/generate-seed.mjs` — regenerates every file in `data/` from the tables inside the script. Destructive: it overwrites hand-curated records, so treat `data/` as the source of truth and only rerun the generator deliberately.
+
+There is no generator for `data/`: the JSON files are hand-curated and are the source of truth. Edit them directly following `CURATION.md`.
 
 ## Architecture
 
@@ -42,11 +43,11 @@ Live headlines must never mutate reviewed facts. Promoting a headline into the d
 
 ### Data invariants enforced by `scripts/validate-data.mjs`
 
-IDs unique across each collection; every company/facility/round/metric carries `sourceIds` resolving into `sources.json`; facility coordinates inside Singapore's bounding box; every `prospectTag` needs non-empty `evidence` plus sources; floors of ≥120 companies and ≥30 deep profiles. Funding amounts keep their announced `currency` and are never auto-converted (`amount: null` means undisclosed).
+IDs unique across each collection; every company/facility/round/metric carries `sourceIds` resolving into `sources.json`; every `prospectTag` needs non-empty `evidence` plus sources; floors of ≥120 companies and ≥30 deep profiles. Facilities additionally need: non-empty `categories` from the `FacilityCategory` enum, a valid `status` with a `YYYY-MM-DD` `statusAsOf` (optional `targetOperationalAt` as `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`), a `coordinatePrecision`, coordinates inside Singapore's bounding box, a real address containing a six-digit Singapore postal code, the narrative fields (`siteType`, `role`, `activities`, `cleanroomEvidence`), and at least one source flagged `primary: true`. Sources must have http(s) URLs and well-formed `accessedAt`/`publishedAt` dates. Funding amounts keep their announced `currency` and are never auto-converted (`amount: null` means undisclosed).
 
 ## Conventions
 
 - Tailwind v4, configured entirely through `@theme` tokens in `src/styles/theme.css` (dark terminal palette, `.num` for tabular figures, `.drag`/`.no-drag` for the custom title bar). No tailwind.config file — add design tokens to `@theme`.
-- Shared primitives live in `src/components/ui.tsx` (`Panel`, `Button`, `Chip`, `MetricCard`, `Empty`); all seven tab pages are in the single `src/pages/Pages.tsx`.
+- Shared primitives live in `src/components/ui.tsx` (`Panel`, `Button`, `Chip`, `MetricCard`, `Empty`). Seven of the eight tab pages are in the single `src/pages/Pages.tsx`; Fab Map lives in `src/pages/FabMapPage.tsx` (with `fabLocations()` and the North/West/Central/East bucketing in `src/lib/geo.ts`). `App.tsx` switches pages on `activeTab` via `openTab`, which also clears the selected company.
 - Dense, single-line style with long lines and ternary chains rather than early returns; TS is `strict` with `noUnusedLocals`/`noUnusedParameters`.
 - Renderer tests mock `react-leaflet` and `recharts` (see `src/pages/Pages.test.tsx`) and assert against the real dataset via `getIndustry()`, so dataset edits can break UI tests.

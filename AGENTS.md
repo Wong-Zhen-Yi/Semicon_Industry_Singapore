@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-This repository contains a Windows Electron research terminal. The npm workspace lives in `apps/desktop/`: `electron/` contains the main process, preload bridge, IPC services, and shared contracts; `src/` contains the React 19 renderer, pages, components, styles, and API client. Reviewed industry records are stored in `data/*.json`. Root-level `scripts/` validate or regenerate those records. Keep live RSS discovery separate from reviewed facts, and follow `CURATION.md` when updating data.
+This repository contains a Windows Electron research terminal. The npm workspace lives in `apps/desktop/`: `electron/` contains the main process, preload bridge, IPC services, and shared contracts; `src/` contains the React 19 renderer, pages, components, styles, and API client. Reviewed industry records are stored in `data/*.json`. The root-level `scripts/` directory validates those records. Keep live RSS discovery separate from reviewed facts, and follow `CURATION.md` when updating data.
 
 ## Build, Test, and Development Commands
 
@@ -17,7 +17,7 @@ Run commands from the repository root:
 - `npm run check` runs validation, typechecking, tests, and build; use it before submitting changes.
 - `npm run smoke --workspace singapore-semiconductor-terminal-desktop` runs the Electron smoke test after a build.
 
-Do not run `npm run generate:seed` casually: it overwrites the curated files in `data/`.
+There is no seed generator; `data/*.json` is hand-curated and edited directly.
 
 ## Coding Style & Naming Conventions
 
@@ -29,4 +29,4 @@ Vitest discovers tests under `apps/desktop/electron/**/*.test.ts` and `apps/desk
 
 ## Commit & Pull Request Guidelines
 
-History currently contains only `Initial commit`, so no mature convention exists. Use short, imperative subjects such as `Add facility source validation`, and keep each commit focused. Pull requests should explain the user-visible change, identify data sources or linked issues, list verification performed, and include screenshots for UI changes. Review the diff for unintended generated-data changes before committing.
+Use short, imperative subjects such as `Add Fab Map page and extend facility model`, and keep each commit focused. Pull requests should explain the user-visible change, identify data sources or linked issues, list verification performed, and include screenshots for UI changes. Review the diff for unintended generated-data changes before committing.
