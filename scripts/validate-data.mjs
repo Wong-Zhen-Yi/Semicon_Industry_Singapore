@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises'
 
 const read = async (name) => JSON.parse(await readFile(new URL(`../data/${name}`, import.meta.url), 'utf8'))
-const [companies, facilities, rounds, metrics, sources, feeds] = await Promise.all(['companies.json', 'facilities.json', 'funding-rounds.json', 'industry-metrics.json', 'sources.json', 'news-feeds.json'].map(read))
+const [companies, facilities, rounds, metrics, sources, feeds, supplierData] = await Promise.all(['companies.json', 'facilities.json', 'funding-rounds.json', 'industry-metrics.json', 'sources.json', 'news-feeds.json', 'suppliers.json'].map(read))
+const { suppliers, machines } = supplierData
 const errors = []
 const unique = (rows, label) => {
   const seen = new Set()
@@ -14,6 +15,8 @@ const roundIds = unique(rounds, 'funding rounds')
 unique(metrics, 'metrics')
 const sourceIds = unique(sources, 'sources')
 unique(feeds, 'news feeds')
+const supplierIds = unique(suppliers, 'suppliers')
+const machineIds = unique(machines, 'supplier machines')
 const sourcesById = new Map(sources.map((source) => [source.id, source]))
 const facilityCategories = new Set(['front-end-fab', 'wafer-materials', 'packaging-test', 'research-pilot'])
 const facilityStatuses = new Set(['operational', 'ramping', 'under-construction', 'announced'])
@@ -55,7 +58,23 @@ for (const source of sources) {
   if (source.publishedAt && (!reviewedDate.test(source.publishedAt) || Number.isNaN(Date.parse(source.publishedAt)))) errors.push(`source ${source.id}: malformed publication date`)
 }
 for (const feed of feeds) { try { new URL(feed.url) } catch { errors.push(`feed ${feed.id}: invalid URL`) } }
+for (const supplier of suppliers) {
+  requireSources(supplier, 'supplier')
+  if (!supplier.name || !supplier.summary || !supplier.specialties?.length || !reviewedDate.test(supplier.lastVerifiedAt ?? '')) errors.push(`supplier ${supplier.id}: missing core reviewed fields`)
+  try { new URL(supplier.website) } catch { errors.push(`supplier ${supplier.id}: invalid website`) }
+  for (const id of supplier.machineIds ?? []) {
+    const machine = machines.find((entry) => entry.id === id)
+    if (!machineIds.has(id)) errors.push(`supplier ${supplier.id}: unknown machine ${id}`)
+    else if (machine.supplierId !== supplier.id) errors.push(`supplier ${supplier.id}: machine ${id} belongs to another supplier`)
+  }
+}
+for (const machine of machines) {
+  requireSources(machine, 'supplier machine')
+  if (!supplierIds.has(machine.supplierId)) errors.push(`supplier machine ${machine.id}: unknown supplier`)
+  if (!machine.name || !machine.summary || !machine.applications?.length || !machine.highlights?.length || !reviewedDate.test(machine.lastVerifiedAt ?? '')) errors.push(`supplier machine ${machine.id}: missing core reviewed fields`)
+  try { new URL(machine.productUrl) } catch { errors.push(`supplier machine ${machine.id}: invalid product URL`) }
+}
 if (companies.length < 120) errors.push(`expected at least 120 companies, found ${companies.length}`)
 if (companies.filter((company) => company.deepProfile).length < 30) errors.push('expected at least 30 deep profiles')
 if (errors.length) { console.error(errors.join('\n')); process.exit(1) }
-console.log(`Validated ${companies.length} organisations, ${facilities.length} facilities, ${rounds.length} funding rounds, ${sources.length} sources and ${feeds.length} feeds.`)
+console.log(`Validated ${companies.length} organisations, ${facilities.length} facilities, ${rounds.length} funding rounds, ${suppliers.length} suppliers, ${machines.length} machines, ${sources.length} sources and ${feeds.length} feeds.`)

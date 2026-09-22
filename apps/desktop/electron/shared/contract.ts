@@ -27,6 +27,8 @@ export type ProductFamily = 'mla150' | 'optical-surface-metrology'
 export type FacilityCategory = 'front-end-fab' | 'wafer-materials' | 'packaging-test' | 'research-pilot'
 export type FacilityStatus = 'operational' | 'ramping' | 'under-construction' | 'announced'
 export type CoordinatePrecision = 'exact-address' | 'campus' | 'industrial-park'
+export type MachineMarket = 'research-development' | 'industrial'
+export type MachineCategory = 'maskless-aligner' | 'laser-lithography' | 'maskless-stepper' | 'nanolithography' | 'volume-pattern-generator' | 'mask-writer'
 
 export interface ProspectTag {
   family: ProductFamily
@@ -110,6 +112,33 @@ export interface SourceRecord {
   primary: boolean
 }
 
+export interface Supplier {
+  id: string
+  name: string
+  headquarters: string
+  website: string
+  summary: string
+  specialties: string[]
+  machineIds: string[]
+  sourceIds: string[]
+  lastVerifiedAt: string
+}
+
+export interface SupplierMachine {
+  id: string
+  supplierId: string
+  name: string
+  category: MachineCategory
+  market: MachineMarket
+  tagline: string
+  summary: string
+  applications: string[]
+  highlights: Array<{ label: string; value: string }>
+  productUrl: string
+  sourceIds: string[]
+  lastVerifiedAt: string
+}
+
 export interface NewsFeedConfig {
   id: string
   name: string
@@ -126,6 +155,8 @@ export interface IndustryDataset {
   metrics: IndustryMetric[]
   sources: SourceRecord[]
   newsFeeds: NewsFeedConfig[]
+  suppliers: Supplier[]
+  supplierMachines: SupplierMachine[]
 }
 
 export interface DatasetSummary {
@@ -212,6 +243,7 @@ export const TABS = [
   { id: 'ecosystem', label: 'Ecosystem' },
   { id: 'fab-map', label: 'Fab Map' },
   { id: 'companies', label: 'Companies' },
+  { id: 'suppliers', label: 'Suppliers' },
   { id: 'funding', label: 'Funding' },
   { id: 'signals', label: 'Signals' },
   { id: 'shortlist', label: 'Shortlist' },

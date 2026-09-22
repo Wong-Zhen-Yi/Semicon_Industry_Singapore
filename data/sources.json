@@ -27,6 +27,96 @@
     "primary": true
   },
   {
+    "id": "heidelberg-products",
+    "title": "Products",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/products/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-umla",
+    "title": "µMLA Maskless Aligner",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/%CE%BCmla/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-dwl66",
+    "title": "DWL 66+ Laser Lithography System",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/dwl-66/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-vpg300di",
+    "title": "VPG 300 DI Maskless Stepper",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/vpg-300-di/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-nanofrazor",
+    "title": "NanoFrazor Nanolithography Tool",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/nanofrazor/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-mla300",
+    "title": "MLA 300 Maskless Aligner",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/mla300/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-dwl2000-4000",
+    "title": "DWL 2000 GS / DWL 4000 GS Laser Lithography Systems",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/dwl-2000-4000-gs/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-vpg200-800",
+    "title": "VPG+ 200 / 400 / 800 Volume Pattern Generators",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/vpg-200-400-800/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-vpg1400-1850",
+    "title": "VPG+ 1400 / 1850 FPD Volume Pattern Generators",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/vpg-1400-1850-fpd/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "heidelberg-ultra",
+    "title": "ULTRA Semiconductor Mask Writer",
+    "publisher": "Heidelberg Instruments",
+    "url": "https://heidelberg-instruments.com/product/ultra/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
     "id": "astar-ime-fab",
     "title": "IME Fab Services",
     "publisher": "A*STAR Institute of Microelectronics",
@@ -1455,6 +1545,42 @@
     "url": "https://ams-osram.com/de/news/press-releases/ams-further-expands-singapore-manufacturing-capacity-to-address-global-demand-for-optical-sensor-solutions",
     "publishedAt": "2017-09-20",
     "accessedAt": "2026-09-02",
+    "primary": true
+  },
+  {
+    "id": "enlitho-overview",
+    "title": "Enlitho company overview",
+    "publisher": "Enlitho",
+    "url": "https://www.enlitho.com.sg/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "enlitho-products",
+    "title": "Enlitho products and services",
+    "publisher": "Enlitho",
+    "url": "https://www.enlitho.com.sg/products",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "enlitho-contact",
+    "title": "Enlitho Singapore facility contact details",
+    "publisher": "Enlitho",
+    "url": "https://enlitho.com.sg/contact",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "sutd-startup-directory",
+    "title": "SUTD start-up directory",
+    "publisher": "Singapore University of Technology and Design",
+    "url": "https://www.sutd.edu.sg/enterprise/venture-innovation-entrepreneurship/directory/start-up/",
+    "publishedAt": "",
+    "accessedAt": "2026-09-21",
     "primary": true
   }
 ]

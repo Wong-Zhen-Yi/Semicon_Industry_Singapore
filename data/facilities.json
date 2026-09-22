@@ -1202,5 +1202,36 @@
     "sourceIds": [
       "ams-singapore-manufacturing"
     ]
+  },
+  {
+    "id": "facility-enlitho-kaki-bukit",
+    "companyId": "enlitho",
+    "name": "Enlitho Kaki Bukit cleanroom facility",
+    "address": "4 Kaki Bukit Avenue 1, #01-01, Singapore 417939",
+    "latitude": 1.332626,
+    "longitude": 103.903785,
+    "categories": [
+      "research-pilot"
+    ],
+    "status": "operational",
+    "statusAsOf": "2026-09-21",
+    "coordinatePrecision": "exact-address",
+    "siteType": "Commercial micro-nanofabrication cleanroom and R&D facility",
+    "activities": [
+      "precision lithography",
+      "micro- and nanofabrication",
+      "prototype development",
+      "nickel master mould fabrication",
+      "precision replication"
+    ],
+    "cleanroomEvidence": "Enlitho identifies this address as its Singapore facility and reports full cleanroom capabilities supporting precision lithography and joint R&D collaborations.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "enlitho-overview",
+      "enlitho-products",
+      "enlitho-contact"
+    ]
   }
 ]

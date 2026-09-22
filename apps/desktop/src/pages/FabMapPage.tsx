@@ -39,7 +39,7 @@ export function fabLocations(payload: IndustryPayload): FabLocation[] {
   return payload.dataset.facilities.flatMap((facility) => {
     const company = companyById.get(facility.companyId)
     return company && facility.categories.length ? [{ facility, company }] : []
-  })
+  }).sort((a, b) => b.company.lastVerifiedAt.localeCompare(a.company.lastVerifiedAt) || a.company.name.localeCompare(b.company.name) || a.facility.name.localeCompare(b.facility.name))
 }
 
 function groupLocations(locations: FabLocation[]): LocationGroup[] {

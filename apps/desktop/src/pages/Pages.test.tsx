@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from 'vitest'
 import type { ProspectAnnotation } from '@shared/contract'
 import { getIndustry } from '../../electron/services/dataset'
 import { regionOf } from '@/lib/geo'
-import { EcosystemPage, ShortlistPage } from './Pages'
+import { CompaniesPage, DashboardPage, EcosystemPage, ShortlistPage } from './Pages'
 
 vi.mock('recharts', () => ({
   ResponsiveContainer: ({ children }: { children: ReactNode }) => <div>{children}</div>,
@@ -18,6 +18,31 @@ vi.mock('recharts', () => ({
   XAxis: () => null,
   YAxis: () => null,
 }))
+
+describe('Enlitho visibility', () => {
+  it('surfaces Enlitho in the dashboard recent-organisations panel', () => {
+    const onCompany = vi.fn()
+    render(<DashboardPage payload={getIndustry()} onCompany={onCompany}/>)
+
+    const panel = screen.getByText('Recently verified organisations').closest('section')!
+    fireEvent.click(within(panel).getByRole('button', { name: /Enlitho/ }))
+    expect(onCompany).toHaveBeenCalledWith('enlitho')
+  })
+
+  it('shows Enlitho first in the ecosystem and companies views', () => {
+    const payload = getIndustry()
+    const { unmount } = render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
+    const ecosystemPanel = screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`).closest('section')!
+    expect(within(ecosystemPanel).getAllByRole('button')[0].textContent).toContain('Enlitho')
+    unmount()
+
+    render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
+    const companiesPanel = screen.getByText('Singapore semiconductor organisations').closest('section')!
+    expect(within(companiesPanel).getAllByRole('row')[1].textContent).toContain('Enlitho')
+    fireEvent.change(screen.getByPlaceholderText('Search companies, capabilities…'), { target: { value: 'Enlitho' } })
+    expect(within(companiesPanel).getAllByRole('row')).toHaveLength(2)
+  })
+})
 
 describe('EcosystemPage', () => {
   it('lists facilities by region and filters them by stage', () => {

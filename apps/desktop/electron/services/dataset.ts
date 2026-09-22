@@ -4,17 +4,20 @@ import fundingRounds from '../../../../data/funding-rounds.json'
 import metrics from '../../../../data/industry-metrics.json'
 import sources from '../../../../data/sources.json'
 import newsFeeds from '../../../../data/news-feeds.json'
+import suppliers from '../../../../data/suppliers.json'
 import type { Company, DatasetSummary, IndustryDataset, IndustryPayload, OrganisationKind, ValueChainStage } from '../shared/contract.js'
 
 const dataset: IndustryDataset = {
   version: 1,
-  generatedAt: '2026-09-02',
+  generatedAt: '2026-09-21',
   companies: companies as Company[],
   facilities: facilities as IndustryDataset['facilities'],
   fundingRounds: fundingRounds as IndustryDataset['fundingRounds'],
   metrics: metrics as IndustryDataset['metrics'],
   sources: sources as IndustryDataset['sources'],
   newsFeeds: newsFeeds as IndustryDataset['newsFeeds'],
+  suppliers: suppliers.suppliers as IndustryDataset['suppliers'],
+  supplierMachines: suppliers.machines as IndustryDataset['supplierMachines'],
 }
 
 function countBy<T extends string>(values: T[]): Array<{ key: T; count: number }> {

@@ -9,11 +9,13 @@ import { REGIONS, regionOf } from '@/lib/geo'
 import { Button, Chip, Empty, MetricCard, Panel } from '@/components/ui'
 
 const COLORS = ['#22b8cf', '#4dd7e9', '#f0b44d', '#43d49b', '#7e8ce0', '#e07ea6', '#89b56c', '#ba8de1']
+const byRecentVerification = (a: Company, b: Company) => b.lastVerifiedAt.localeCompare(a.lastVerifiedAt) || a.name.localeCompare(b.name)
 
 export function DashboardPage({ payload, news, onCompany }: { payload: IndustryPayload; news?: NewsPayload; onCompany: (id: string) => void }) {
   const { dataset, summary } = payload
   const companyById = new Map(dataset.companies.map((company) => [company.id, company]))
   const recentRounds = [...dataset.fundingRounds].sort((a, b) => b.announcedDate.localeCompare(a.announcedDate)).slice(0, 5)
+  const recentCompanies = [...dataset.companies].sort(byRecentVerification).slice(0, 7)
   const taggedNews = (news?.articles ?? []).filter((article) => article.companyIds.length || article.themes.length).slice(0, 7)
   return <div className="flex min-h-0 flex-1 flex-col gap-2 overflow-auto p-2">
     <div className="grid grid-cols-6 gap-2">
@@ -24,8 +26,9 @@ export function DashboardPage({ payload, news, onCompany }: { payload: IndustryP
       <MetricCard label="Facilities mapped" value={summary.facilities} detail="Research and production sites" />
       <MetricCard label="Review due" value={summary.dueForReview} detail="Deep profiles older than 90 days" tone={summary.dueForReview ? 'warn' : 'up'} />
     </div>
-    <div className="grid min-h-[23rem] grid-cols-[1.45fr_1fr_1fr] gap-2">
+    <div className="grid min-h-[23rem] grid-cols-[1.35fr_.9fr_.9fr_.9fr] gap-2">
       <Panel title="Ecosystem by value-chain stage"><div className="min-h-0 flex-1 p-2"><ResponsiveContainer width="100%" height="100%"><BarChart data={summary.byStage} layout="vertical" margin={{ left: 22, right: 18 }}><CartesianGrid stroke="#1b3245" horizontal={false}/><XAxis type="number" tick={{ fill: '#86a0b3', fontSize: 11 }}/><YAxis dataKey="stage" type="category" width={110} tickFormatter={(value) => stageLabels[value] ?? value} tick={{ fill: '#86a0b3', fontSize: 11 }}/><Tooltip contentStyle={{ background: '#101f2e', border: '1px solid #2b4c64' }} labelFormatter={(value) => stageLabels[String(value)] ?? value}/><Bar dataKey="count" fill="#22b8cf" radius={0}/></BarChart></ResponsiveContainer></div></Panel>
+      <Panel title="Recently verified organisations"><div className="divide-y divide-border overflow-auto">{recentCompanies.map((company) => <button type="button" key={company.id} onClick={() => onCompany(company.id)} className="w-full p-3 text-left hover:bg-surface-hover"><div className="truncate text-xs font-medium">{company.name}</div><div className="mt-1 truncate text-[11px] text-text-dim">{company.segments.slice(0, 2).join(' · ')} · {dateLabel(company.lastVerifiedAt)}</div></button>)}</div></Panel>
       <Panel title="Latest verified funding">{recentRounds.length ? <div className="divide-y divide-border overflow-auto">{recentRounds.map((round) => <button type="button" key={round.id} onClick={() => onCompany(round.companyId)} className="w-full p-3 text-left hover:bg-surface-hover"><div className="flex items-center"><span className="truncate text-xs font-medium">{companyById.get(round.companyId)?.name}</span><span className="num ml-auto text-xs text-warn">{money(round.amount, round.currency)}</span></div><div className="mt-1 text-2xs text-text-muted">{round.roundType} · {dateLabel(round.announcedDate)}</div></button>)}</div> : <Empty>No funding records.</Empty>}</Panel>
       <Panel title="Live commercial signals" warning={news?.feeds.some((feed) => feed.freshness !== 'fresh') ? 'One or more news feeds are degraded.' : undefined}>{taggedNews.length ? <div className="divide-y divide-border overflow-auto">{taggedNews.map((article) => <button type="button" key={article.id} onClick={() => void api.openExternal(article.url)} className="w-full p-3 text-left hover:bg-surface-hover"><div className="line-clamp-2 text-xs leading-5">{article.title}</div><div className="mt-1 flex items-center gap-1 text-[11px] text-text-dim"><span>{article.publisher}</span><span>·</span><span>{dateLabel(article.publishedAt)}</span>{article.themes[0] ? <Chip tone="warn">{article.themes[0]}</Chip> : null}</div></button>)}</div> : <Empty>Live feeds have not returned a commercial signal yet.</Empty>}</Panel>
     </div>
@@ -39,7 +42,7 @@ const siteColor = (siteType: string) => siteTypeColors[siteType] ?? '#7e8ce0'
 export function EcosystemPage({ payload, onCompany }: { payload: IndustryPayload; onCompany: (id: string) => void }) {
   const [stage, setStage] = useState<ValueChainStage | 'all'>('all')
   const [showAllCompanies, setShowAllCompanies] = useState(false)
-  const companies = stage === 'all' ? payload.dataset.companies : payload.dataset.companies.filter((company) => company.valueChainStages.includes(stage))
+  const companies = [...(stage === 'all' ? payload.dataset.companies : payload.dataset.companies.filter((company) => company.valueChainStages.includes(stage)))].sort(byRecentVerification)
   const visibleCompanies = showAllCompanies ? companies : companies.slice(0, 80)
   const companyIds = new Set(companies.map((company) => company.id))
   const facilities = payload.dataset.facilities.filter((facility) => companyIds.has(facility.companyId))
@@ -62,7 +65,7 @@ export function CompaniesPage({ payload, onCompany }: { payload: IndustryPayload
   const [stage, setStage] = useState('all')
   const [kind, setKind] = useState('all')
   const [tagged, setTagged] = useState(false)
-  const [sorting, setSorting] = useState<SortingState>([{ id: 'name', desc: false }])
+  const [sorting, setSorting] = useState<SortingState>([{ id: 'lastVerifiedAt', desc: true }])
   const data = useMemo(() => payload.dataset.companies.filter((company) => {
     const text = `${company.name} ${company.summary} ${company.segments.join(' ')} ${company.capabilities.join(' ')}`.toLowerCase()
     return (!search || text.includes(search.toLowerCase())) && (stage === 'all' || company.valueChainStages.includes(stage as ValueChainStage)) && (kind === 'all' || (kind === 'startup-scaleup' ? ['startup', 'scaleup'].includes(company.lifecycle) : company.kind === kind)) && (!tagged || company.prospectTags.length > 0)

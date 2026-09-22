@@ -31,7 +31,8 @@ describe('FabMapPage', () => {
     const operatorNames = new Set(locations.map((location) => location.company.name))
 
     expect(locations).toHaveLength(payload.dataset.facilities.length)
-    for (const operator of ['United Test and Assembly Center', 'STATS ChipPAC', 'United Microelectronics Corporation', 'VisionPower Semiconductor Manufacturing Company', 'ASE', 'Ardentec']) expect(operatorNames.has(operator)).toBe(true)
+    for (const operator of ['Enlitho', 'United Test and Assembly Center', 'STATS ChipPAC', 'United Microelectronics Corporation', 'VisionPower Semiconductor Manufacturing Company', 'ASE', 'Ardentec']) expect(operatorNames.has(operator)).toBe(true)
+    expect(locations[0].company.id).toBe('enlitho')
     expect(locations.filter((location) => location.company.id === 'united-test-and-assembly-center')).toHaveLength(3)
     expect(locations.filter((location) => location.company.id === 'stats-chippac')).toHaveLength(2)
     expect(locations.some((location) => location.company.id === 'infineon-technologies' && location.facility.categories.includes('packaging-test'))).toBe(true)
@@ -71,6 +72,16 @@ describe('FabMapPage', () => {
     fireEvent.click(screen.getByLabelText('Clear facility search'))
     fireEvent.change(screen.getByPlaceholderText('Search site, operator, category, or activity…'), { target: { value: 'Wafer materials' } })
     expect(directoryButtons()).toHaveLength(fabLocations(payload).filter((location) => location.facility.categories.includes('wafer-materials')).length)
+  })
+
+  it('finds Enlitho and opens its mapped facility profile', () => {
+    const onCompany = vi.fn()
+    render(<FabMapPage payload={getIndustry()} onCompany={onCompany}/>)
+
+    fireEvent.change(screen.getByPlaceholderText('Search site, operator, category, or activity…'), { target: { value: 'Enlitho' } })
+    expect(directoryButtons()).toHaveLength(1)
+    fireEvent.click(screen.getByRole('button', { name: 'Open Enlitho profile' }))
+    expect(onCompany).toHaveBeenCalledWith('enlitho')
   })
 
   it('opens a mapped operator profile from the directory', () => {

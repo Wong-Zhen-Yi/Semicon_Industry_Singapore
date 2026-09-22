@@ -2588,6 +2588,53 @@
     "deepProfile": false
   },
   {
+    "id": "enlitho",
+    "name": "Enlitho",
+    "aliases": [
+      "Enlitho Private Limited"
+    ],
+    "kind": "startup",
+    "lifecycle": "startup",
+    "headquartersCountry": "Singapore",
+    "singaporeRole": "Singapore-headquartered micro-nanotechnology design and fabrication company",
+    "summary": "Provides micro- and nanofabrication services for optics, photonics, and biomedical applications.",
+    "website": "https://www.enlitho.com.sg",
+    "foundedYear": 2017,
+    "valueChainStages": [
+      "wafer-fab",
+      "test-metrology",
+      "services"
+    ],
+    "segments": [
+      "micro-nanofabrication",
+      "precision lithography",
+      "photonics",
+      "micro-optics",
+      "microfluidics"
+    ],
+    "capabilities": [
+      "micro- and nanofabrication",
+      "precision lithography",
+      "prototype development",
+      "nickel master mould fabrication",
+      "precision replication",
+      "process validation"
+    ],
+    "facilityIds": [
+      "facility-enlitho-kaki-bukit"
+    ],
+    "prospectTags": [],
+    "fundingRoundIds": [],
+    "sourceIds": [
+      "enlitho-overview",
+      "enlitho-products",
+      "enlitho-contact",
+      "sutd-startup-directory"
+    ],
+    "lastVerifiedAt": "2026-09-21",
+    "deepProfile": false
+  },
+  {
     "id": "aruvee-intelligence",
     "name": "Aruvee Intelligence",
     "aliases": [],

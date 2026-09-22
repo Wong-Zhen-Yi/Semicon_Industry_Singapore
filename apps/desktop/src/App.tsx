@@ -8,6 +8,7 @@ import { CompanyDetail } from '@/components/CompanyDetail'
 import { Empty } from '@/components/ui'
 import { CompaniesPage, DashboardPage, EcosystemPage, FundingPage, SettingsPage, ShortlistPage, SignalsPage } from '@/pages/Pages'
 import { FabMapPage } from '@/pages/FabMapPage'
+import { SuppliersPage } from '@/pages/SuppliersPage'
 
 export function App() {
   const [activeTab, setActiveTab] = useState('dashboard')
@@ -51,6 +52,7 @@ export function App() {
         : activeTab === 'ecosystem' ? <EcosystemPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'fab-map' ? <FabMapPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'companies' ? <CompaniesPage payload={payload} onCompany={openCompany}/>
+        : activeTab === 'suppliers' ? <SuppliersPage suppliers={payload.dataset.suppliers} machines={payload.dataset.supplierMachines}/>
         : activeTab === 'funding' ? <FundingPage payload={payload} onCompany={openCompany}/>
         : activeTab === 'signals' ? <SignalsPage news={news} companies={payload.dataset.companies} refreshing={newsQuery.isFetching} onRefresh={() => void newsQuery.refetch()} onCompany={openCompany}/>
         : activeTab === 'shortlist' ? <ShortlistPage companies={payload.dataset.companies} annotations={annotations} onCompany={setSelectedCompanyId} onExport={(format) => void api.exportShortlist(format)}/>
