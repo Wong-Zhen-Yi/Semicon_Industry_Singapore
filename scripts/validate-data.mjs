@@ -19,8 +19,9 @@ const supplierIds = unique(suppliers, 'suppliers')
 const machineIds = unique(machines, 'supplier machines')
 const sourcesById = new Map(sources.map((source) => [source.id, source]))
 const facilityCategories = new Set(['front-end-fab', 'wafer-materials', 'packaging-test', 'research-pilot'])
-const facilityStatuses = new Set(['operational', 'ramping', 'under-construction', 'announced'])
+const facilityStatuses = new Set(['operational', 'ramping', 'fit-out', 'under-construction', 'announced'])
 const coordinatePrecisions = new Set(['exact-address', 'campus', 'industrial-park'])
+const postalCodeByPin = new Map()
 const reviewedDate = /^\d{4}-\d{2}-\d{2}$/
 const targetDate = /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/
 const requireSources = (row, label) => { if (!row.sourceIds?.length) errors.push(`${label} ${row.id}: no sources`); for (const id of row.sourceIds ?? []) if (!sourceIds.has(id)) errors.push(`${label} ${row.id}: unknown source ${id}`) }
@@ -46,8 +47,17 @@ for (const facility of facilities) {
   if (!reviewedDate.test(facility.statusAsOf ?? '') || Number.isNaN(Date.parse(facility.statusAsOf))) errors.push(`facility ${facility.id}: malformed statusAsOf`)
   if (facility.targetOperationalAt !== undefined && !targetDate.test(facility.targetOperationalAt)) errors.push(`facility ${facility.id}: malformed targetOperationalAt`)
   if (!coordinatePrecisions.has(facility.coordinatePrecision)) errors.push(`facility ${facility.id}: invalid coordinate precision ${facility.coordinatePrecision}`)
-  if (!facility.address || facility.address.trim().toLowerCase() === 'singapore' || !/\bSingapore\s+\d{6}\b/.test(facility.address)) errors.push(`facility ${facility.id}: placeholder or unverified Singapore address`)
-  if (typeof facility.latitude !== 'number' || typeof facility.longitude !== 'number' || facility.latitude < 1.1 || facility.latitude > 1.5 || facility.longitude < 103.5 || facility.longitude > 104.1) errors.push(`facility ${facility.id}: coordinates outside Singapore`)
+  const postalCode = facility.address?.match(/\bSingapore\s+(\d{6})\b/)?.[1]
+  if (!postalCode) errors.push(`facility ${facility.id}: placeholder or unverified Singapore address`)
+  const { latitude, longitude } = facility
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude) || latitude < 1.1 || latitude > 1.5 || longitude < 103.5 || longitude > 104.1) {
+    errors.push(`facility ${facility.id}: coordinates outside Singapore`)
+  } else if (postalCode && facility.coordinatePrecision !== 'industrial-park') {
+    const pin = `${latitude.toFixed(6)},${longitude.toFixed(6)}`
+    const previousPostalCode = postalCodeByPin.get(pin)
+    if (previousPostalCode && previousPostalCode !== postalCode) errors.push(`facility ${facility.id}: pin shared by distinct postal codes ${previousPostalCode} and ${postalCode}`)
+    postalCodeByPin.set(pin, postalCode)
+  }
   if (!(facility.sourceIds ?? []).some((id) => sourcesById.get(id)?.primary === true)) errors.push(`facility ${facility.id}: missing primary evidence`)
 }
 for (const round of rounds) { requireSources(round, 'round'); if (!companyIds.has(round.companyId)) errors.push(`round ${round.id}: unknown company`); if (round.amount !== null && round.amount <= 0) errors.push(`round ${round.id}: invalid amount`) }

@@ -14,16 +14,16 @@
     "publisher": "Singapore Economic Development Board",
     "url": "https://www.edb.gov.sg/en/our-industries/semiconductor.html",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
     "id": "heidelberg-mla150",
-    "title": "MLA 150 Advanced Maskless Aligner fact sheet",
+    "title": "MLA 150 maskless aligner manufacturer datasheet",
     "publisher": "Heidelberg Instruments",
-    "url": "https://heidelberg-instruments.com/wp-content/uploads/2021/10/fact-sheet-MLA150.pdf",
-    "publishedAt": "2021-10-01",
-    "accessedAt": "2026-08-31",
+    "url": "https://heidelberg-instruments.com/wp-content/uploads/2025/06/Heidelberg-Instruments-MLA150-Datasheet.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -32,7 +32,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/products/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -41,7 +41,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/%CE%BCmla/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -50,7 +50,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/dwl-66/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -59,7 +59,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/vpg-300-di/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -68,7 +68,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/nanofrazor/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -77,7 +77,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/mla300/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -86,7 +86,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/dwl-2000-4000-gs/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -95,7 +95,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/vpg-200-400-800/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -104,7 +104,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/vpg-1400-1850-fpd/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -113,7 +113,7 @@
     "publisher": "Heidelberg Instruments",
     "url": "https://heidelberg-instruments.com/product/ultra/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -154,29 +154,29 @@
   },
   {
     "id": "silicon-box-funding",
-    "title": "Silicon Box closes Series B funding",
+    "title": "Silicon Box announces its US$200 million Series B",
     "publisher": "Silicon Box",
-    "url": "https://silicon-box.com/",
+    "url": "https://www.silicon-box.com/production-commencement-series-b",
     "publishedAt": "2024-01-08",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
     "id": "zes-funding",
-    "title": "Zero-Error Systems company and funding information",
+    "title": "Zero-Error Systems announces its US$7.5 million Series A",
     "publisher": "Zero-Error Systems",
-    "url": "https://zero-errorsystems.com/",
-    "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "url": "https://zero-errorsystems.com/airbus-ventures-invests-in-singapore-based-deeptech-startup-zero-error-systems/",
+    "publishedAt": "2023-06-13",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
     "id": "transcelestial-funding",
-    "title": "Transcelestial company announcements",
+    "title": "Transcelestial announces its US$10 million Series A2",
     "publisher": "Transcelestial",
-    "url": "https://transcelestial.com/",
-    "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "url": "https://transcelestial.com/blog/10m-investment-power-asia-us/",
+    "publishedAt": "2023-02-17",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -210,9 +210,9 @@
     "id": "official-globalfoundries",
     "title": "GlobalFoundries official website",
     "publisher": "GlobalFoundries",
-    "url": "https://www.globalfoundries.com",
+    "url": "https://gf.com/",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -255,9 +255,9 @@
     "id": "official-advanced-micro-foundry",
     "title": "Advanced Micro Foundry official website",
     "publisher": "Advanced Micro Foundry",
-    "url": "https://www.advancedmicrofoundry.com",
+    "url": "https://www.advmf.com/",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -937,11 +937,11 @@
   },
   {
     "id": "official-avi-tech-electronics",
-    "title": "Avi-Tech Electronics official website",
-    "publisher": "Avi-Tech Electronics",
-    "url": "https://www.avi-tech.com.sg",
+    "title": "Avi-Tech Holdings 2026 annual report",
+    "publisher": "Avi-Tech Holdings / SGX",
+    "url": "https://links.sgx.com/FileOpen/Avi-Tech%20Holdings%20Limited%20-%20Annual%20Report%202026.ashx?App=Announcement&FileID=906132",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -964,11 +964,11 @@
   },
   {
     "id": "official-ums-integration",
-    "title": "UMS Integration official website",
+    "title": "UMS Integration corporate profile",
     "publisher": "UMS Integration",
-    "url": "https://www.umsintegration.com.sg",
+    "url": "https://www.umsgroup.com.sg/profile.html",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -984,9 +984,9 @@
     "id": "official-kinergy-corporation",
     "title": "Kinergy Corporation official website",
     "publisher": "Kinergy Corporation",
-    "url": "https://www.kinergy.com.sg",
+    "url": "https://kinergycorp.com/",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1020,9 +1020,9 @@
     "id": "official-xsquare-technologies",
     "title": "XSQUARE Technologies official website",
     "publisher": "XSQUARE Technologies",
-    "url": "https://xsquare.ai",
+    "url": "https://www.xsquaretechnologies.com/",
     "publishedAt": "",
-    "accessedAt": "2026-08-31",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1207,20 +1207,20 @@
   },
   {
     "id": "gf-singapore-manufacturing",
-    "title": "GlobalFoundries manufacturing locations",
+    "title": "GlobalFoundries Singapore manufacturing",
     "publisher": "GlobalFoundries",
-    "url": "https://gf.com/manufacturing/",
+    "url": "https://gf.com/manufacturing/singapore/",
     "publishedAt": "",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
     "id": "gf-singapore-site-profile",
-    "title": "GlobalFoundries Singapore manufacturing site profile",
+    "title": "GlobalFoundries corporate responsibility report: Singapore GIGA+ and Fab 7/7G",
     "publisher": "GlobalFoundries",
-    "url": "https://gf.com/wp-content/uploads/2022/04/GF_2020_CSR_Report-1.pdf",
-    "publishedAt": "2020-01-01",
-    "accessedAt": "2026-09-02",
+    "url": "https://gf.com/wp-content/uploads/2016/10/GF-CRR21-report-0902.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1271,10 +1271,10 @@
   {
     "id": "micron-singapore-nand-2026",
     "title": "Micron breaks ground on advanced Singapore wafer fabrication facility",
-    "publisher": "Micron Technology",
-    "url": "https://investors.micron.com/news/press-release/2026/Micron-Breaks-Ground-on-Advanced-Wafer-Fabrication-Facility-in-Singapore-01-26-2026/default.aspx",
+    "publisher": "Micron Technology / Singapore EDB",
+    "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-advanced-wafer-fab-in-singapore.html",
     "publishedAt": "2026-01-27",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1380,9 +1380,9 @@
     "id": "umc-fab12i",
     "title": "UMC Fab 12i manufacturing information",
     "publisher": "United Microelectronics Corporation",
-    "url": "https://www.umc.com/zh-CN/Html/fab_information",
+    "url": "https://www.umc.com/en/Html/fab_information",
     "publishedAt": "",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1405,11 +1405,11 @@
   },
   {
     "id": "vsmc-singapore-fab",
-    "title": "VSMC Singapore 300mm wafer fab",
-    "publisher": "Venture Semiconductor Manufacturing Company",
-    "url": "https://www.vsmc.com/services",
+    "title": "VSMC fab address and map",
+    "publisher": "VisionPower Semiconductor Manufacturing Company",
+    "url": "https://www.vsmc.com/",
     "publishedAt": "",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1452,9 +1452,9 @@
     "id": "soitec-singapore-expansion",
     "title": "Soitec breaks ground on Singapore fab extension",
     "publisher": "Soitec",
-    "url": "https://www.soitec.com/home/group/corporate/newsroom/press-releases/2022/12/09/soitec-breaks-ground-on-singapore-fab-extension-to-grow-its-global-semiconductor-wafer-production-capacity",
+    "url": "https://www.soitec.com/docs/default-source/financial-reports/2022-2023/en/20221206-pasir-ris-extension-press-release_final-en.pdf",
     "publishedAt": "2022-12-09",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1495,20 +1495,20 @@
   },
   {
     "id": "jcet-stats-chippac-singapore",
-    "title": "JCET Singapore business and manufacturing overview",
-    "publisher": "JCET Group",
-    "url": "https://www.jcetglobal.com/kr/site/detailscon/555",
-    "publishedAt": "2018-05-02",
-    "accessedAt": "2026-09-02",
+    "title": "STATS ChipPAC Singapore ISO 45001 manufacturing and test scope",
+    "publisher": "TÜV SÜD PSB / JCET",
+    "url": "https://www.jcetglobal.com/uploads/SCS%20ISO45001%20Cert%20Exp%2002%20Oct%202027.pdf",
+    "publishedAt": "2024-09-07",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
     "id": "ase-global-manufacturing",
-    "title": "ASE global manufacturing facilities",
+    "title": "ASE Singapore manufacturing, test and wafer probing facility",
     "publisher": "ASE",
-    "url": "https://ase.aseglobal.com/about-ase/manufacturing-facilities/",
+    "url": "https://ase.aseglobal.com/about-ase/manufacturing-facilities/ase-singapore/",
     "publishedAt": "",
-    "accessedAt": "2026-09-02",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1553,7 +1553,7 @@
     "publisher": "Enlitho",
     "url": "https://www.enlitho.com.sg/",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1571,7 +1571,7 @@
     "publisher": "Enlitho",
     "url": "https://enlitho.com.sg/contact",
     "publishedAt": "",
-    "accessedAt": "2026-09-21",
+    "accessedAt": "2026-11-30",
     "primary": true
   },
   {
@@ -1581,6 +1581,222 @@
     "url": "https://www.sutd.edu.sg/enterprise/venture-innovation-entrepreneurship/directory/start-up/",
     "publishedAt": "",
     "accessedAt": "2026-09-21",
+    "primary": true
+  },
+  {
+    "id": "onemap-address-snapshot",
+    "title": "OneMap address coordinates (June 2020 snapshot)",
+    "publisher": "Singapore Land Authority / archived by isen-ng",
+    "url": "https://github.com/isen-ng/singapore-postal-codes-1",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": false
+  },
+  {
+    "id": "nus-mnff-contact",
+    "title": "NUS Centre for Advanced 2D Materials and MNFF contact",
+    "publisher": "National University of Singapore",
+    "url": "https://graphene.nus.edu.sg/about/contact-us/",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "ntu-n2fc-contact",
+    "title": "NTU N2FC cleanroom locations",
+    "publisher": "Nanyang Technological University",
+    "url": "https://www.ntu.edu.sg/n2fc/contact-us",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "vsmc-tampines-opening",
+    "title": "VSMC opens its first 300 mm fab in Singapore",
+    "publisher": "VSMC / NXP Semiconductors",
+    "url": "https://investors.nxp.com/node/24906/pdf",
+    "publishedAt": "2026-09-28",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "micron-hbm-first-tool",
+    "title": "Micron installs the first tool at its Singapore HBM facility",
+    "publisher": "Micron Technology / JTC",
+    "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/micron-marks-first-tool-move-in-at-singapore-hbm-advanced-packaging-facility",
+    "publishedAt": "2026-11-19",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "soitec-pr1a-fit-out",
+    "title": "Soitec FY2027 half-year results and Singapore fab extension plan",
+    "publisher": "Soitec",
+    "url": "https://www.soitec.com/home/group/corporate/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027",
+    "publishedAt": "2026-11-18",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "siltronic-fabnext-address-map",
+    "title": "Air Liquide contact map for the Siltronic SSG300-2 plant",
+    "publisher": "Air Liquide Singapore",
+    "url": "https://sg.airliquide.com/contact-us",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "siltronic-fabnext-ramp",
+    "title": "Siltronic Q1 2026 investor presentation",
+    "publisher": "Siltronic",
+    "url": "https://www.siltronic.com/fileadmin/investorrelations/2026/Q1/20260429_SiltronicInvestorPresentation_.pdf",
+    "publishedAt": "2026-04-29",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-contact",
+    "title": "Silicon Box Tampines fab contact and map",
+    "publisher": "Silicon Box",
+    "url": "https://www.silicon-box.com/contact-us",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-singapore-shipments",
+    "title": "Silicon Box reports one billion units shipped from Singapore",
+    "publisher": "Silicon Box",
+    "url": "https://www.silicon-box.com/silicon-box-ships-1-billion-units-2-billion-year-end-production-target",
+    "publishedAt": "2026-10-02",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "gf-singapore-afcc",
+    "title": "GlobalFoundries opens Singapore Advanced Facilities Control Centre",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/news-and-events/news/globalfoundries-launches-advanced-facilities-control-centre-in-singapore/",
+    "publishedAt": "2026-10-26",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "umc-singapore-photonics",
+    "title": "UMC and SILITH announce first mass-production wafer delivery from Singapore",
+    "publisher": "United Microelectronics Corporation",
+    "url": "https://www.umc.com/en/News/press_release/Content/technology_related/20260714",
+    "publishedAt": "2026-07-14",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "umc-singapore-phase4",
+    "title": "UMC authorizes Phase 4 cleanroom expansion in Singapore",
+    "publisher": "United Microelectronics Corporation",
+    "url": "https://www.umc.com/en/News/press_release/Content/corporate/20260729-1",
+    "publishedAt": "2026-07-29",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "tekscend-singapore-groundbreaking",
+    "title": "Tekscend breaks ground on Tampines photomask factory",
+    "publisher": "Tekscend Photomask / Singapore EDB",
+    "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/tekscend-photomask-breaks-ground-on-new-singapore-plant.html",
+    "publishedAt": "2025-10-31",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "lumileds-yishun-quality",
+    "title": "Lumileds Singapore manufacturing site certificate",
+    "publisher": "DEKRA / Lumileds",
+    "url": "https://lumileds.com/wp-content/uploads/files/QU14_Lumileds_Singapore_IATF.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-series-a-disclosure",
+    "title": "Deal counsel confirms Silicon Box’s US$156 million Series A",
+    "publisher": "Rajah & Tann Singapore",
+    "url": "https://www.rajahtannasia.com/viewpoints/newsbytes-singapore-august-2023/",
+    "publishedAt": "2023-09-14",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "silicon-box-2026-financing",
+    "title": "Silicon Box announces S$100 million in debt financing and discloses its Series B2",
+    "publisher": "Silicon Box",
+    "url": "https://www.silicon-box.com/silicon-box-secures-sgd-100m-financing-to-accelerate-growth-in-advanced-packaging",
+    "publishedAt": "2026-06-08",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "zes-funding-investors",
+    "title": "Zero-Error Systems company history and investors",
+    "publisher": "Zero-Error Systems",
+    "url": "https://zero-errorsystems.com/about-us/",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "augmentus-2025-funding",
+    "title": "Augmentus announces its US$11 million Series A+",
+    "publisher": "Augmentus",
+    "url": "https://www.augmentus.tech/discover/blogs/augmentus-raises-11m-to-scale-physical-ai-for-high-mix-complex-robotic-surface-finishing-and-we/",
+    "publishedAt": "2025-07-09",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "gf-advanced-micro-foundry-address",
+    "title": "GlobalFoundries contact directory: Advanced Micro Foundry",
+    "publisher": "GlobalFoundries",
+    "url": "https://gf.com/about-gf/contact-us/",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "ast-singapore",
+    "title": "Advanced Substrate Technologies company and facility overview",
+    "publisher": "Advanced Substrate Technologies",
+    "url": "https://ast-sg.com/",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "ast-fab-opening",
+    "title": "TOPPAN establishes a Singapore FC-BGA substrate production site",
+    "publisher": "TOPPAN Holdings",
+    "url": "https://www.holdings.toppan.com/en/news/2026/09/newsrelease260930_1.html",
+    "publishedAt": "2026-09-30",
+    "accessedAt": "2026-11-30",
+    "primary": true
+  },
+  {
+    "id": "ast-address-map",
+    "title": "AST Building address coordinates from OneMap",
+    "publisher": "Companies.sg / Singapore Land Authority",
+    "url": "https://www.companies.sg/building/619607/AST-BUILDING",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
+    "primary": false
+  },
+  {
+    "id": "st-singapore-iso50001",
+    "title": "Singapore Ang Mo Kio and Toa Payoh site certification",
+    "publisher": "DNV / STMicroelectronics",
+    "url": "https://www.st.com/content/dam/aboutus/sustainability/iso-certificates/pdf/st-toapayoh-iso50k-en.pdf",
+    "publishedAt": "",
+    "accessedAt": "2026-11-30",
     "primary": true
   }
 ]

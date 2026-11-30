@@ -6,6 +6,8 @@ import { FabMapPage, fabLocations } from './FabMapPage'
 
 vi.mock('react-leaflet', () => ({
   MapContainer: ({ children }: { children: ReactNode }) => <div data-testid="fab-map">{children}</div>,
+  Pane: ({ children }: { children: ReactNode }) => <div>{children}</div>,
+  GeoJSON: () => null,
   TileLayer: ({ url }: { url: string }) => <div data-testid="fab-basemap" data-url={url}/>,
   CircleMarker: ({ children, pathOptions }: { children: ReactNode; pathOptions: { dashArray?: string; fillColor?: string } }) => <div data-testid="fab-marker" data-dash-array={pathOptions.dashArray} data-fill-color={pathOptions.fillColor}>{children}</div>,
   Popup: ({ children }: { children: ReactNode }) => <div>{children}</div>,
@@ -13,6 +15,7 @@ vi.mock('react-leaflet', () => ({
   useMap: () => ({
     fitBounds: vi.fn(),
     flyTo: vi.fn(),
+    getContainer: () => document.createElement('div'),
     getZoom: () => 11,
     invalidateSize: vi.fn(),
     setView: vi.fn(),
@@ -31,8 +34,8 @@ describe('FabMapPage', () => {
     const operatorNames = new Set(locations.map((location) => location.company.name))
 
     expect(locations).toHaveLength(payload.dataset.facilities.length)
+    expect(locations[0].company.lastVerifiedAt).toBe(locations.map((location) => location.company.lastVerifiedAt).sort().at(-1))
     for (const operator of ['Enlitho', 'United Test and Assembly Center', 'STATS ChipPAC', 'United Microelectronics Corporation', 'VisionPower Semiconductor Manufacturing Company', 'ASE', 'Ardentec']) expect(operatorNames.has(operator)).toBe(true)
-    expect(locations[0].company.id).toBe('enlitho')
     expect(locations.filter((location) => location.company.id === 'united-test-and-assembly-center')).toHaveLength(3)
     expect(locations.filter((location) => location.company.id === 'stats-chippac')).toHaveLength(2)
     expect(locations.some((location) => location.company.id === 'infineon-technologies' && location.facility.categories.includes('packaging-test'))).toBe(true)
@@ -44,7 +47,7 @@ describe('FabMapPage', () => {
     const locations = fabLocations(payload)
     render(<FabMapPage payload={payload} onCompany={() => undefined}/>)
 
-    expect(screen.getByTestId('fab-basemap').getAttribute('data-url')).toBe('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png')
+    expect(screen.getByTestId('fab-basemap').getAttribute('data-url')).toBe('https://www.onemap.gov.sg/maps/tiles/Night/{z}/{x}/{y}.png')
     expect(screen.getAllByTestId('fab-marker')).toHaveLength(new Set(locations.map((location) => `${location.facility.latitude},${location.facility.longitude}`)).size)
 
     fireEvent.click(screen.getByRole('button', { name: /^Packaging & test/ }))
@@ -52,7 +55,7 @@ describe('FabMapPage', () => {
     expect(directoryButtons()).toHaveLength(packagingCount)
 
     fireEvent.click(screen.getByRole('button', { name: /^Pipeline/ }))
-    const pipelinePackaging = locations.filter((location) => location.facility.categories.includes('packaging-test') && ['announced', 'under-construction'].includes(location.facility.status))
+    const pipelinePackaging = locations.filter((location) => location.facility.categories.includes('packaging-test') && ['announced', 'under-construction', 'fit-out'].includes(location.facility.status))
     expect(directoryButtons()).toHaveLength(pipelinePackaging.length)
     for (const marker of screen.getAllByTestId('fab-marker')) expect(marker.getAttribute('data-dash-array')).toBe('4 3')
   })

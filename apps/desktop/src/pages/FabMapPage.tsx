@@ -1,12 +1,15 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Building2, Crosshair, MapPin, Search, X } from 'lucide-react'
-import { CircleMarker, MapContainer, Popup, TileLayer, Tooltip, useMap } from 'react-leaflet'
+import type { GeoJsonObject } from 'geojson'
+import { CircleMarker, GeoJSON, MapContainer, Pane, Popup, TileLayer, Tooltip, useMap } from 'react-leaflet'
 import type { Company, Facility, FacilityCategory, IndustryPayload } from '@shared/contract'
 import { Button, Empty, MetricCard, Panel } from '@/components/ui'
 import { facilityCategoryLabels, facilityStatusLabels } from '@/lib/format'
+import singaporeOutline from '@/assets/singapore-outline.json'
 
 type CategoryFilter = 'all' | FacilityCategory
 type StatusFilter = 'all' | 'active' | 'pipeline'
+type BasemapStatus = 'loading' | 'online' | 'partial' | 'offline'
 
 interface FabLocation {
   facility: Facility
@@ -22,6 +25,16 @@ interface LocationGroup {
 
 const SINGAPORE_CENTER: [number, number] = [1.3521, 103.8198]
 const SINGAPORE_BOUNDS: [[number, number], [number, number]] = [[1.19, 103.58], [1.49, 104.08]]
+const ONEMAP_BOUNDS: [[number, number], [number, number]] = [[1.144, 103.536], [1.494, 104.502]]
+const oneMapTiles = 'https://www.onemap.gov.sg/maps/tiles/Night/{z}/{x}/{y}.png'
+const oneMapAttribution = '<img src="https://www.onemap.gov.sg/web-assets/images/logo/om_logo.png" class="fab-onemap-logo" alt="" /> <a href="https://www.onemap.gov.sg/" target="_blank" rel="noopener noreferrer">OneMap</a> &copy; contributors | <a href="https://www.sla.gov.sg/" target="_blank" rel="noopener noreferrer">Singapore Land Authority</a>'
+const outlineAttribution = '<a href="https://data.gov.sg/datasets/d_2cc750190544007400b2cfd5d7f53209/view" target="_blank" rel="noopener noreferrer">URA Master Plan 2025</a>'
+const basemapLabels: Record<BasemapStatus, string> = {
+  loading: 'Loading OneMap tiles…',
+  online: 'OneMap basemap',
+  partial: 'OneMap tiles partially available · Singapore outline shown',
+  offline: 'OneMap tiles unavailable · Singapore outline shown',
+}
 const categoryOrder: FacilityCategory[] = ['front-end-fab', 'wafer-materials', 'packaging-test', 'research-pilot']
 
 const categoryColors: Record<FacilityCategory, string> = {
@@ -31,7 +44,7 @@ const categoryColors: Record<FacilityCategory, string> = {
   'research-pilot': '#f0b44d',
 }
 
-const isPipeline = (facility: Facility) => facility.status === 'under-construction' || facility.status === 'announced'
+const isPipeline = (facility: Facility) => facility.status !== 'operational' && facility.status !== 'ramping'
 const markerColor = (location: FabLocation) => categoryColors[location.facility.categories[0]]
 
 export function fabLocations(payload: IndustryPayload): FabLocation[] {
@@ -60,7 +73,9 @@ function MapViewport({ groups, selected }: { groups: LocationGroup[]; selected?:
   const map = useMap()
 
   useEffect(() => {
-    window.setTimeout(() => map.invalidateSize(), 0)
+    const observer = new ResizeObserver(() => map.invalidateSize({ debounceMoveend: true }))
+    observer.observe(map.getContainer())
+    return () => observer.disconnect()
   }, [map])
 
   useEffect(() => {
@@ -88,6 +103,7 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
   const [statusFilter, setStatusFilter] = useState<StatusFilter>('all')
   const [query, setQuery] = useState('')
   const [selectedId, setSelectedId] = useState<string | null>(null)
+  const [basemapStatus, setBasemapStatus] = useState<BasemapStatus>('loading')
   const locations = useMemo(() => fabLocations(payload), [payload])
   const filtered = useMemo(() => locations.filter((location) => {
     const matchesCategory = categoryFilter === 'all' || location.facility.categories.includes(categoryFilter)
@@ -110,7 +126,7 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
     <div className="grid shrink-0 grid-cols-4 gap-2">
       <MetricCard label="Total sites" value={locations.length} detail="Reviewed Singapore production network" />
       <MetricCard label="Operational / ramping" value={activeCount} detail="Active manufacturing and research sites" tone="up" />
-      <MetricCard label="Pipeline sites" value={pipelineCount} detail="Announced or under construction" tone="warn" />
+      <MetricCard label="Pipeline sites" value={pipelineCount} detail="Announced, in construction or in fit-out" tone="warn" />
       <MetricCard label="Distinct operators" value={operatorCount} detail="Organisations with mapped sites" />
     </div>
     <div className="grid min-h-0 flex-1 grid-cols-[24rem_1fr] gap-2">
@@ -152,9 +168,19 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
         </div> : null}
       </Panel>
       <Panel title="Singapore semiconductor production network" actions={<div className="flex items-center gap-3 text-[10px] text-text-dim">{categoryOrder.map((category) => <span key={category} className="inline-flex items-center gap-1"><span className="size-2 rounded-full" style={{ backgroundColor: categoryColors[category] }}/>{facilityCategoryLabels[category]}</span>)}<span className="inline-flex items-center gap-1"><span className="size-2 rounded-full border border-dashed border-warn"/>Pipeline</span></div>}>
-        <div className="relative min-h-0 flex-1 bg-bg">
-          <MapContainer center={SINGAPORE_CENTER} zoom={11} minZoom={10} maxZoom={18} maxBounds={SINGAPORE_BOUNDS} maxBoundsViscosity={0.7} scrollWheelZoom className="h-full w-full" zoomControl>
-            <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" maxZoom={19} attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' />
+        <div className="relative isolate min-h-0 flex-1 bg-bg">
+          <MapContainer center={SINGAPORE_CENTER} zoom={11} minZoom={11} maxZoom={18} maxBounds={SINGAPORE_BOUNDS} maxBoundsViscosity={0.7} scrollWheelZoom className="absolute inset-0" zoomControl>
+            <Pane name="fab-outline" style={{ zIndex: 190, pointerEvents: 'none' }}>
+              <GeoJSON data={singaporeOutline as GeoJsonObject} pane="fab-outline" interactive={false} attribution={outlineAttribution}/>
+            </Pane>
+            <TileLayer url={oneMapTiles} bounds={ONEMAP_BOUNDS} attribution={oneMapAttribution} eventHandlers={{
+              load: (event) => {
+                const tiles: HTMLElement | undefined = event.target.getContainer()
+                if (!tiles?.querySelector('.leaflet-tile-loaded')) setBasemapStatus('offline')
+                else if (tiles.querySelector('.leaflet-tile:not(.leaflet-tile-loaded)')) setBasemapStatus('partial')
+                else setBasemapStatus('online')
+              },
+            }}/>
             <MapViewport groups={groups} selected={selected}/>
             {groups.map((group) => {
               const primary = group.locations[0]
@@ -172,7 +198,11 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
           </MapContainer>
           <div className="pointer-events-none absolute right-3 top-3 z-[500] border border-border-strong bg-bg/90 px-2 py-1.5 text-[10px] text-text-muted shadow-lg backdrop-blur-sm"><span className="text-text">{groups.length}</span> mapped coordinates · <span className="text-text">{filtered.length}</span> sites</div>
         </div>
-        <div className="flex h-7 shrink-0 items-center gap-2 border-t border-border px-2 text-[10px] text-text-dim"><MapPin size={11}/><span>OpenStreetMap basemap · Coordinates reflect reviewed address or campus precision</span><span className="ml-auto">Internet connection required for map tiles</span></div>
+        <div className="flex h-7 shrink-0 items-center gap-2 border-t border-border px-2 text-[10px] text-text-muted">
+          <MapPin size={11}/>
+          <span role="status">{basemapLabels[basemapStatus]}</span>
+          <span className="ml-auto">Pins reflect address or campus precision</span>
+        </div>
       </Panel>
     </div>
   </div>

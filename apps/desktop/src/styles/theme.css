@@ -34,10 +34,12 @@ input, textarea { user-select: text; }
 .no-drag { -webkit-app-region: no-drag; }
 
 .leaflet-container { background: var(--color-bg); font-family: 'Segoe UI', system-ui, sans-serif; }
-.leaflet-tile-pane { filter: brightness(.62) saturate(.55) contrast(1.2) hue-rotate(155deg); }
+.leaflet-fab-outline-pane path { fill: var(--color-surface-hover); fill-opacity: 1; stroke: var(--color-border-strong); stroke-width: 1; }
+.fab-onemap-logo { display: inline-block; width: 20px; height: 20px; vertical-align: middle; }
 .leaflet-bar a, .leaflet-bar a:hover { border-bottom-color: var(--color-border-strong) !important; color: var(--color-text) !important; }
 .leaflet-control-zoom a { background: var(--color-surface-raised); border-color: var(--color-border-strong); color: var(--color-text); }
 .leaflet-control-zoom a:hover { background: var(--color-surface-hover); color: var(--color-accent-bright); }
+.leaflet-control-zoom a.leaflet-disabled, .leaflet-control-zoom a.leaflet-disabled:hover { background: var(--color-surface); color: var(--color-text-dim) !important; }
 .leaflet-control-attribution { background: rgb(7 16 25 / 85%) !important; color: var(--color-text-dim); font-size: 9px; }
 .leaflet-control-attribution a { color: var(--color-accent-bright); }
 .leaflet-tooltip { border: 1px solid var(--color-border-strong); border-radius: 0; background: var(--color-surface-raised); color: var(--color-text); box-shadow: 0 8px 24px rgb(0 0 0 / 45%); font-size: 11px; }

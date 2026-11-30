@@ -9,7 +9,7 @@
       "specialties": ["Maskless lithography", "Direct laser writing", "Grayscale lithography", "Photomask production", "Thermal probe lithography"],
       "machineIds": ["hi-umla", "hi-mla150", "hi-dwl66", "hi-vpg300di", "hi-nanofrazor", "hi-mla300", "hi-dwl2000-4000", "hi-vpg200-800", "hi-vpg1400-1850", "hi-ultra"],
       "sourceIds": ["heidelberg-products"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     }
   ],
   "machines": [
@@ -25,7 +25,7 @@
       "highlights": [{"label": "Minimum feature", "value": "0.6 µm"}, {"label": "Maximum substrate", "value": "6 × 6 in"}, {"label": "Grayscale", "value": "Up to 256 levels"}, {"label": "Format", "value": "Tabletop"}],
       "productUrl": "https://heidelberg-instruments.com/product/%CE%BCmla/",
       "sourceIds": ["heidelberg-umla"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-mla150",
@@ -36,10 +36,10 @@
       "tagline": "Fast maskless lithography for multi-user facilities, prototyping and small series.",
       "summary": "A DMD-based maskless aligner that exposes digital designs directly onto resist-coated substrates. It is optimized for straightforward operation, rapid design iteration and front- or backside alignment.",
       "applications": ["Quantum devices", "MEMS", "Micro-optics", "Life sciences", "Sensors", "Rapid prototyping"],
-      "highlights": [{"label": "Minimum feature", "value": "0.6 µm"}, {"label": "Maximum write area", "value": "200 × 200 mm optional"}, {"label": "Maximum write speed", "value": "1,100 mm²/min"}, {"label": "Exposure", "value": "Maskless DMD"}],
+      "highlights": [{"label": "Minimum feature", "value": "0.6 µm standard, 0.45 µm optional"}, {"label": "Maximum write area", "value": "150 × 150 mm standard, 200 × 200 mm optional"}, {"label": "Maximum write speed", "value": "1,100 mm²/min"}, {"label": "Exposure", "value": "Maskless DMD"}],
       "productUrl": "https://heidelberg-instruments.com/product/mla150/",
       "sourceIds": ["heidelberg-mla150"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-dwl66",
@@ -50,10 +50,10 @@
       "tagline": "High-resolution direct-write laser lithography with advanced grayscale capability.",
       "summary": "A configurable R&D and prototyping platform for binary and 2.5D microstructures across standard and unconventional substrates, including curved surfaces.",
       "applications": ["Microelectronics", "Photonics", "Microfluidics", "Quantum devices", "Material science", "Micro-optics"],
-      "highlights": [{"label": "Minimum feature", "value": "200 nm"}, {"label": "Grayscale", "value": "65,536 levels"}, {"label": "Resist thickness", "value": "Up to 150 µm"}, {"label": "Installed base", "value": "400+ systems"}],
+      "highlights": [{"label": "Minimum feature", "value": "200 nm in XR mode"}, {"label": "Grayscale", "value": "Up to 65,536 levels with optional professional mode"}, {"label": "Resist thickness", "value": "Up to 150 µm"}, {"label": "Installed base", "value": "400+ systems"}],
       "productUrl": "https://heidelberg-instruments.com/product/dwl-66/",
       "sourceIds": ["heidelberg-dwl66"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-vpg300di",
@@ -64,10 +64,10 @@
       "tagline": "Maskless direct imaging with stepper-level performance for wafers up to 300 mm.",
       "summary": "A high-performance direct-write system positioned between R&D and production, combining sub-micron patterning and overlay performance with mask-free design iteration.",
       "applications": ["Advanced packaging", "Microfabrication", "Process development", "Large-area devices", "Semiconductors"],
-      "highlights": [{"label": "Maximum wafer", "value": "300 mm"}, {"label": "Resolution", "value": "Sub-micron"}, {"label": "100 × 100 mm exposure", "value": "9 min"}, {"label": "Patterning", "value": "Stitching-free"}],
+      "highlights": [{"label": "Maximum wafer", "value": "300 mm"}, {"label": "Resolution", "value": "Under 500 nm"}, {"label": "100 × 100 mm exposure", "value": "As fast as 9 min, depending on mode"}, {"label": "Patterning", "value": "Stitching-free"}],
       "productUrl": "https://heidelberg-instruments.com/product/vpg-300-di/",
       "sourceIds": ["heidelberg-vpg300di"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-nanofrazor",
@@ -81,7 +81,7 @@
       "highlights": [{"label": "Vertical precision", "value": "sub-2 nm"}, {"label": "Core technology", "value": "Thermal SPL"}, {"label": "Inspection", "value": "In situ"}, {"label": "Overlay", "value": "Markerless"}],
       "productUrl": "https://heidelberg-instruments.com/product/nanofrazor/",
       "sourceIds": ["heidelberg-nanofrazor"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-mla300",
@@ -95,7 +95,7 @@
       "highlights": [{"label": "Minimum feature", "value": "1.5 µm"}, {"label": "Maximum substrate", "value": "315 × 315 mm"}, {"label": "Automation", "value": "Configurable loading"}, {"label": "Integration", "value": "MES ready"}],
       "productUrl": "https://heidelberg-instruments.com/product/mla300/",
       "sourceIds": ["heidelberg-mla300"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-dwl2000-4000",
@@ -106,10 +106,10 @@
       "tagline": "Industrial grayscale lithography for large-area 2.5D structures.",
       "summary": "High-throughput laser pattern generators for masks and wafers, optimized for professional grayscale exposure over large areas and thick photoresist.",
       "applications": ["Wafer-level optics", "MEMS", "Holograms", "Security features", "Microfluidics", "Life sciences"],
-      "highlights": [{"label": "Minimum feature", "value": "500 nm"}, {"label": "Maximum write area", "value": "400 × 400 mm"}, {"label": "Lithography", "value": "Professional grayscale"}, {"label": "Loading", "value": "Automatic optional"}],
+      "highlights": [{"label": "Minimum feature", "value": "500 nm"}, {"label": "Maximum write area", "value": "200 × 200 mm (2000 GS), 400 × 400 mm (4000 GS)"}, {"label": "Lithography", "value": "Professional grayscale"}, {"label": "Loading", "value": "Automatic optional"}],
       "productUrl": "https://heidelberg-instruments.com/product/dwl-2000-4000-gs/",
       "sourceIds": ["heidelberg-dwl2000-4000"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-vpg200-800",
@@ -123,7 +123,7 @@
       "highlights": [{"label": "Maximum substrate", "value": "800 × 800 mm"}, {"label": "Interferometer resolution", "value": "Down to 10 nm"}, {"label": "Resist", "value": "i-line"}, {"label": "Production", "value": "High volume"}],
       "productUrl": "https://heidelberg-instruments.com/product/vpg-200-400-800/",
       "sourceIds": ["heidelberg-vpg200-800"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-vpg1400-1850",
@@ -134,10 +134,10 @@
       "tagline": "Large-format volume pattern generators for flat-panel display photomasks.",
       "summary": "High-volume photomask production systems built for large display substrates, with precision metrology, environmental control and optimization for display uniformity.",
       "applications": ["TFT arrays", "OLED displays", "Color filters", "Touch panels", "Fine metal masks"],
-      "highlights": [{"label": "Maximum exposure area", "value": "1,400 × 1,800 mm"}, {"label": "Maximum format", "value": "G8.6"}, {"label": "Interferometer resolution", "value": "Down to 1.2 nm"}, {"label": "Market", "value": "Flat-panel displays"}],
+      "highlights": [{"label": "Maximum exposure area", "value": "1,400 × 1,400 mm (1400), 1,400 × 1,800 mm (1850)"}, {"label": "Maximum format", "value": "G8.6"}, {"label": "Interferometer resolution", "value": "Down to 1.2 nm"}, {"label": "Market", "value": "Flat-panel displays"}],
       "productUrl": "https://heidelberg-instruments.com/product/vpg-1400-1850-fpd/",
       "sourceIds": ["heidelberg-vpg1400-1850"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     },
     {
       "id": "hi-ultra",
@@ -148,10 +148,10 @@
       "tagline": "High-throughput laser mask writer for mature semiconductor nodes.",
       "summary": "An automated SLM-based production tool for cost-effective semiconductor photomasks, with write modes that balance speed and resolution for different mask jobs.",
       "applications": ["Microcontrollers", "Power management ICs", "LEDs", "IoT devices", "Photonics", "MEMS"],
-      "highlights": [{"label": "6-inch mask write", "value": "Under 45 min"}, {"label": "Maximum write speed", "value": "580 mm²/min"}, {"label": "Handling", "value": "Fully automatic"}, {"label": "Target", "value": "Mature nodes"}],
+      "highlights": [{"label": "6-inch mask write", "value": "About 45 min (FX), 75 min (QX)"}, {"label": "Maximum write speed", "value": "580 mm²/min"}, {"label": "Handling", "value": "Fully automatic"}, {"label": "Target", "value": "Mature nodes"}],
       "productUrl": "https://heidelberg-instruments.com/product/ultra/",
       "sourceIds": ["heidelberg-ultra"],
-      "lastVerifiedAt": "2026-09-21"
+      "lastVerifiedAt": "2026-11-30"
     }
   ]
 }

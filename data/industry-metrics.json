@@ -3,8 +3,8 @@
     "id": "gdp-share",
     "label": "Share of Singapore GDP",
     "value": "6%",
-    "context": "Semiconductor industry contribution reported by EDB.",
-    "asOf": "2026-04-01",
+    "context": "EDB estimate, citing a May 2025 speech by Tan See Leng.",
+    "asOf": "2026-11-30",
     "sourceIds": [
       "edb-industry"
     ]
@@ -13,8 +13,8 @@
     "id": "employment",
     "label": "Industry employment",
     "value": "35,000+",
-    "context": "People employed in Singapore semiconductor activities reported by EDB.",
-    "asOf": "2026-04-01",
+    "context": "EDB headline figure, citing the 2023 Census of Manufacturing Activities.",
+    "asOf": "2026-11-30",
     "sourceIds": [
       "edb-industry"
     ]
@@ -23,8 +23,8 @@
     "id": "top-firms",
     "label": "Top firms present",
     "value": "9 of 15",
-    "context": "Top semiconductor firms with a Singapore presence reported by EDB.",
-    "asOf": "2026-04-01",
+    "context": "EDB headline figure, citing July 2024 reporting on Singapore’s semiconductor industry.",
+    "asOf": "2026-11-30",
     "sourceIds": [
       "edb-industry"
     ]

@@ -8,51 +8,65 @@
     "currency": "USD",
     "reportedUsd": 200000000,
     "investors": [
-      "BRV Capital",
-      "Event Horizon & Co."
+      "Byung Joon Han",
+      "Sehat Sutardja",
+      "Weili Dai"
     ],
     "sourceIds": [
       "silicon-box-funding"
     ]
   },
   {
-    "id": "silicon-box-series-a-2022",
+    "id": "silicon-box-series-a",
     "companyId": "silicon-box",
-    "announcedDate": "2022-07-01",
-    "roundType": "Series A",
-    "amount": 100000000,
+    "announcedDate": "2023-09-14",
+    "roundType": "Series A (public disclosure)",
+    "amount": 156000000,
     "currency": "USD",
-    "reportedUsd": 100000000,
-    "investors": [],
+    "reportedUsd": 156000000,
+    "investors": [
+      "Ally Capital Holdings"
+    ],
     "sourceIds": [
-      "silicon-box-funding"
+      "silicon-box-series-a-disclosure"
     ]
   },
   {
     "id": "zero-error-series-a",
     "companyId": "zero-error-systems",
-    "announcedDate": "2021-10-01",
+    "announcedDate": "2023-06-13",
     "roundType": "Series A",
     "amount": 7500000,
     "currency": "USD",
     "reportedUsd": 7500000,
     "investors": [
-      "Airbus Ventures"
+      "Airbus Ventures",
+      "Dart Family Office",
+      "Delta Electronics",
+      "Silicon Solutions Ventures",
+      "SEEDS Capital",
+      "NTU"
     ],
     "sourceIds": [
-      "zes-funding"
+      "zes-funding",
+      "zes-funding-investors"
     ]
   },
   {
     "id": "transcelestial-series-a2",
     "companyId": "transcelestial",
-    "announcedDate": "2023-02-01",
+    "announcedDate": "2023-02-17",
     "roundType": "Series A2",
     "amount": 10000000,
     "currency": "USD",
     "reportedUsd": 10000000,
     "investors": [
-      "Airbus Ventures"
+      "Airbus Ventures",
+      "Kickstart Ventures",
+      "Genesis Alternative Ventures",
+      "Wavemaker Partners",
+      "Cap Vista",
+      "SEEDS Capital"
     ],
     "sourceIds": [
       "transcelestial-funding"
@@ -61,17 +75,51 @@
   {
     "id": "augmentus-series-a-plus",
     "companyId": "augmentus",
-    "announcedDate": "2025-01-01",
+    "announcedDate": "2025-07-09",
     "roundType": "Series A+",
     "amount": 11000000,
     "currency": "USD",
     "reportedUsd": 11000000,
     "investors": [
       "Woori Venture Partners",
-      "EDBI"
+      "EDBI",
+      "Sierra Ventures",
+      "Cocoon Capital"
     ],
     "sourceIds": [
+      "augmentus-2025-funding",
       "startupsg-funding-2025"
+    ]
+  },
+  {
+    "id": "silicon-box-series-b2",
+    "companyId": "silicon-box",
+    "announcedDate": "2026-06-08",
+    "roundType": "Series B2 (public disclosure)",
+    "amount": 150000000,
+    "currency": "USD",
+    "reportedUsd": 150000000,
+    "investors": [],
+    "sourceIds": [
+      "silicon-box-2026-financing"
+    ]
+  },
+  {
+    "id": "silicon-box-debt-2026",
+    "companyId": "silicon-box",
+    "announcedDate": "2026-06-08",
+    "roundType": "Debt financing",
+    "amount": 100000000,
+    "currency": "SGD",
+    "reportedUsd": null,
+    "investors": [
+      "Ares Management-managed funds",
+      "InnoVen Capital",
+      "January Capital Growth Credit",
+      "Abound Capital"
+    ],
+    "sourceIds": [
+      "silicon-box-2026-financing"
     ]
   }
 ]

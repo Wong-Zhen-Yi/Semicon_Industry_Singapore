@@ -211,8 +211,8 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Global semiconductor foundry with major wafer fabrication operations in Singapore.",
-    "website": "https://www.globalfoundries.com",
+    "summary": "Global foundry with 200 mm and 300 mm wafer fabrication in Woodlands. It opened an Advanced Facilities Control Centre at the Singapore campus in October 2026.",
+    "website": "https://gf.com/",
     "valueChainStages": [
       "wafer-fab"
     ],
@@ -257,9 +257,11 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-globalfoundries"
+      "official-globalfoundries",
+      "gf-singapore-manufacturing",
+      "gf-singapore-afcc"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": true
   },
   {
@@ -272,7 +274,7 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Memory manufacturer with NAND fabrication and assembly/test operations in Singapore.",
+    "summary": "Memory manufacturer with NAND fabrication and assembly/test operations in Singapore. It is adding an advanced HBM packaging facility and a new NAND wafer fab.",
     "website": "https://www.micron.com",
     "valueChainStages": [
       "wafer-fab",
@@ -328,9 +330,11 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-micron-semiconductor"
+      "official-micron-semiconductor",
+      "micron-hbm-first-tool",
+      "micron-singapore-nand-2026"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": true
   },
   {
@@ -666,8 +670,8 @@
     "lifecycle": "scaleup",
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Singapore-headquartered advanced packaging and chiplet integration company.",
-    "website": "https://silicon-box.com",
+    "summary": "Singapore-headquartered panel-level packaging and chiplet integration company. It reported over one billion units shipped from its Tampines fab by October 2026.",
+    "website": "https://www.silicon-box.com/",
     "valueChainStages": [
       "packaging",
       "test-metrology"
@@ -713,13 +717,16 @@
     ],
     "fundingRoundIds": [
       "silicon-box-series-b-2024",
-      "silicon-box-series-a-2022"
+      "silicon-box-series-a",
+      "silicon-box-series-b2",
+      "silicon-box-debt-2026"
     ],
     "sourceIds": [
       "ssia-directory",
-      "official-silicon-box"
+      "official-silicon-box",
+      "silicon-box-singapore-shipments"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": true
   },
   {
@@ -1307,7 +1314,7 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Supplies engineered semiconductor substrates for RF, power and digital applications.",
+    "summary": "Engineered-substrate supplier operating its PR1 fab in Pasir Ris and fitting out the PR1A extension in phases for Photonics-SOI.",
     "website": "https://www.soitec.com",
     "valueChainStages": [
       "materials",
@@ -1344,9 +1351,10 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-soitec-microelectronics"
+      "official-soitec-microelectronics",
+      "soitec-pr1a-fit-out"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": true
   },
   {
@@ -2545,7 +2553,7 @@
       "ssia-directory",
       "official-zero-error-systems"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -2584,7 +2592,7 @@
       "ssia-directory",
       "official-transcelestial"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -2631,7 +2639,7 @@
       "enlitho-contact",
       "sutd-startup-directory"
     ],
-    "lastVerifiedAt": "2026-09-21",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -2703,13 +2711,15 @@
   {
     "id": "advanced-substrate-technologies",
     "name": "Advanced Substrate Technologies",
-    "aliases": [],
+    "aliases": [
+      "AST"
+    ],
     "kind": "sg-company",
     "lifecycle": "scaleup",
     "headquartersCountry": "Singapore",
-    "singaporeRole": "Singapore operating presence",
-    "summary": "Develops substrate technology for advanced semiconductor packaging.",
-    "website": "https://ssia.org.sg/membership-directory/",
+    "singaporeRole": "Package substrate manufacturing and R&D",
+    "summary": "TOPPAN and Broadcom joint venture focused on high-end flip-chip ball grid array substrates. Its Jurong plant opened in September 2026, with production targeted for December 2026.",
+    "website": "https://ast-sg.com/",
     "valueChainStages": [
       "materials",
       "packaging"
@@ -2719,20 +2729,21 @@
       "packaging"
     ],
     "capabilities": [
-      "electronic materials",
-      "wafer substrates",
-      "process materials",
-      "advanced packaging",
-      "assembly",
-      "heterogeneous integration"
+      "FC-BGA package substrate design",
+      "high-layer-count substrate manufacturing",
+      "substrate research and development"
     ],
-    "facilityIds": [],
+    "facilityIds": [
+      "facility-ast-pesawat-drive"
+    ],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
-      "ssia-directory"
+      "ssia-directory",
+      "ast-singapore",
+      "ast-fab-opening"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -2745,7 +2756,7 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore specialty-foundry operator",
-    "summary": "Operates Fab 12i and its 300 mm specialty-process expansion in Pasir Ris Wafer Fab Park.",
+    "summary": "Specialty foundry operating its 300 mm Fab 12i in Pasir Ris, where it is installing additional silicon photonics capacity.",
     "website": "https://www.umc.com",
     "valueChainStages": [
       "wafer-fab"
@@ -2762,15 +2773,18 @@
     ],
     "facilityIds": [
       "facility-umc-fab12i",
-      "facility-umc-fab12i-expansion"
+      "facility-umc-fab12i-expansion",
+      "facility-umc-fab12i-phase4"
     ],
     "prospectTags": [],
     "fundingRoundIds": [],
     "sourceIds": [
       "umc-fab12i",
-      "umc-singapore-expansion"
+      "umc-singapore-expansion",
+      "umc-singapore-photonics",
+      "umc-singapore-phase4"
     ],
-    "lastVerifiedAt": "2026-09-02",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": true
   },
   {
@@ -2783,7 +2797,7 @@
     "lifecycle": "established",
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore specialty-foundry joint venture",
-    "summary": "VIS-NXP joint venture constructing a 300 mm specialty semiconductor fab in Tampines.",
+    "summary": "VIS–NXP joint venture that opened a 300 mm specialty fab in Tampines in September 2026. The site is in risk production and targets volume production in Q1 2027.",
     "website": "https://www.vsmc.com",
     "valueChainStages": [
       "wafer-fab"
@@ -2804,9 +2818,10 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "vsmc-singapore-fab"
+      "vsmc-singapore-fab",
+      "vsmc-tampines-opening"
     ],
-    "lastVerifiedAt": "2026-09-02",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -2881,7 +2896,7 @@
     "lifecycle": "established",
     "headquartersCountry": "International",
     "singaporeRole": "Singapore operating presence",
-    "summary": "Manufactures photomasks used in semiconductor lithography.",
+    "summary": "Photomask manufacturer building a new production facility at 30 Tampines Industrial Avenue 3.",
     "website": "https://www.photomask.com",
     "valueChainStages": [
       "materials",
@@ -2904,9 +2919,10 @@
     "fundingRoundIds": [],
     "sourceIds": [
       "ssia-directory",
-      "official-tekscend-photomask"
+      "official-tekscend-photomask",
+      "tekscend-singapore-groundbreaking"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -4176,7 +4192,7 @@
       "ssia-directory",
       "official-avi-tech-electronics"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -4259,7 +4275,7 @@
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore operating presence",
     "summary": "Provides precision engineering and manufacturing for semiconductor equipment.",
-    "website": "https://www.umsintegration.com.sg",
+    "website": "https://www.umsgroup.com.sg/",
     "valueChainStages": [
       "equipment",
       "services"
@@ -4282,7 +4298,7 @@
       "ssia-directory",
       "official-ums-integration"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -4329,7 +4345,7 @@
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore operating presence",
     "summary": "Designs and manufactures automation and precision equipment.",
-    "website": "https://www.kinergy.com.sg",
+    "website": "https://kinergycorp.com/",
     "valueChainStages": [
       "equipment",
       "services"
@@ -4460,7 +4476,7 @@
       "ssia-directory",
       "official-augmentus"
     ],
-    "lastVerifiedAt": "2026-08-31",
+    "lastVerifiedAt": "2026-11-30",
     "deepProfile": false
   },
   {
@@ -4472,7 +4488,7 @@
     "headquartersCountry": "Singapore",
     "singaporeRole": "Singapore operating presence",
     "summary": "Develops autonomous mobile robots for industrial intralogistics.",
-    "website": "https://xsquare.ai",
+    "website": "https://www.xsquaretechnologies.com/",
     "valueChainStages": [
       "equipment",
       "services"

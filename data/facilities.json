@@ -4,8 +4,8 @@
     "companyId": "a-star-institute-of-microelectronics",
     "name": "A*STAR IME R&D Fab",
     "address": "11 Science Park Road, Singapore Science Park II, Singapore 117685",
-    "latitude": 1.289859,
-    "longitude": 103.779453,
+    "latitude": 1.289903,
+    "longitude": 103.779457,
     "categories": [
       "research-pilot",
       "front-end-fab",
@@ -33,7 +33,8 @@
     ],
     "sourceIds": [
       "astar-ime-fab",
-      "astar-ime-contact"
+      "astar-ime-contact",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -41,8 +42,8 @@
     "companyId": "a-star-institute-of-microelectronics",
     "name": "NSTIC R&D Fab at JTC nanoSpace @ Tampines",
     "address": "JTC nanoSpace @ Tampines, 16 Tampines Industrial Crescent, Singapore 528604",
-    "latitude": 1.374241,
-    "longitude": 103.930568,
+    "latitude": 1.374263,
+    "longitude": 103.930541,
     "categories": [
       "research-pilot",
       "packaging-test"
@@ -66,21 +67,22 @@
       "advanced-packaging-r-and-d"
     ],
     "sourceIds": [
-      "astar-nstic-rd-fab"
+      "astar-nstic-rd-fab",
+      "onemap-address-snapshot"
     ]
   },
   {
     "id": "facility-nus-mnff",
     "companyId": "national-university-of-singapore",
     "name": "NUS Micro and Nano-Fabrication Facilities",
-    "address": "4 Engineering Drive 3, Singapore 117583",
-    "latitude": 1.298548,
-    "longitude": 103.772233,
+    "address": "Centre for Advanced 2D Materials, 6 Science Drive 2, Singapore 117546",
+    "latitude": 1.296366,
+    "longitude": 103.779677,
     "categories": [
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "University shared cleanroom",
     "activities": [
@@ -89,7 +91,7 @@
       "lithography",
       "materials characterization"
     ],
-    "cleanroomEvidence": "NUS describes shared micro- and nanofabrication facilities supporting research wafer processing and characterization.",
+    "cleanroomEvidence": "NUS describes an 800 m² shared cleanroom with Class 100 and Class 1000 areas for nanodevice fabrication.",
     "waferSizes": [
       "research wafers"
     ],
@@ -99,21 +101,23 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "nus-mnff"
+      "nus-mnff",
+      "nus-mnff-contact",
+      "onemap-address-snapshot"
     ]
   },
   {
     "id": "facility-ntu-n2fc",
     "companyId": "nanyang-technological-university",
     "name": "Nanyang NanoFabrication Centre",
-    "address": "50 Nanyang Avenue, Singapore 639798",
-    "latitude": 1.34703,
-    "longitude": 103.682086,
+    "address": "Blocks S1 and S2.2, 50 Nanyang Avenue, Singapore 639798",
+    "latitude": 1.343162,
+    "longitude": 103.680882,
     "categories": [
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "University shared cleanroom",
     "activities": [
@@ -122,7 +126,7 @@
       "thin-film processing",
       "device characterization"
     ],
-    "cleanroomEvidence": "NTU operates N2FC as a shared university nanofabrication and characterization facility.",
+    "cleanroomEvidence": "NTU lists two shared cleanrooms, in blocks S1 and S2.2 of the School of Electrical and Electronic Engineering. The pin marks the S2.2 campus location.",
     "waferSizes": [
       "research wafers"
     ],
@@ -132,7 +136,9 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "ntu-n2fc"
+      "ntu-n2fc",
+      "ntu-n2fc-contact",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -165,7 +171,8 @@
     ],
     "sourceIds": [
       "gf-singapore-manufacturing",
-      "gf-singapore-site-profile"
+      "gf-singapore-site-profile",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -198,7 +205,8 @@
     ],
     "sourceIds": [
       "gf-singapore-manufacturing",
-      "gf-singapore-site-profile"
+      "gf-singapore-site-profile",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -230,7 +238,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "gf-singapore-fab7h"
+      "gf-singapore-fab7h",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -238,8 +247,8 @@
     "companyId": "micron-semiconductor",
     "name": "Micron Fab 10W",
     "address": "1 Woodlands Industrial Park D Street 1, Singapore 738799",
-    "latitude": 1.431993,
-    "longitude": 103.767378,
+    "latitude": 1.432298,
+    "longitude": 103.767642,
     "categories": [
       "front-end-fab"
     ],
@@ -262,7 +271,8 @@
     ],
     "sourceIds": [
       "micron-singapore-locations",
-      "micron-singapore-iso9001"
+      "micron-singapore-iso9001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -270,15 +280,15 @@
     "companyId": "micron-semiconductor",
     "name": "Micron Fab 10X and NAND Center of Excellence",
     "address": "1 North Coast Drive, Singapore 757432",
-    "latitude": 1.453957,
-    "longitude": 103.792544,
+    "latitude": 1.457061,
+    "longitude": 103.789852,
     "categories": [
       "front-end-fab",
       "research-pilot"
     ],
     "status": "operational",
     "statusAsOf": "2026-09-02",
-    "coordinatePrecision": "exact-address",
+    "coordinatePrecision": "campus",
     "siteType": "NAND wafer fab and R&D campus",
     "activities": [
       "3D NAND wafer fabrication",
@@ -296,7 +306,8 @@
     ],
     "sourceIds": [
       "micron-singapore-locations",
-      "micron-singapore-nand-footprint"
+      "micron-singapore-nand-footprint",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -304,8 +315,8 @@
     "companyId": "micron-semiconductor",
     "name": "Micron Bendemeer Assembly and Test",
     "address": "990 Bendemeer Road, Singapore 339942",
-    "latitude": 1.318677,
-    "longitude": 103.864398,
+    "latitude": 1.318338,
+    "longitude": 103.864647,
     "categories": [
       "packaging-test"
     ],
@@ -328,7 +339,8 @@
     ],
     "sourceIds": [
       "micron-singapore-locations",
-      "micron-singapore-iso9001"
+      "micron-singapore-iso9001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -336,13 +348,13 @@
     "companyId": "micron-semiconductor",
     "name": "Micron HBM advanced packaging facility",
     "address": "1 North Coast Avenue, Singapore 737663",
-    "latitude": 1.446434,
-    "longitude": 103.791797,
+    "latitude": 1.446461,
+    "longitude": 103.791419,
     "categories": [
       "packaging-test"
     ],
     "status": "under-construction",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-19",
     "targetOperationalAt": "2027",
     "coordinatePrecision": "campus",
     "siteType": "HBM advanced packaging facility",
@@ -352,7 +364,7 @@
       "test",
       "high-volume advanced packaging"
     ],
-    "cleanroomEvidence": "Micron reports that its Singapore HBM advanced-packaging facility is under construction and targeted to contribute meaningfully in 2027.",
+    "cleanroomEvidence": "Micron installed the first process tool in a cleanroom on 19 November 2026. Construction is progressing, with initial HBM packaging output expected in early 2027.",
     "waferSizes": [],
     "role": "production",
     "equipmentSignals": [
@@ -361,7 +373,9 @@
     ],
     "sourceIds": [
       "micron-singapore-hbm-2025",
-      "micron-singapore-locations"
+      "micron-singapore-locations",
+      "onemap-address-snapshot",
+      "micron-hbm-first-tool"
     ]
   },
   {
@@ -369,14 +383,14 @@
     "companyId": "micron-semiconductor",
     "name": "Micron advanced NAND wafer fab",
     "address": "1 North Coast Drive, Singapore 757432",
-    "latitude": 1.453957,
-    "longitude": 103.792544,
+    "latitude": 1.457061,
+    "longitude": 103.789852,
     "categories": [
       "front-end-fab",
       "research-pilot"
     ],
     "status": "under-construction",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-19",
     "targetOperationalAt": "2028",
     "coordinatePrecision": "campus",
     "siteType": "Advanced NAND wafer fab expansion",
@@ -394,7 +408,9 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "micron-singapore-nand-2026"
+      "micron-singapore-nand-2026",
+      "onemap-address-snapshot",
+      "micron-hbm-first-tool"
     ]
   },
   {
@@ -402,8 +418,8 @@
     "companyId": "infineon-technologies",
     "name": "Infineon Singapore advanced backend test site",
     "address": "168 Kallang Way, Singapore 349253",
-    "latitude": 1.325317,
-    "longitude": 103.875031,
+    "latitude": 1.325295,
+    "longitude": 103.875062,
     "categories": [
       "packaging-test",
       "research-pilot"
@@ -425,7 +441,8 @@
     ],
     "sourceIds": [
       "infineon-singapore-careers",
-      "infineon-singapore-iso9001"
+      "infineon-singapore-iso9001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -433,15 +450,15 @@
     "companyId": "stmicroelectronics",
     "name": "STMicroelectronics Ang Mo Kio fab",
     "address": "28 Ang Mo Kio Industrial Park 2, Singapore 569508",
-    "latitude": 1.375378,
-    "longitude": 103.865461,
+    "latitude": 1.375423,
+    "longitude": 103.865489,
     "categories": [
       "front-end-fab",
       "research-pilot",
       "packaging-test"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "exact-address",
     "siteType": "Front-end wafer fab and R&D campus",
     "activities": [
@@ -461,7 +478,9 @@
     ],
     "sourceIds": [
       "st-singapore-site",
-      "st-singapore-iso45001"
+      "st-singapore-iso45001",
+      "st-singapore-iso50001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -469,14 +488,14 @@
     "companyId": "stmicroelectronics",
     "name": "STMicroelectronics Toa Payoh packaging and test campus",
     "address": "629 Lorong 4/6 Toa Payoh, Singapore 319521",
-    "latitude": 1.332389,
-    "longitude": 103.852275,
+    "latitude": 1.33227,
+    "longitude": 103.852394,
     "categories": [
       "packaging-test",
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "Packaging, test and R&D campus",
     "activities": [
@@ -494,7 +513,9 @@
     ],
     "sourceIds": [
       "st-singapore-toa-payoh",
-      "st-singapore-iso45001"
+      "st-singapore-iso45001",
+      "st-singapore-iso50001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -502,15 +523,15 @@
     "companyId": "systems-on-silicon-manufacturing-company",
     "name": "SSMC Pasir Ris wafer fab",
     "address": "70 Pasir Ris Industrial Drive 1, Singapore 519527",
-    "latitude": 1.3823,
-    "longitude": 103.93467,
+    "latitude": 1.382641,
+    "longitude": 103.934862,
     "categories": [
       "front-end-fab",
       "research-pilot"
     ],
     "status": "operational",
     "statusAsOf": "2026-09-02",
-    "coordinatePrecision": "exact-address",
+    "coordinatePrecision": "campus",
     "siteType": "Specialty wafer foundry",
     "activities": [
       "CMOS",
@@ -527,7 +548,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "ssmc-company-profile"
+      "ssmc-company-profile",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -535,14 +557,14 @@
     "companyId": "advanced-micro-foundry",
     "name": "Advanced Micro Foundry silicon photonics fab",
     "address": "11 Science Park Road, Singapore Science Park II, Singapore 117685",
-    "latitude": 1.289859,
-    "longitude": 103.779453,
+    "latitude": 1.289903,
+    "longitude": 103.779457,
     "categories": [
       "front-end-fab",
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "exact-address",
     "siteType": "Commercial silicon photonics foundry",
     "activities": [
@@ -562,7 +584,9 @@
     ],
     "sourceIds": [
       "amf-2025-brochure",
-      "gf-amf-acquisition"
+      "gf-amf-acquisition",
+      "onemap-address-snapshot",
+      "gf-advanced-micro-foundry-address"
     ]
   },
   {
@@ -570,8 +594,8 @@
     "companyId": "denselight-semiconductors",
     "name": "DenseLight Changi photonics fab",
     "address": "6 Changi North Street 2, Singapore 498831",
-    "latitude": 1.351535,
-    "longitude": 103.966786,
+    "latitude": 1.351559,
+    "longitude": 103.966814,
     "categories": [
       "front-end-fab",
       "packaging-test",
@@ -597,7 +621,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "denselight-manufacturing"
+      "denselight-manufacturing",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -605,14 +630,14 @@
     "companyId": "silicon-box",
     "name": "Silicon Box Tampines advanced packaging fab",
     "address": "20 Tampines Industrial Avenue 3, Singapore 529580",
-    "latitude": 1.359696,
-    "longitude": 103.926972,
+    "latitude": 1.35926,
+    "longitude": 103.92795,
     "categories": [
       "packaging-test",
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-10-02",
     "coordinatePrecision": "campus",
     "siteType": "Advanced panel-level packaging fab",
     "activities": [
@@ -621,7 +646,7 @@
       "high-volume interconnection",
       "packaging R&D"
     ],
-    "cleanroomEvidence": "Silicon Box identifies its 73,000 m2 Tampines factory, including 30,000 m2 of production space and a manufacturing cleanroom.",
+    "cleanroomEvidence": "The Tampines panel-level packaging fab is in high-volume production. Silicon Box reported over one billion units shipped from the facility by October 2026.",
     "waferSizes": [
       "panel-level format"
     ],
@@ -631,7 +656,9 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "silicon-box-singapore-factory"
+      "silicon-box-singapore-factory",
+      "silicon-box-contact",
+      "silicon-box-singapore-shipments"
     ]
   },
   {
@@ -639,8 +666,8 @@
     "companyId": "vanguard-international-semiconductor",
     "name": "VIS Singapore Fab 3E",
     "address": "1 Tampines Industrial Avenue 5, Singapore 528830",
-    "latitude": 1.372036,
-    "longitude": 103.930001,
+    "latitude": 1.37085,
+    "longitude": 103.928801,
     "categories": [
       "front-end-fab"
     ],
@@ -663,7 +690,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "vis-singapore-iso9001"
+      "vis-singapore-iso9001",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -671,23 +699,24 @@
     "companyId": "united-microelectronics-corporation",
     "name": "UMC Fab 12i",
     "address": "3 Pasir Ris Drive 12, Singapore 519528",
-    "latitude": 1.378015,
-    "longitude": 103.932927,
+    "latitude": 1.379029,
+    "longitude": 103.93227,
     "categories": [
       "front-end-fab",
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "300 mm specialty foundry",
     "activities": [
       "specialty foundry",
       "40 nm and mature-node manufacturing",
       "process R&D",
-      "automotive semiconductors"
+      "automotive semiconductors",
+      "silicon photonics"
     ],
-    "cleanroomEvidence": "UMC identifies Fab 12i as its Singapore 12-inch specialty-technology center and volume-production fab.",
+    "cleanroomEvidence": "UMC identifies Fab 12i as its Singapore 300 mm specialty foundry. In July 2026, UMC and SILITH announced the first delivery of mass-produced photonics wafers from the Singapore fab.",
     "waferSizes": [
       "300 mm"
     ],
@@ -697,7 +726,9 @@
     ],
     "sourceIds": [
       "umc-fab12i",
-      "umc-singapore-address"
+      "umc-singapore-address",
+      "onemap-address-snapshot",
+      "umc-singapore-photonics"
     ]
   },
   {
@@ -705,8 +736,8 @@
     "companyId": "united-microelectronics-corporation",
     "name": "UMC Fab 12i 22/28 nm expansion",
     "address": "3 Pasir Ris Drive 12, Singapore 519528",
-    "latitude": 1.378015,
-    "longitude": 103.932927,
+    "latitude": 1.379029,
+    "longitude": 103.93227,
     "categories": [
       "front-end-fab"
     ],
@@ -730,7 +761,38 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "umc-singapore-expansion"
+      "umc-singapore-expansion",
+      "onemap-address-snapshot"
+    ]
+  },
+  {
+    "id": "facility-umc-fab12i-phase4",
+    "companyId": "united-microelectronics-corporation",
+    "name": "UMC Fab 12i Phase 4 expansion",
+    "address": "3 Pasir Ris Drive 12, Singapore 519528",
+    "latitude": 1.379029,
+    "longitude": 103.93227,
+    "categories": [
+      "front-end-fab"
+    ],
+    "status": "fit-out",
+    "statusAsOf": "2026-07-29",
+    "coordinatePrecision": "campus",
+    "siteType": "300 mm foundry expansion",
+    "activities": [
+      "silicon photonics capacity expansion",
+      "cleanroom installation"
+    ],
+    "cleanroomEvidence": "UMC approved cleanroom fit-out and equipment purchases for the existing Phase 4 building shell in July 2026.",
+    "waferSizes": [
+      "300 mm"
+    ],
+    "role": "production",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "umc-singapore-phase4",
+      "umc-singapore-address",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -738,23 +800,23 @@
     "companyId": "visionpower-semiconductor-manufacturing-company",
     "name": "VSMC Tampines 300 mm fab",
     "address": "2 Tampines Industrial Avenue 1, Singapore 529432",
-    "latitude": 1.356768,
-    "longitude": 103.924133,
+    "latitude": 1.354168,
+    "longitude": 103.926623,
     "categories": [
       "front-end-fab"
     ],
-    "status": "under-construction",
-    "statusAsOf": "2026-09-02",
+    "status": "ramping",
+    "statusAsOf": "2026-09-28",
     "targetOperationalAt": "2027",
     "coordinatePrecision": "campus",
     "siteType": "300 mm specialty semiconductor fab",
     "activities": [
       "130 nm to 40 nm specialty processes",
-      "automotive",
-      "industrial",
-      "power management"
+      "analog and mixed-signal",
+      "power management",
+      "interposers"
     ],
-    "cleanroomEvidence": "VSMC identifies this Tampines address as its 300 mm Singapore wafer-manufacturing facility; production is targeted for 2027.",
+    "cleanroomEvidence": "VSMC opened the completed fab on 28 September 2026 and has processed its first sample lot. The fab entered risk production, with volume production scheduled for Q1 2027.",
     "waferSizes": [
       "300 mm"
     ],
@@ -763,7 +825,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "vsmc-singapore-fab"
+      "vsmc-singapore-fab",
+      "vsmc-tampines-opening"
     ]
   },
   {
@@ -771,8 +834,8 @@
     "companyId": "siltronic",
     "name": "Siltronic Singapore 200 mm plant",
     "address": "10 Tampines Industrial Avenue 5, Singapore 528820",
-    "latitude": 1.372036,
-    "longitude": 103.930001,
+    "latitude": 1.375445,
+    "longitude": 103.923983,
     "categories": [
       "wafer-materials"
     ],
@@ -793,7 +856,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "siltronic-singapore-sites"
+      "siltronic-singapore-sites",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -801,8 +865,8 @@
     "companyId": "siltronic",
     "name": "Siltronic Singapore 300 mm plant",
     "address": "12 Tampines Industrial Avenue 5, Singapore 528759",
-    "latitude": 1.374615,
-    "longitude": 103.922675,
+    "latitude": 1.376313,
+    "longitude": 103.92228,
     "categories": [
       "wafer-materials"
     ],
@@ -824,7 +888,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "siltronic-singapore-sites"
+      "siltronic-singapore-sites",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -832,20 +897,20 @@
     "companyId": "siltronic",
     "name": "Siltronic Singapore second 300 mm fab",
     "address": "77 Tampines Industrial Avenue 5, Singapore 529571",
-    "latitude": 1.372036,
-    "longitude": 103.930001,
+    "latitude": 1.374136,
+    "longitude": 103.92339,
     "categories": [
       "wafer-materials"
     ],
     "status": "ramping",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "Advanced 300 mm silicon wafer fab",
     "activities": [
       "300 mm silicon wafers",
       "highly automated substrate manufacturing"
     ],
-    "cleanroomEvidence": "Siltronic officially opened its second Singapore 300 mm fab in June 2024 and is ramping it over several years.",
+    "cleanroomEvidence": "Siltronic opened its second 300 mm Singapore fab in June 2024 and reported a reduced ramp-up pace through 2026.",
     "waferSizes": [
       "300 mm"
     ],
@@ -855,7 +920,9 @@
     ],
     "sourceIds": [
       "siltronic-singapore-sites",
-      "siltronic-new-singapore-fab"
+      "siltronic-new-singapore-fab",
+      "siltronic-fabnext-address-map",
+      "siltronic-fabnext-ramp"
     ]
   },
   {
@@ -863,8 +930,8 @@
     "companyId": "soitec-microelectronics",
     "name": "Soitec Singapore PR1",
     "address": "81 Pasir Ris Industrial Drive 1, Singapore 518220",
-    "latitude": 1.380755,
-    "longitude": 103.930765,
+    "latitude": 1.380414,
+    "longitude": 103.930754,
     "categories": [
       "wafer-materials",
       "research-pilot"
@@ -889,7 +956,8 @@
     ],
     "sourceIds": [
       "soitec-singapore-contact",
-      "soitec-semiconductor-fabs"
+      "soitec-semiconductor-fabs",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -897,22 +965,20 @@
     "companyId": "soitec-microelectronics",
     "name": "Soitec Singapore PR1A extension",
     "address": "81 Pasir Ris Industrial Drive 1, Singapore 518220",
-    "latitude": 1.380755,
-    "longitude": 103.930765,
+    "latitude": 1.380414,
+    "longitude": 103.930754,
     "categories": [
       "wafer-materials"
     ],
-    "status": "ramping",
-    "statusAsOf": "2026-09-02",
+    "status": "fit-out",
+    "statusAsOf": "2026-11-18",
     "coordinatePrecision": "campus",
     "siteType": "Engineered-substrate fab expansion",
     "activities": [
       "300 mm SOI substrates",
-      "RF-SOI",
-      "FD-SOI",
-      "Photonics-SOI"
+      "Photonics-SOI capacity expansion"
     ],
-    "cleanroomEvidence": "Soitec identifies PR1A as the Singapore extension intended to double Pasir Ris engineered-wafer capacity in line with demand.",
+    "cleanroomEvidence": "Soitec reported in November 2026 that it is equipping the PR1A extension in phases as demand for Photonics-SOI grows.",
     "waferSizes": [
       "300 mm"
     ],
@@ -922,7 +988,9 @@
     ],
     "sourceIds": [
       "soitec-semiconductor-fabs",
-      "soitec-singapore-expansion"
+      "soitec-singapore-expansion",
+      "onemap-address-snapshot",
+      "soitec-pr1a-fit-out"
     ]
   },
   {
@@ -930,8 +998,8 @@
     "companyId": "united-test-and-assembly-center",
     "name": "UTAC Serangoon manufacturing site",
     "address": "5 Serangoon North Avenue 5, Singapore 554916",
-    "latitude": 1.373985,
-    "longitude": 103.867624,
+    "latitude": 1.374024,
+    "longitude": 103.867574,
     "categories": [
       "packaging-test"
     ],
@@ -953,7 +1021,8 @@
     ],
     "sourceIds": [
       "utac-singapore-locations",
-      "utac-assembly-test"
+      "utac-assembly-test",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -961,13 +1030,13 @@
     "companyId": "united-test-and-assembly-center",
     "name": "UTAC USG2 production facility",
     "address": "12 Ang Mo Kio Street 65, Lek Sun Building, Singapore 569060",
-    "latitude": 1.388193,
-    "longitude": 103.848627,
+    "latitude": 1.390437,
+    "longitude": 103.849461,
     "categories": [
       "packaging-test"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
     "siteType": "Semiconductor assembly and test facility",
     "activities": [
@@ -983,7 +1052,8 @@
     ],
     "sourceIds": [
       "utac-singapore-locations",
-      "utac-usg2-opening"
+      "utac-usg2-opening",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -991,8 +1061,8 @@
     "companyId": "united-test-and-assembly-center",
     "name": "UTAC Manufacturing Services Singapore",
     "address": "22 Ang Mo Kio Industrial Park 2, Singapore 569506",
-    "latitude": 1.376479,
-    "longitude": 103.863948,
+    "latitude": 1.373346,
+    "longitude": 103.86386,
     "categories": [
       "packaging-test"
     ],
@@ -1013,7 +1083,8 @@
     ],
     "sourceIds": [
       "utac-singapore-locations",
-      "utac-assembly-test"
+      "utac-assembly-test",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -1021,14 +1092,14 @@
     "companyId": "stats-chippac",
     "name": "JCET STATS ChipPAC Yishun factory",
     "address": "5 Yishun Street 23, Singapore 768442",
-    "latitude": 1.439907,
-    "longitude": 103.842322,
+    "latitude": 1.439899,
+    "longitude": 103.842388,
     "categories": [
       "packaging-test",
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "exact-address",
     "siteType": "Integrated-circuit packaging factory",
     "activities": [
@@ -1037,7 +1108,7 @@
       "assembly",
       "test"
     ],
-    "cleanroomEvidence": "The current STATS ChipPAC certification identifies this Yishun site for the design and manufacture of integrated-circuit packages.",
+    "cleanroomEvidence": "STATS ChipPAC’s site certification covers the design and manufacture of integrated-circuit packages at 5 Yishun Street 23.",
     "waferSizes": [],
     "role": "mixed",
     "equipmentSignals": [
@@ -1046,7 +1117,8 @@
     ],
     "sourceIds": [
       "stats-chippac-singapore-cert",
-      "jcet-stats-chippac-singapore"
+      "jcet-stats-chippac-singapore",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -1054,28 +1126,28 @@
     "companyId": "stats-chippac",
     "name": "JCET STATS ChipPAC Factory 2",
     "address": "507/509 Yishun Industrial Park A, Singapore 768734",
-    "latitude": 1.442808,
-    "longitude": 103.837216,
+    "latitude": 1.443166,
+    "longitude": 103.836857,
     "categories": [
       "packaging-test"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "campus",
-    "siteType": "Integrated-circuit packaging factory",
+    "siteType": "Semiconductor package test facility",
     "activities": [
-      "integrated-circuit package manufacturing",
-      "assembly",
-      "test"
+      "testing of integrated-circuit packages"
     ],
-    "cleanroomEvidence": "The STATS ChipPAC certification explicitly includes Factory 2 within its package-manufacturing scope.",
+    "cleanroomEvidence": "The Singapore sites certificate identifies testing of integrated-circuit packages as the scope at Factory 2.",
     "waferSizes": [],
     "role": "production",
     "equipmentSignals": [
       "surface-profilometry"
     ],
     "sourceIds": [
-      "stats-chippac-singapore-cert"
+      "stats-chippac-singapore-cert",
+      "onemap-address-snapshot",
+      "jcet-stats-chippac-singapore"
     ]
   },
   {
@@ -1083,8 +1155,8 @@
     "companyId": "ase",
     "name": "ASE Singapore",
     "address": "2 Woodlands Loop, Singapore 738074",
-    "latitude": 1.45074,
-    "longitude": 103.80461,
+    "latitude": 1.450322,
+    "longitude": 103.80394,
     "categories": [
       "packaging-test"
     ],
@@ -1098,14 +1170,15 @@
       "semiconductor test",
       "backend manufacturing"
     ],
-    "cleanroomEvidence": "ASE's global manufacturing directory lists its Singapore facility at 2 Woodlands Loop for assembly and test.",
+    "cleanroomEvidence": "ASE lists turnkey semiconductor testing, wafer probing and back-end wafer-level assembly at its 2 Woodlands Loop site.",
     "waferSizes": [],
     "role": "production",
     "equipmentSignals": [
       "surface-profilometry"
     ],
     "sourceIds": [
-      "ase-global-manufacturing"
+      "ase-global-manufacturing",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -1113,8 +1186,8 @@
     "companyId": "ardentec",
     "name": "Ardentec Singapore test facility",
     "address": "12 Woodlands Loop, Singapore 738283",
-    "latitude": 1.448204,
-    "longitude": 103.805829,
+    "latitude": 1.448234,
+    "longitude": 103.805802,
     "categories": [
       "packaging-test"
     ],
@@ -1136,7 +1209,8 @@
     ],
     "sourceIds": [
       "ardentec-singapore-contact",
-      "ardentec-singapore-cert"
+      "ardentec-singapore-cert",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -1144,14 +1218,14 @@
     "companyId": "lumileds",
     "name": "Lumileds Singapore LED factory",
     "address": "190 Yishun Avenue 7, Singapore 768925",
-    "latitude": 1.440737,
-    "longitude": 103.83615,
+    "latitude": 1.440644,
+    "longitude": 103.836082,
     "categories": [
       "front-end-fab",
       "packaging-test"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-02",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "exact-address",
     "siteType": "LED semiconductor factory",
     "activities": [
@@ -1168,7 +1242,9 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "lumileds-factories"
+      "lumileds-factories",
+      "onemap-address-snapshot",
+      "lumileds-yishun-quality"
     ]
   },
   {
@@ -1176,8 +1252,8 @@
     "companyId": "ams-osram",
     "name": "ams OSRAM JTC nanoSpace manufacturing site",
     "address": "JTC nanoSpace @ Tampines, 16 Tampines Industrial Crescent, Singapore 528604",
-    "latitude": 1.374241,
-    "longitude": 103.930568,
+    "latitude": 1.374263,
+    "longitude": 103.930541,
     "categories": [
       "packaging-test",
       "research-pilot"
@@ -1200,7 +1276,8 @@
       "surface-profilometry"
     ],
     "sourceIds": [
-      "ams-singapore-manufacturing"
+      "ams-singapore-manufacturing",
+      "onemap-address-snapshot"
     ]
   },
   {
@@ -1208,13 +1285,13 @@
     "companyId": "enlitho",
     "name": "Enlitho Kaki Bukit cleanroom facility",
     "address": "4 Kaki Bukit Avenue 1, #01-01, Singapore 417939",
-    "latitude": 1.332626,
-    "longitude": 103.903785,
+    "latitude": 1.332416,
+    "longitude": 103.904096,
     "categories": [
       "research-pilot"
     ],
     "status": "operational",
-    "statusAsOf": "2026-09-21",
+    "statusAsOf": "2026-11-30",
     "coordinatePrecision": "exact-address",
     "siteType": "Commercial micro-nanofabrication cleanroom and R&D facility",
     "activities": [
@@ -1231,7 +1308,38 @@
     "sourceIds": [
       "enlitho-overview",
       "enlitho-products",
-      "enlitho-contact"
+      "enlitho-contact",
+      "onemap-address-snapshot"
+    ]
+  },
+  {
+    "id": "facility-ast-pesawat-drive",
+    "companyId": "advanced-substrate-technologies",
+    "name": "AST FC-BGA substrate factory",
+    "address": "9 Pesawat Drive, Singapore 619607",
+    "latitude": 1.318559,
+    "longitude": 103.716896,
+    "categories": [
+      "packaging-test"
+    ],
+    "status": "fit-out",
+    "statusAsOf": "2026-09-30",
+    "targetOperationalAt": "2026-12",
+    "coordinatePrecision": "exact-address",
+    "siteType": "Advanced package substrate factory",
+    "activities": [
+      "FC-BGA package substrates",
+      "high-layer-count substrate manufacturing",
+      "substrate R&D"
+    ],
+    "cleanroomEvidence": "TOPPAN inaugurated the factory on 29 September 2026 and scheduled production to start in December 2026.",
+    "waferSizes": [],
+    "role": "mixed",
+    "equipmentSignals": [],
+    "sourceIds": [
+      "ast-fab-opening",
+      "ast-singapore",
+      "ast-address-map"
     ]
   }
 ]

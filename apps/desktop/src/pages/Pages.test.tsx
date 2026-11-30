@@ -19,28 +19,32 @@ vi.mock('recharts', () => ({
   YAxis: () => null,
 }))
 
-describe('Enlitho visibility', () => {
-  it('surfaces Enlitho in the dashboard recent-organisations panel', () => {
+describe('Organisation visibility', () => {
+  it('opens a most recently verified organisation from the dashboard', () => {
+    const payload = getIndustry()
+    const latestDate = payload.dataset.companies.map((company) => company.lastVerifiedAt).sort().at(-1)
+    const latestCompanies = payload.dataset.companies.filter((company) => company.lastVerifiedAt === latestDate)
     const onCompany = vi.fn()
-    render(<DashboardPage payload={getIndustry()} onCompany={onCompany}/>)
+    render(<DashboardPage payload={payload} onCompany={onCompany}/>)
 
     const panel = screen.getByText('Recently verified organisations').closest('section')!
-    fireEvent.click(within(panel).getByRole('button', { name: /Enlitho/ }))
-    expect(onCompany).toHaveBeenCalledWith('enlitho')
+    fireEvent.click(within(panel).getAllByRole('button')[0])
+    expect(latestCompanies.map((company) => company.id)).toContain(onCompany.mock.calls[0][0])
   })
 
-  it('shows Enlitho first in the ecosystem and companies views', () => {
+  it('shows Enlitho in the ecosystem and company search', () => {
     const payload = getIndustry()
     const { unmount } = render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
+    fireEvent.click(screen.getByRole('button', { name: 'All' }))
     const ecosystemPanel = screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`).closest('section')!
-    expect(within(ecosystemPanel).getAllByRole('button')[0].textContent).toContain('Enlitho')
+    expect(within(ecosystemPanel).getByRole('button', { name: /Enlitho/ })).toBeTruthy()
     unmount()
 
     render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
     const companiesPanel = screen.getByText('Singapore semiconductor organisations').closest('section')!
-    expect(within(companiesPanel).getAllByRole('row')[1].textContent).toContain('Enlitho')
     fireEvent.change(screen.getByPlaceholderText('Search companies, capabilities…'), { target: { value: 'Enlitho' } })
     expect(within(companiesPanel).getAllByRole('row')).toHaveLength(2)
+    expect(within(companiesPanel).getByText('Enlitho', { exact: true })).toBeTruthy()
   })
 })
 
