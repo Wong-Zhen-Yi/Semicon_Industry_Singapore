@@ -4,3 +4,6 @@ coverage/
 *.log
 .DS_Store
 .claude/settings.local.json
+
+# Local Electron runtime data written when APPDATA is unset
+apps/desktop/AppData/
