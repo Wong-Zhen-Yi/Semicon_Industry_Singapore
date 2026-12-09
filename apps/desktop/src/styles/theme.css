@@ -10,7 +10,7 @@
   --color-border-strong: #2b4c64;
   --color-text: #d9e6ef;
   --color-text-muted: #86a0b3;
-  --color-text-dim: #587285;
+  --color-text-dim: #6a8799;
   --color-accent: #22b8cf;
   --color-accent-bright: #4dd7e9;
   --color-accent-dim: #124e61;
@@ -24,6 +24,7 @@
 
 html, body, #root { height: 100%; }
 body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; overflow: hidden; user-select: none; -webkit-font-smoothing: antialiased; }
+main, .company-detail-panel, .command-palette-panel { user-select: text; }
 button, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
 button:disabled { cursor: not-allowed; }
@@ -39,6 +40,10 @@ input, textarea { user-select: text; }
 ::selection { background: color-mix(in srgb, var(--color-accent) 42%, transparent); color: var(--color-text); }
 .chrome-bar { background: rgb(11 22 34 / 78%); backdrop-filter: blur(16px) saturate(160%); }
 .hit-target { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+/* Laptop floor is Electron minWidth 1280; widen breathing room once past 1536. */
+@media (min-width: 1280px) and (max-width: 1535px) {
+  .company-detail-panel { box-shadow: -18px 0 40px rgb(0 0 0 / 42%); }
+}
 .company-detail-scrim { position: absolute; inset: 0; z-index: 25; background: rgb(0 0 0 / 45%); animation: detail-scrim-in 200ms ease-out; }
 .company-detail-scrim.is-leaving { animation: detail-scrim-out 200ms ease-in forwards; }
 .company-detail-panel { animation: detail-sheet-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1); }

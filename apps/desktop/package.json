@@ -2,18 +2,27 @@
   "name": "singapore-semiconductor-terminal-desktop",
   "version": "0.1.0",
   "private": true,
+  "description": "Windows research terminal for Singapore's semiconductor ecosystem",
+  "author": "Singapore Semiconductor Terminal",
   "type": "module",
   "main": "./out/main/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Wong-Zhen-Yi/Semicon_Industry_Singapore.git"
+  },
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
-    "smoke": "node scripts/smoke-electron.mjs"
+    "smoke": "node scripts/smoke-electron.mjs",
+    "dist": "npm run build && electron-builder --win nsis",
+    "dist:dir": "npm run build && electron-builder --win dir"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.0",
     "@tanstack/react-table": "^8.21.3",
+    "electron-updater": "^6.6.2",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.468.0",
     "react": "^19.2.0",
@@ -32,6 +41,7 @@
     "@types/react-dom": "^19.2.2",
     "@vitejs/plugin-react": "^5.1.0",
     "electron": "^44.0.0",
+    "electron-builder": "^26.0.12",
     "electron-vite": "^5.0.0",
     "happy-dom": "^20.0.10",
     "playwright-core": "^1.56.1",
@@ -39,5 +49,47 @@
     "typescript": "^5.9.3",
     "vite": "^7.2.0",
     "vitest": "^4.0.0"
+  },
+  "build": {
+    "appId": "com.singapore.semiconductor.terminal",
+    "productName": "Singapore Semiconductor Terminal",
+    "copyright": "Copyright © Singapore Semiconductor Terminal",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Singapore Semiconductor Terminal",
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Wong-Zhen-Yi",
+        "repo": "Semicon_Industry_Singapore",
+        "releaseType": "release"
+      }
+    ]
   }
 }

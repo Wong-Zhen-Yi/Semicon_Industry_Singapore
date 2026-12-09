@@ -2,6 +2,7 @@ import { app, BrowserWindow, shell } from 'electron'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { registerIpcHandlers } from './services/ipc.js'
+import { maybeAutoCheck } from './services/updates.js'
 
 const dirname = fileURLToPath(new URL('.', import.meta.url))
 const isDev = !app.isPackaged
@@ -41,9 +42,12 @@ function isSafeUrl(value: string): boolean {
   try { return ['https:', 'http:'].includes(new URL(value).protocol) } catch { return false }
 }
 
+app.setAppUserModelId('com.singapore.semiconductor.terminal')
+
 app.whenReady().then(() => {
   dispose = registerIpcHandlers()
   createWindow()
+  void maybeAutoCheck()
   app.on('activate', () => { if (!BrowserWindow.getAllWindows().length) createWindow() })
 })
 

@@ -123,13 +123,13 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
   }, [filtered, selectedId])
 
   return <div className="flex min-h-0 flex-1 flex-col gap-2 p-2">
-    <div className="grid shrink-0 grid-cols-4 gap-2">
+    <div className="grid shrink-0 grid-cols-2 gap-2 2xl:grid-cols-4">
       <MetricCard label="Total sites" value={locations.length} detail="Reviewed Singapore production network" />
       <MetricCard label="Operational / ramping" value={activeCount} detail="Active manufacturing and research sites" tone="up" />
       <MetricCard label="Pipeline sites" value={pipelineCount} detail="Announced, in construction or in fit-out" tone="warn" />
       <MetricCard label="Distinct operators" value={operatorCount} detail="Organisations with mapped sites" />
     </div>
-    <div className="grid min-h-0 flex-1 grid-cols-[24rem_1fr] gap-2">
+    <div className="grid min-h-0 flex-1 grid-cols-[20rem_1fr] gap-2 2xl:grid-cols-[24rem_1fr]">
       <Panel title={`Facility directory · ${filtered.length} shown`}>
         <div className="shrink-0 border-b border-border p-2">
           <label className="flex h-8 items-center border border-border-strong bg-bg px-2 focus-within:border-accent">

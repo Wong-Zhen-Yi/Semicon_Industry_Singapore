@@ -33,6 +33,14 @@ describe('Organisation visibility', () => {
     expect(latestCompanies.map((company) => company.id)).toContain(onCompany.mock.calls[0][0])
   })
 
+  it('opens Settings from the Review due metric', () => {
+    const payload = getIndustry()
+    const onOpenSettings = vi.fn()
+    render(<DashboardPage payload={payload} onCompany={() => undefined} onOpenSettings={onOpenSettings}/>)
+    fireEvent.click(screen.getByRole('button', { name: /Review due/i }))
+    expect(onOpenSettings).toHaveBeenCalledTimes(1)
+  })
+
   it('shows Enlitho in the ecosystem and company search', () => {
     const payload = getIndustry()
     const { unmount } = render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
@@ -43,7 +51,7 @@ describe('Organisation visibility', () => {
 
     render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
     const companiesPanel = screen.getByText('Singapore semiconductor organisations').closest('section')!
-    fireEvent.change(screen.getByLabelText('Search companies'), { target: { value: 'Enlitho' } })
+    fireEvent.change(screen.getByLabelText('Search organisations'), { target: { value: 'Enlitho' } })
     expect(within(companiesPanel).getAllByRole('row')).toHaveLength(2)
     expect(within(companiesPanel).getByText('Enlitho', { exact: true })).toBeTruthy()
   })
@@ -91,26 +99,118 @@ describe('CompaniesPage', () => {
   it('shows an empty state when filters match nothing', () => {
     const payload = getIndustry()
     render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
-    fireEvent.change(screen.getByLabelText('Search companies'), { target: { value: 'zzzz-no-such-company-xyz' } })
+    fireEvent.change(screen.getByLabelText('Search organisations'), { target: { value: 'zzzz-no-such-company-xyz' } })
     expect(screen.getByText('No organisations match these filters.')).toBeTruthy()
     expect(screen.getByText('0 results')).toBeTruthy()
+  })
+
+  it('explains machine relevance and amber verified dates', () => {
+    const payload = getIndustry()
+    render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
+    expect(screen.getByTitle('Show only organisations with curated MLA 150 or metrology evidence tags')).toBeTruthy()
+    expect(screen.getByTitle('Amber Verified dates are deep profiles last checked more than 90 days ago')).toBeTruthy()
+    expect(screen.getByText('Amber')).toBeTruthy()
   })
 })
 
 describe('SettingsPage', () => {
   it('formats the dataset generated date for display', () => {
     const payload = getIndustry()
-    render(<SettingsPage payload={payload} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
     const panel = screen.getByText('Reviewed dataset').closest('section')!
     expect(within(panel).queryByText(payload.dataset.generatedAt, { exact: true })).toBeNull()
     expect(within(panel).getByText('30 Nov 2026')).toBeTruthy()
+  })
+
+  it('shows the Terminal app version beside the dataset version', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" packaged onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Reviewed dataset').closest('section')!
+    expect(within(panel).getByText('Terminal version')).toBeTruthy()
+    expect(within(panel).getByText('v0.1.0')).toBeTruthy()
+  })
+
+  it('labels installed builds separately from developer runs', () => {
+    const payload = getIndustry()
+    const { rerender } = render(<SettingsPage payload={payload} appVersion="0.1.0" packaged onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = () => screen.getByText('Reviewed dataset').closest('section')!
+    expect(within(panel()).getByText('Installed build')).toBeTruthy()
+    rerender(<SettingsPage payload={payload} appVersion="0.1.0" packaged={false} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    expect(within(panel()).getByText('Developer run')).toBeTruthy()
+  })
+
+  it('explains update steps for installed builds and developer runs', () => {
+    const payload = getIndustry()
+    const { rerender } = render(<SettingsPage payload={payload} appVersion="0.1.0" packaged updateStatus={{ state: 'idle' }} updatePreference={{ autoCheck: true }} onCheckUpdates={() => undefined} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = () => screen.getByText('Updates').closest('section')!
+    expect(within(panel()).getByText(/does not silently replace itself/i)).toBeTruthy()
+    expect(within(panel()).getByRole('button', { name: 'Check for updates' })).toBeTruthy()
+    rerender(<SettingsPage payload={payload} appVersion="0.1.0" packaged={false} updateStatus={{ state: 'unavailable', reason: 'Update checks work on the installed Windows build.' }} updatePreference={{ autoCheck: true }} onCheckUpdates={() => undefined} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    expect(within(panel()).getByText(/open the installed Windows build/i)).toBeTruthy()
+  })
+
+  it('lets installed builds download when an update is available', () => {
+    const payload = getIndustry()
+    const onInstall = vi.fn()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" packaged updateStatus={{ state: 'available', version: '0.2.0' }} updatePreference={{ autoCheck: true }} onInstallUpdate={onInstall} onCheckUpdates={() => undefined} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Updates').closest('section')!
+    fireEvent.click(within(panel).getByRole('button', { name: 'Download and restart' }))
+    expect(onInstall).toHaveBeenCalled()
+  })
+
+  it('softens live-feed cache wording for no-code users', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Data boundaries').closest('section')!
+    expect(within(panel).getByText(/refresh about every half hour/i)).toBeTruthy()
+    expect(within(panel).queryByText(/30-minute cache/i)).toBeNull()
+  })
+
+  it('keeps the reviewed-dataset footnote free of update-install duplication', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Reviewed dataset').closest('section')!
+    expect(within(panel).getByText(/ships inside the Terminal/i)).toBeTruthy()
+    expect(within(panel).queryByText(/install a newer build/i)).toBeNull()
+  })
+
+  it('explains dataset updates without developer commands', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Reviewed dataset').closest('section')!
+    expect(within(panel).getByText(/ships inside the Terminal/i)).toBeTruthy()
+    expect(within(panel).queryByText(/npm run check/i)).toBeNull()
+  })
+
+  it('explains that shortlist notes survive a Terminal reinstall', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Data boundaries').closest('section')!
+    expect(within(panel).getByText(/keep working after you install a newer Terminal build/i)).toBeTruthy()
+    expect(within(panel).queryByText(/atomically/i)).toBeNull()
+  })
+
+  it('describes reviewed facts without repository jargon', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Data boundaries').closest('section')!
+    expect(within(panel).getByText(/ship with the Terminal and cite their sources/i)).toBeTruthy()
+    expect(within(panel).queryByText(/repository-owned/i)).toBeNull()
+  })
+
+  it('names the news-cache action so it is not mistaken for an uninstall', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Live feed health').closest('section')!
+    expect(within(panel).getByRole('button', { name: 'Clear news cache' })).toBeTruthy()
+    expect(within(panel).queryByRole('button', { name: 'Clear cache' })).toBeNull()
   })
 
   it('opens a company from the verification queue', () => {
     const payload = getIndustry()
     const due = payload.dataset.companies.filter((company) => company.deepProfile && reviewDue(company.lastVerifiedAt))
     const onCompany = vi.fn()
-    render(<SettingsPage payload={payload} onCompany={onCompany} onResetNews={() => undefined}/>)
+    render(<SettingsPage payload={payload} appVersion="0.1.0" onCompany={onCompany} onResetNews={() => undefined}/>)
     const panel = screen.getByText('Verification queue').closest('section')!
     fireEvent.click(within(panel).getByRole('button', { name: new RegExp(due[0].name) }))
     expect(onCompany).toHaveBeenCalledWith(due[0].id)
@@ -130,7 +230,7 @@ describe('ShortlistPage', () => {
     render(<ShortlistPage companies={companies} annotations={annotations} onCompany={() => undefined} onExport={() => undefined}/>)
 
     const prospectPanel = screen.getByText('Shortlisted prospects · 2').closest('section')!
-    const relationshipPanel = screen.getByText('Companies we work with · 2').closest('section')!
+    const relationshipPanel = screen.getByText('Organisations we work with · 2').closest('section')!
     const prospectRows = within(prospectPanel).getAllByRole('row').slice(1)
 
     expect(within(prospectRows[0]).getByText(companies[1].name)).toBeTruthy()

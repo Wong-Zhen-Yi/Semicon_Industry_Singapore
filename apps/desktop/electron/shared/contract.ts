@@ -216,6 +216,25 @@ export interface ProspectAnnotation {
 export type ProspectMutation = Omit<ProspectAnnotation, 'updatedAt'>
 export type WindowAction = 'minimize' | 'maximize' | 'close'
 
+export type AppInfo = {
+  version: string
+  packaged: boolean
+}
+
+export type UpdatePreference = {
+  autoCheck: boolean
+}
+
+export type UpdateStatus =
+  | { state: 'idle' }
+  | { state: 'unavailable'; reason: string }
+  | { state: 'checking' }
+  | { state: 'up-to-date'; version: string }
+  | { state: 'available'; version: string }
+  | { state: 'downloading'; percent: number; version: string }
+  | { state: 'ready'; version: string }
+  | { state: 'error'; message: string }
+
 export interface DesktopApi {
   industry(): Promise<Envelope<IndustryPayload>>
   news(force?: boolean): Promise<Envelope<NewsPayload>>
@@ -223,6 +242,12 @@ export interface DesktopApi {
   mutateAnnotation(mutation: ProspectMutation): Promise<Envelope<ProspectAnnotation[]>>
   exportShortlist(format: 'csv' | 'markdown'): Promise<string | null>
   resetNewsCache(): Promise<Envelope<{ cleared: boolean }>>
+  appInfo(): Promise<Envelope<AppInfo>>
+  updatePreference(): Promise<Envelope<UpdatePreference>>
+  setUpdatePreference(value: UpdatePreference): Promise<Envelope<UpdatePreference>>
+  updateStatus(): Promise<Envelope<UpdateStatus>>
+  checkForUpdates(): Promise<Envelope<UpdateStatus>>
+  installUpdate(): Promise<Envelope<UpdateStatus>>
   openExternal(url: string): Promise<void>
   windowControl(action: WindowAction): Promise<void>
 }
@@ -234,6 +259,12 @@ export const CHANNELS = {
   annotationMutate: 'prospects:mutate',
   exportShortlist: 'prospects:export',
   resetNewsCache: 'news:reset',
+  appInfo: 'app:info',
+  updatePreference: 'updates:preference',
+  setUpdatePreference: 'updates:preference:set',
+  updateStatus: 'updates:status',
+  checkForUpdates: 'updates:check',
+  installUpdate: 'updates:install',
   openExternal: 'shell:open-external',
   windowControl: 'window:control',
 } as const

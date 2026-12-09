@@ -20,9 +20,16 @@ export function Chip({ children, tone = 'neutral' }: { children: ReactNode; tone
   return <span className={`inline-flex items-center border px-1.5 py-0.5 text-[11px] ${tones[tone]}`}>{children}</span>
 }
 
-export function MetricCard({ label, value, detail, tone = 'accent' }: { label: string; value: string | number; detail: string; tone?: 'accent' | 'warn' | 'up' }) {
+export function MetricCard({ label, value, detail, tone = 'accent', onClick, title }: { label: string; value: string | number; detail: string; tone?: 'accent' | 'warn' | 'up'; onClick?: () => void; title?: string }) {
   const colors = { accent: 'text-accent-bright', warn: 'text-warn', up: 'text-up' }
-  return <div className="border border-border bg-surface px-3 py-3"><div className="text-[11px] tracking-[.12em] text-text-muted uppercase">{label}</div><div className={`num mt-1 text-2xl font-semibold ${colors[tone]}`}>{value}</div><div className="mt-1 text-2xs text-text-dim">{detail}</div></div>
+  const body = <><div className="text-[11px] tracking-[.12em] text-text-muted uppercase">{label}</div><div className={`num mt-1 text-xl font-semibold 2xl:text-2xl ${colors[tone]}`}>{value}</div><div className="mt-1 text-2xs text-text-dim">{detail}</div></>
+  if (onClick) return <button type="button" title={title} onClick={onClick} className="border border-border bg-surface px-3 py-2.5 text-left transition-colors hover:border-accent hover:bg-surface-hover 2xl:py-3">{body}</button>
+  return <div className="border border-border bg-surface px-3 py-2.5 2xl:py-3">{body}</div>
 }
 
-export function Empty({ children }: { children: ReactNode }) { return <div className="flex flex-1 items-center justify-center p-8 text-center text-2xs text-text-dim">{children}</div> }
+export function Empty({ children, title }: { children: ReactNode; title?: string }) {
+  return <div className="flex flex-1 flex-col items-center justify-center gap-2 px-8 py-10 text-center">
+    {title ? <div className="text-xs font-medium text-text">{title}</div> : null}
+    <div className="max-w-sm text-2xs leading-5 text-text-muted">{children}</div>
+  </div>
+}

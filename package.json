@@ -9,6 +9,7 @@
     "typecheck": "npm run typecheck --workspace singapore-semiconductor-terminal-desktop",
     "test": "npm run test --workspace singapore-semiconductor-terminal-desktop",
     "validate:data": "node scripts/validate-data.mjs",
-    "check": "npm run validate:data && npm run typecheck && npm run test && npm run build"
+    "check": "npm run validate:data && npm run typecheck && npm run test && npm run build",
+    "dist": "npm run dist --workspace singapore-semiconductor-terminal-desktop"
   }
 }
