@@ -65,15 +65,15 @@ describe('FabMapPage', () => {
     render(<FabMapPage payload={payload} onCompany={() => undefined}/>)
 
     expect(screen.getAllByText(/3 sites at this coordinate/).length).toBeGreaterThan(0)
-    fireEvent.change(screen.getByPlaceholderText('Search site, operator, category, or activity…'), { target: { value: 'UTAC' } })
+    fireEvent.change(screen.getByLabelText('Search facilities'), { target: { value: 'UTAC' } })
     expect(directoryButtons()).toHaveLength(3)
 
     fireEvent.click(screen.getByLabelText('Clear facility search'))
-    fireEvent.change(screen.getByPlaceholderText('Search site, operator, category, or activity…'), { target: { value: 'STATS ChipPAC' } })
+    fireEvent.change(screen.getByLabelText('Search facilities'), { target: { value: 'STATS ChipPAC' } })
     expect(directoryButtons()).toHaveLength(2)
 
     fireEvent.click(screen.getByLabelText('Clear facility search'))
-    fireEvent.change(screen.getByPlaceholderText('Search site, operator, category, or activity…'), { target: { value: 'Wafer materials' } })
+    fireEvent.change(screen.getByLabelText('Search facilities'), { target: { value: 'Wafer materials' } })
     expect(directoryButtons()).toHaveLength(fabLocations(payload).filter((location) => location.facility.categories.includes('wafer-materials')).length)
   })
 

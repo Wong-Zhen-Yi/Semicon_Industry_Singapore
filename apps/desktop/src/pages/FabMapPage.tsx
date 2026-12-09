@@ -134,7 +134,7 @@ export function FabMapPage({ payload, onCompany }: { payload: IndustryPayload; o
         <div className="shrink-0 border-b border-border p-2">
           <label className="flex h-8 items-center border border-border-strong bg-bg px-2 focus-within:border-accent">
             <Search size={13} className="shrink-0 text-text-dim" />
-            <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search site, operator, category, or activity…" className="h-full min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" />
+            <input aria-label="Search facilities" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search site, operator, category, or activity…" className="h-full min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" />
             {query ? <button type="button" aria-label="Clear facility search" onClick={() => setQuery('')} className="text-text-dim hover:text-text"><X size={13}/></button> : null}
           </label>
           <div className="mt-2 flex flex-wrap gap-1">
