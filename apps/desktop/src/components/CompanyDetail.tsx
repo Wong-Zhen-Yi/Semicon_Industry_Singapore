@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, type AnimationEvent } from 'react'
 import type { Company, IndustryDataset, ProspectAnnotation, ProspectMutation } from '@shared/contract'
 import { ExternalLink, X } from 'lucide-react'
 import { api } from '@/api/client'
 import { dateLabel, facilityCategoryLabels, facilityStatusLabels, kindLabels, money, reviewDue, stageLabels } from '@/lib/format'
 import { Button, Chip, Empty, Panel } from './ui'
 
-export function CompanyDetail({ company, dataset, annotation, onSave, onClose }: { company: Company; dataset: IndustryDataset; annotation?: ProspectAnnotation; onSave: (value: ProspectMutation) => void; onClose: () => void }) {
+export function CompanyDetail({ company, dataset, annotation, onSave, onClose, leaving = false, onExitEnd }: { company: Company; dataset: IndustryDataset; annotation?: ProspectAnnotation; onSave: (value: ProspectMutation) => void; onClose: () => void; leaving?: boolean; onExitEnd?: () => void }) {
   const facilities = dataset.facilities.filter((facility) => facility.companyId === company.id)
   const rounds = dataset.fundingRounds.filter((round) => round.companyId === company.id)
   const sources = new Map(dataset.sources.map((source) => [source.id, source]))
@@ -23,9 +23,12 @@ export function CompanyDetail({ company, dataset, annotation, onSave, onClose }:
   }, [annotation, company.id])
   const cited = useMemo(() => [...new Set([...company.sourceIds, ...company.prospectTags.flatMap((tag) => tag.sourceIds), ...facilities.flatMap((facility) => facility.sourceIds), ...rounds.flatMap((round) => round.sourceIds)])].map((id) => sources.get(id)).filter(Boolean), [company, facilities, rounds, sources])
   const markDirty = <T,>(setter: (value: T) => void) => (value: T) => { setSaved(false); setter(value) }
+  const onPanelAnimationEnd = (event: AnimationEvent<HTMLElement>) => { if (leaving && event.target === event.currentTarget) onExitEnd?.() }
 
-  return <aside className="absolute inset-y-0 right-0 z-30 flex w-[47rem] max-w-[78vw] flex-col border-l border-accent-dim bg-bg shadow-2xl">
-    <div className="flex h-12 shrink-0 items-center border-b border-border bg-surface px-3"><div><div className="text-sm font-semibold">{company.name}</div><div className="text-2xs text-text-muted">{kindLabels[company.kind]} · {company.singaporeRole}</div></div><button className="ml-auto p-2 text-text-muted hover:text-text" onClick={onClose} aria-label="Close company detail"><X size={17} /></button></div>
+  return <>
+    <div className={`company-detail-scrim${leaving ? ' is-leaving' : ''}`} onClick={onClose} onAnimationEnd={(event) => { if (leaving && event.target === event.currentTarget) onExitEnd?.() }}/>
+    <aside className={`company-detail-panel absolute inset-y-0 right-0 z-30 flex w-[47rem] max-w-[78vw] flex-col border-l border-accent-dim bg-bg shadow-2xl${leaving ? ' is-leaving' : ''}`} onAnimationEnd={onPanelAnimationEnd}>
+    <div className="flex h-12 shrink-0 items-center border-b border-border bg-surface px-3"><div><div className="text-sm font-semibold">{company.name}</div><div className="text-2xs text-text-muted">{kindLabels[company.kind]} · {company.singaporeRole}</div></div><button type="button" className="hit-target ml-auto text-text-muted hover:text-text" onClick={onClose} aria-label="Close company detail"><X size={17} /></button></div>
     <div className="min-h-0 flex-1 overflow-auto p-3">
       <div className="mb-3 flex flex-wrap gap-1">{company.valueChainStages.map((stage) => <Chip key={stage} tone="accent">{stageLabels[stage]}</Chip>)} {company.deepProfile ? <Chip tone="up">Deep profile</Chip> : null} {reviewDue(company.lastVerifiedAt) ? <Chip tone="warn">Review due</Chip> : null}</div>
       <p className="mb-3 text-sm leading-6 text-text">{company.summary}</p>
@@ -42,4 +45,5 @@ export function CompanyDetail({ company, dataset, annotation, onSave, onClose }:
       <div className="mt-3 flex items-center text-2xs text-text-dim"><span>Last verified {dateLabel(company.lastVerifiedAt)}</span>{company.website ? <button onClick={() => void api.openExternal(company.website)} className="ml-auto flex items-center gap-1 text-accent-bright hover:underline"><ExternalLink size={12}/> Official website</button> : null}</div>
     </div>
   </aside>
+  </>
 }
