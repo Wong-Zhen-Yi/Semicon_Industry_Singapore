@@ -3,8 +3,9 @@ import { fireEvent, render, screen, within } from '@testing-library/react'
 import { describe, expect, it, vi } from 'vitest'
 import type { ProspectAnnotation } from '@shared/contract'
 import { getIndustry } from '../../electron/services/dataset'
+import { reviewDue } from '@/lib/format'
 import { regionOf } from '@/lib/geo'
-import { CompaniesPage, DashboardPage, EcosystemPage, ShortlistPage } from './Pages'
+import { CompaniesPage, DashboardPage, EcosystemPage, SettingsPage, ShortlistPage } from './Pages'
 
 vi.mock('recharts', () => ({
   ResponsiveContainer: ({ children }: { children: ReactNode }) => <div>{children}</div>,
@@ -35,14 +36,14 @@ describe('Organisation visibility', () => {
   it('shows Enlitho in the ecosystem and company search', () => {
     const payload = getIndustry()
     const { unmount } = render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
-    fireEvent.click(screen.getByRole('button', { name: 'All' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Show all' }))
     const ecosystemPanel = screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`).closest('section')!
     expect(within(ecosystemPanel).getByRole('button', { name: /Enlitho/ })).toBeTruthy()
     unmount()
 
     render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
     const companiesPanel = screen.getByText('Singapore semiconductor organisations').closest('section')!
-    fireEvent.change(screen.getByPlaceholderText('Search companies, capabilities…'), { target: { value: 'Enlitho' } })
+    fireEvent.change(screen.getByLabelText('Search companies'), { target: { value: 'Enlitho' } })
     expect(within(companiesPanel).getAllByRole('row')).toHaveLength(2)
     expect(within(companiesPanel).getByText('Enlitho', { exact: true })).toBeTruthy()
   })
@@ -76,11 +77,43 @@ describe('EcosystemPage', () => {
   it('shows every company when the All button is selected', () => {
     const payload = getIndustry()
     render(<EcosystemPage payload={payload} onCompany={() => undefined}/>)
-    const ecosystemPanel = screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`).closest('section')!
+    expect(screen.getByText(`Selected ecosystem · 80 of ${payload.dataset.companies.length} organisations`)).toBeTruthy()
+    const ecosystemPanel = screen.getByText(`Selected ecosystem · 80 of ${payload.dataset.companies.length} organisations`).closest('section')!
 
     expect(within(ecosystemPanel).getAllByRole('button')).toHaveLength(80)
-    fireEvent.click(screen.getByRole('button', { name: 'All' }))
-    expect(within(ecosystemPanel).getAllByRole('button')).toHaveLength(payload.dataset.companies.length)
+    fireEvent.click(screen.getByRole('button', { name: 'Show all' }))
+    expect(screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`)).toBeTruthy()
+    expect(within(screen.getByText(`Selected ecosystem · ${payload.dataset.companies.length} organisations`).closest('section')!).getAllByRole('button')).toHaveLength(payload.dataset.companies.length)
+  })
+})
+
+describe('CompaniesPage', () => {
+  it('shows an empty state when filters match nothing', () => {
+    const payload = getIndustry()
+    render(<CompaniesPage payload={payload} onCompany={() => undefined}/>)
+    fireEvent.change(screen.getByLabelText('Search companies'), { target: { value: 'zzzz-no-such-company-xyz' } })
+    expect(screen.getByText('No organisations match these filters.')).toBeTruthy()
+    expect(screen.getByText('0 results')).toBeTruthy()
+  })
+})
+
+describe('SettingsPage', () => {
+  it('formats the dataset generated date for display', () => {
+    const payload = getIndustry()
+    render(<SettingsPage payload={payload} onCompany={() => undefined} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Reviewed dataset').closest('section')!
+    expect(within(panel).queryByText(payload.dataset.generatedAt, { exact: true })).toBeNull()
+    expect(within(panel).getByText('30 Nov 2026')).toBeTruthy()
+  })
+
+  it('opens a company from the verification queue', () => {
+    const payload = getIndustry()
+    const due = payload.dataset.companies.filter((company) => company.deepProfile && reviewDue(company.lastVerifiedAt))
+    const onCompany = vi.fn()
+    render(<SettingsPage payload={payload} onCompany={onCompany} onResetNews={() => undefined}/>)
+    const panel = screen.getByText('Verification queue').closest('section')!
+    fireEvent.click(within(panel).getByRole('button', { name: new RegExp(due[0].name) }))
+    expect(onCompany).toHaveBeenCalledWith(due[0].id)
   })
 })
 
@@ -101,7 +134,11 @@ describe('ShortlistPage', () => {
     const prospectRows = within(prospectPanel).getAllByRole('row').slice(1)
 
     expect(within(prospectRows[0]).getByText(companies[1].name)).toBeTruthy()
+    expect(within(prospectRows[0]).getByText('High')).toBeTruthy()
+    expect(within(prospectRows[0]).getByText('Contacted')).toBeTruthy()
     expect(within(prospectRows[1]).getByText(companies[0].name)).toBeTruthy()
+    expect(within(prospectRows[1]).getByText('Low')).toBeTruthy()
+    expect(within(prospectRows[1]).getByText('Target')).toBeTruthy()
     expect(within(prospectPanel).queryByText(companies[3].name)).toBeNull()
     expect(within(relationshipPanel).getByText(companies[2].name)).toBeTruthy()
     expect(within(relationshipPanel).getByText(companies[3].name)).toBeTruthy()

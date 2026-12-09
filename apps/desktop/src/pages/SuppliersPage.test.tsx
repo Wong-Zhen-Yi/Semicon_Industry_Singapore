@@ -27,4 +27,12 @@ describe('SuppliersPage', () => {
     fireEvent.click(within(portfolio).getByText('NanoFrazor'))
     expect(screen.getByText('sub-2 nm')).toBeTruthy()
   })
+
+  it('formats the selected machine verification date for display', () => {
+    const { suppliers, supplierMachines } = getIndustry().dataset
+    const machine = supplierMachines[0]
+    render(<SuppliersPage suppliers={suppliers} machines={supplierMachines}/>)
+    expect(screen.queryByText(new RegExp(`Reviewed ${machine.lastVerifiedAt}`))).toBeNull()
+    expect(screen.getByText(/Reviewed \d{2} \w{3} \d{4}/)).toBeTruthy()
+  })
 })
